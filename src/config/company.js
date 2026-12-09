@@ -1,29 +1,15 @@
 export const company = {
   name: 'SM Cabs and Tours',
-  tagline: 'Cab services, pilgrimage tours and outstation travel across South India',
+  tagline: 'Your travel partner',
   phoneDisplay: '+91 80082 38450',
-  phoneRaw: '918008238450',
-  whatsappBase: 'https://wa.me/918008238450',
-  email: 'bookings@smcabsandtours.com',
+  phoneHref: 'tel:+918008238450',
+  whatsappNumber: '918008238450',
   baseUrl: 'https://smcabsandtours.com',
-  city: 'Hyderabad',
-  state: 'Telangana',
-  country: 'IN',
-  serviceStates: [
-    'Andhra Pradesh',
-    'Telangana',
-    'Karnataka',
-    'Tamil Nadu',
-    'Kerala',
-  ],
-  responseTime: 'We usually reply on WhatsApp within business hours.',
-  serviceWindow: 'Enquiries accepted daily, including public holidays.',
+  serviceArea: 'Hyderabad, Telangana, Andhra Pradesh and South India',
 }
 
-export const navLinks = [
-  { label: 'Home', to: '/' },
-  { label: 'Destinations', to: '/destinations' },
-  { label: 'Outstation Routes', to: '/routes' },
-  { label: 'About', to: '/about' },
-  { label: 'Contact', to: '/contact' },
-]
+export const waLink = (message) =>
+  `https://wa.me/${company.whatsappNumber}?text=${encodeURIComponent(message)}`
+
+export const defaultEnquiry =
+  'Hello SM Cabs and Tours, I would like to enquire about a cab booking.'

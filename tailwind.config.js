@@ -4,23 +4,20 @@ export default {
   theme: {
     extend: {
       colors: {
-        navy: '#0C2A5B',
-        blue: '#1B75BB',
-        orange: '#F7941D',
-        mist: '#F3F7FC',
-        ink: '#0C2340',
-        slate: '#64748B',
+        navy: '#02225A',
+        blue: '#0A53C2',
+        orange: '#F5860B',
+        sky: '#A1D0F8',
+        mist: '#F4F7FC',
+        ink: '#02225A',
+        slate: '#334155',
       },
       fontFamily: {
-        display: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-      },
-      boxShadow: {
-        card: '0 10px 30px -18px rgba(16, 43, 80, 0.45)',
-        lift: '0 24px 60px -30px rgba(16, 43, 80, 0.55)',
+        display: ['Figtree', 'system-ui', 'sans-serif'],
+        sans: ['Figtree', 'system-ui', 'sans-serif'],
       },
       maxWidth: {
-        content: '1200px',
+        content: '1180px',
       },
     },
   },

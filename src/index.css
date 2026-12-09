@@ -9,87 +9,119 @@
   }
 
   body {
-    @apply bg-white font-sans text-ink antialiased;
-    overflow-x: hidden;
+    @apply bg-white font-sans text-slate antialiased;
   }
 
   h1,
   h2,
   h3,
   h4 {
-    @apply font-display text-navy;
+    @apply font-display text-ink;
     text-wrap: balance;
   }
 
-  p {
-    @apply text-slate;
-  }
-
   :focus-visible {
-    @apply outline-none ring-2 ring-orange ring-offset-2 ring-offset-white;
-  }
-
-  /* Keep in-page anchor targets clear of the sticky header. */
-  [id] {
-    scroll-margin-top: 7rem;
+    @apply outline-none ring-2 ring-orange ring-offset-2;
   }
 }
 
 @layer components {
-  .container-page {
-    @apply mx-auto w-full max-w-content px-4 sm:px-6 lg:px-8;
-  }
-
-  .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-200;
-  }
-
-  .btn-primary {
-    @apply btn bg-orange text-white shadow-card hover:bg-[#e07d1c] hover:shadow-lift;
-  }
-
-  .btn-navy {
-    @apply btn bg-navy text-white hover:bg-blue;
-  }
-
-  .btn-outline {
-    @apply btn border border-navy/20 bg-white text-navy hover:border-navy/40 hover:bg-mist;
-  }
-
-  .btn-ghost-light {
-    @apply btn border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20;
-  }
-
-  .card {
-    @apply rounded-2xl border border-navy/10 bg-white shadow-card transition duration-300;
-  }
-
-  .card-hover {
-    @apply card hover:-translate-y-1 hover:border-navy/20 hover:shadow-lift;
+  .container-x {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8;
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-orange;
+    @apply text-[11px] font-semibold uppercase tracking-[0.2em] text-blue;
   }
 
-  .prose-body p + p {
-    @apply mt-4;
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-orange px-6 py-3 text-sm font-semibold text-ink shadow-sm transition hover:bg-[#D9730A] hover:shadow-md;
   }
 
-  .link-underline {
-    @apply font-semibold text-blue underline decoration-orange/50 decoration-2 underline-offset-4 hover:decoration-orange;
+  .btn-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-ink;
   }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-navy/20 bg-white px-6 py-3 text-sm font-semibold text-navy transition hover:border-navy/40 hover:bg-mist;
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/35 px-6 py-3 text-sm font-semibold text-white transition hover:border-white/70 hover:bg-white/10;
+  }
+
+  .card {
+    @apply rounded-2xl border border-navy/10 bg-white p-6 shadow-[0_1px_2px_rgba(2,34,90,0.04)];
+  }
+
+  .card-hover {
+    @apply transition duration-200 hover:-translate-y-1 hover:border-navy/20 hover:shadow-[0_16px_40px_-24px_rgba(2,34,90,0.45)];
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-navy/15 bg-white px-4 py-3 text-sm text-ink placeholder:text-slate/60 focus:border-blue focus:outline-none focus:ring-2 focus:ring-blue/20;
+  }
+
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-navy/70;
+  }
+
+  .display-title {
+    @apply font-display text-[26px] font-extrabold leading-[1.15] tracking-tight text-navy sm:text-[32px] lg:text-[38px];
+  }
+
+  .section-label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.22em] text-orange;
+  }
+}
+
+/* Scroll reveal: hidden only when JavaScript is available. */
+html.js .reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+html.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+
+  html.js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .animate-fade-up {
+    animation: none;
+  }
+
+  .zoom-parent img {
+    transition: none !important;
+    transform: none !important;
   }
 }

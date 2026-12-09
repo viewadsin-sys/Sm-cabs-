@@ -1,27 +1,15 @@
 import React from 'react'
-import ReactDOM from 'react-dom/client'
-import { BrowserRouter } from 'react-router-dom'
-import App from './App'
+import { createRoot, hydrateRoot } from 'react-dom/client'
+import App from './App.jsx'
 import './index.css'
 
-const container = document.getElementById('root')
-const hasPrerenderedMarkup = container && container.firstElementChild
+document.documentElement.classList.add('js')
 
-if (hasPrerenderedMarkup) {
-  ReactDOM.hydrateRoot(
-    container,
-    <React.StrictMode>
-      <BrowserRouter>
-        <App />
-      </BrowserRouter>
-    </React.StrictMode>,
-  )
+const container = document.getElementById('root')
+const path = window.location.pathname
+
+if (container.hasChildNodes()) {
+  hydrateRoot(container, <App path={path} />)
 } else {
-  ReactDOM.createRoot(container).render(
-    <React.StrictMode>
-      <BrowserRouter>
-        <App />
-      </BrowserRouter>
-    </React.StrictMode>,
-  )
+  createRoot(container).render(<App path={path} />)
 }

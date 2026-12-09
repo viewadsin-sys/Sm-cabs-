@@ -1,38 +1,24 @@
 import { MessageCircle, Phone } from 'lucide-react'
-import { useLocation } from 'react-router-dom'
-import { company } from '../config/company'
-import { enquiryLink, telLink } from '../utils/whatsapp'
-
-function destinationFromPath(pathname) {
-  const segments = pathname.split('/').filter(Boolean)
-  if (segments[0] !== 'destinations' || segments.length < 3) return 'South India'
-  const slug = segments[segments.length - 1]
-  return slug.replace(/-/g, ' ').replace(/\b\w/g, (letter) => letter.toUpperCase())
-}
+import { company, waLink, defaultEnquiry } from '../config/company.js'
 
 export default function FloatingContact() {
-  const { pathname } = useLocation()
-  const destination = destinationFromPath(pathname)
-
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+    <div className="fixed bottom-4 right-4 z-40 flex flex-col gap-2.5 sm:bottom-6 sm:right-6">
       <a
-        href={telLink()}
+        href={company.phoneHref}
+        className="flex h-12 w-12 items-center justify-center rounded-full bg-navy text-white shadow-lg transition hover:bg-ink"
         aria-label={`Call SM Cabs and Tours on ${company.phoneDisplay}`}
-        className="flex items-center gap-2 rounded-full bg-navy px-4 py-3 text-sm font-semibold text-white shadow-lift transition hover:bg-blue focus-visible:ring-white"
       >
         <Phone className="h-5 w-5" aria-hidden="true" />
-        <span className="hidden sm:inline">Call Us</span>
       </a>
       <a
-        href={enquiryLink(destination)}
+        href={waLink(defaultEnquiry)}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label={`Enquire about ${destination} on WhatsApp`}
-        className="flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-lift transition hover:bg-[#1fb955] focus-visible:ring-white"
+        className="flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition hover:bg-[#1eb457]"
+        aria-label="Chat with SM Cabs and Tours on WhatsApp"
       >
         <MessageCircle className="h-5 w-5" aria-hidden="true" />
-        <span className="hidden sm:inline">WhatsApp</span>
       </a>
     </div>
   )

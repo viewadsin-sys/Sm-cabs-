@@ -1,8 +1,7 @@
 node_modules
 dist
 dist-ssr
-dev.log
+*.log
 .DS_Store
+artifacts
 /freebuff-sites-build/
-artifacts/
-preview-static.log
