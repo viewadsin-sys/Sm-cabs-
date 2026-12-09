@@ -135,6 +135,8 @@ const destinationGroups = [
       },
       {
         name: 'Annavaram',
+        href: '/hyderabad-to-annavaram-cab',
+        linkLabel: 'Hyderabad to Annavaram cab service',
         text: 'Plan a pilgrimage visit to Sri Satyanarayana Swamy Temple.',
         image: '/images/annavaram-temple-destination.webp',
         alt: 'Temple with a tall gopuram on a hill surrounded by palm trees',
@@ -169,12 +171,16 @@ const destinationGroups = [
       },
       {
         name: 'Basara',
+        href: '/hyderabad-to-basara-cab',
+        linkLabel: 'Hyderabad to Basara cab service',
         text: 'Explore Gnana Saraswati Temple.',
         image: '/images/basara-temple-godavari-destination.webp',
         alt: 'Temple beside a wide river with stone steps and palm trees',
       },
       {
         name: 'Bhadrachalam',
+        href: '/hyderabad-to-bhadrachalam-cab',
+        linkLabel: 'Hyderabad to Bhadrachalam cab service',
         text: 'Visit Sree Seetharamachandra Swamy Temple.',
         image: '/images/bhadrachalam-temple-destination.webp',
         alt: 'Colourful temple tower beside a river with green trees',
@@ -286,12 +292,16 @@ const routes = [
   },
   {
     name: 'Hyderabad to Basara',
+    href: '/hyderabad-to-basara-cab',
+    linkLabel: 'Hyderabad to Basara cab service',
     text: 'Enquire about a visit to Gnana Saraswati Temple.',
     image: '/images/basara-temple-godavari-destination.webp',
     alt: 'Temple beside a wide river with stone steps and palm trees',
   },
   {
     name: 'Hyderabad to Bhadrachalam',
+    href: '/hyderabad-to-bhadrachalam-cab',
+    linkLabel: 'Hyderabad to Bhadrachalam cab service',
     text: 'Plan a temple journey to Sree Seetharamachandra Swamy Temple.',
     image: '/images/bhadrachalam-temple-destination.webp',
     alt: 'Colourful temple tower beside a river with green trees',
@@ -304,6 +314,8 @@ const routes = [
   },
   {
     name: 'Hyderabad to Annavaram',
+    href: '/hyderabad-to-annavaram-cab',
+    linkLabel: 'Hyderabad to Annavaram cab service',
     text: 'Discuss a pilgrimage journey to Sri Satyanarayana Swamy Temple.',
     image: '/images/annavaram-temple-destination.webp',
     alt: 'Temple with a tall gopuram on a hill surrounded by palm trees',
