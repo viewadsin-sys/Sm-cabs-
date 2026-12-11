@@ -22,13 +22,39 @@ import SrikalahastiCab from './pages/SrikalahastiCab.jsx'
 import YadagiriguttaCab from './pages/YadagiriguttaCab.jsx'
 import BasaraCab from './pages/BasaraCab.jsx'
 import BhadrachalamCab from './pages/BhadrachalamCab.jsx'
+import JogulambaCab from './pages/JogulambaCab.jsx'
 import AnnavaramCab from './pages/AnnavaramCab.jsx'
 import MantralayamCab from './pages/MantralayamCab.jsx'
 import VemulawadaCab from './pages/VemulawadaCab.jsx'
 import MedaramCab from './pages/MedaramCab.jsx'
+import UdupiCab from './pages/UdupiCab.jsx'
+import MurudeshwaraCab from './pages/MurudeshwaraCab.jsx'
+import GokarnaCab from './pages/GokarnaCab.jsx'
 import VijayawadaCab from './pages/VijayawadaCab.jsx'
 import VisakhapatnamCab from './pages/VisakhapatnamCab.jsx'
 import GoaCab from './pages/GoaCab.jsx'
+import OotyCab from './pages/OotyCab.jsx'
+import CoorgCab from './pages/CoorgCab.jsx'
+import KodaikanalCab from './pages/KodaikanalCab.jsx'
+import MunnarCab from './pages/MunnarCab.jsx'
+import VijayawadaToHyderabadCab from './pages/VijayawadaToHyderabadCab.jsx'
+import TirupatiToHyderabadCab from './pages/TirupatiToHyderabadCab.jsx'
+import WarangalToHyderabadCab from './pages/WarangalToHyderabadCab.jsx'
+import SrisailamToHyderabadCab from './pages/SrisailamToHyderabadCab.jsx'
+import MancherialToHyderabadCab from './pages/MancherialToHyderabadCab.jsx'
+import RajahmundryToHyderabadCab from './pages/RajahmundryToHyderabadCab.jsx'
+import BangaloreToHyderabadCab from './pages/BangaloreToHyderabadCab.jsx'
+import KurnoolToHyderabadCab from './pages/KurnoolToHyderabadCab.jsx'
+import KhammamToHyderabadCab from './pages/KhammamToHyderabadCab.jsx'
+import HyderabadToWarangalCab from './pages/HyderabadToWarangalCab.jsx'
+import HyderabadToRajahmundryCab from './pages/HyderabadToRajahmundryCab.jsx'
+import HyderabadToBangaloreCab from './pages/HyderabadToBangaloreCab.jsx'
+import HyderabadToKurnoolCab from './pages/HyderabadToKurnoolCab.jsx'
+import HyderabadToKhammamCab from './pages/HyderabadToKhammamCab.jsx'
+import HyderabadToMancherialCab from './pages/HyderabadToMancherialCab.jsx'
+import HyderabadToYagantiCab from './pages/HyderabadToYagantiCab.jsx'
+import HyderabadSightseeingCab from './pages/HyderabadSightseeingCab.jsx'
+import HyderabadToVikarabadCab from './pages/HyderabadToVikarabadCab.jsx'
 import { corporateAreaBySlug } from './data/corporateAreas.js'
 import { localCabAreaBySlug } from './data/localCabAreas.js'
 import { airportAreaBySlug } from './data/airportAreas.js'
@@ -44,13 +70,39 @@ const pageForPath = (path) => {
   if (path === '/hyderabad-to-yadagirigutta-cab') return YadagiriguttaCab
   if (path === '/hyderabad-to-basara-cab') return BasaraCab
   if (path === '/hyderabad-to-bhadrachalam-cab') return BhadrachalamCab
+  if (path === '/hyderabad-to-jogulamba-cab') return JogulambaCab
   if (path === '/hyderabad-to-annavaram-cab') return AnnavaramCab
   if (path === '/hyderabad-to-mantralayam-cab') return MantralayamCab
   if (path === '/hyderabad-to-vemulawada-cab') return VemulawadaCab
   if (path === '/hyderabad-to-medaram-cab') return MedaramCab
+  if (path === '/hyderabad-to-udupi-cab') return UdupiCab
+  if (path === '/hyderabad-to-murudeshwara-cab') return MurudeshwaraCab
+  if (path === '/hyderabad-to-gokarna-cab') return GokarnaCab
   if (path === '/hyderabad-to-vijayawada-cab') return VijayawadaCab
   if (path === '/hyderabad-to-visakhapatnam-cab') return VisakhapatnamCab
   if (path === '/hyderabad-to-goa-cab') return GoaCab
+  if (path === '/hyderabad-to-ooty-cab') return OotyCab
+  if (path === '/hyderabad-to-coorg-cab') return CoorgCab
+  if (path === '/hyderabad-to-kodaikanal-cab') return KodaikanalCab
+  if (path === '/hyderabad-to-munnar-cab') return MunnarCab
+  if (path === '/vijayawada-to-hyderabad-cab') return VijayawadaToHyderabadCab
+  if (path === '/tirupati-to-hyderabad-cab') return TirupatiToHyderabadCab
+  if (path === '/warangal-to-hyderabad-cab') return WarangalToHyderabadCab
+  if (path === '/srisailam-to-hyderabad-cab') return SrisailamToHyderabadCab
+  if (path === '/mancherial-to-hyderabad-cab') return MancherialToHyderabadCab
+  if (path === '/rajahmundry-to-hyderabad-cab') return RajahmundryToHyderabadCab
+  if (path === '/bangalore-to-hyderabad-cab') return BangaloreToHyderabadCab
+  if (path === '/kurnool-to-hyderabad-cab') return KurnoolToHyderabadCab
+  if (path === '/khammam-to-hyderabad-cab') return KhammamToHyderabadCab
+  if (path === '/hyderabad-to-warangal-cab') return HyderabadToWarangalCab
+  if (path === '/hyderabad-to-rajahmundry-cab') return HyderabadToRajahmundryCab
+  if (path === '/hyderabad-to-bangalore-cab') return HyderabadToBangaloreCab
+  if (path === '/hyderabad-to-kurnool-cab') return HyderabadToKurnoolCab
+  if (path === '/hyderabad-to-khammam-cab') return HyderabadToKhammamCab
+  if (path === '/hyderabad-to-mancherial-cab') return HyderabadToMancherialCab
+  if (path === '/hyderabad-to-yaganti-cab') return HyderabadToYagantiCab
+  if (path === '/hyderabad-sightseeing-cab') return HyderabadSightseeingCab
+  if (path === '/hyderabad-to-vikarabad-cab') return HyderabadToVikarabadCab
   if (path === '/local-cab-services-hyderabad') return LocalCabServices
   if (path === '/outstation-cabs-hyderabad') return OutstationCabs
   if (path === '/airport-cab-services-hyderabad') return AirportCabs

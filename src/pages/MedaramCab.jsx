@@ -1,41 +1,40 @@
 import { useState } from 'react'
 import {
   ArrowRight,
-  Building2,
   CalendarDays,
+  Camera,
   Car,
   Check,
   ChevronRight,
   Clock,
+  Compass,
   MapPin,
   MessageCircle,
   Phone,
   Route as RouteIcon,
-  Send,
   Users,
 } from 'lucide-react'
 import Reveal from '../components/Reveal.jsx'
 import { company, waLink } from '../config/company.js'
 
 const heroImage = '/images/medaram-cab-hero-jatara-shrine-ground.webp'
-const ctaImage = '/images/sammakka-saralamma-sacred-site-medaram.webp'
+const aboutImage = '/images/medaram-shrine-forest-altar.webp'
+const ctaImage = '/images/medaram-cab-hero-jatara-shrine-ground.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Medaram cab booking.',
+  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Medaram cab trip.',
 )
 
 const heroHighlights = [
   'One-Way and Round-Trip Enquiries',
-  'Family and Group Pilgrimage Travel',
-  'Sammakka Saralamma Jatara Trips',
-  'Multiple Vehicle Categories',
+  'Hyderabad Pickup Requests',
+  'Family and Devotee Group Travel',
+  'WhatsApp Booking Support',
 ]
-
-const jataraMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about travel to Sammakka Saralamma Jatara from Hyderabad.'
 
 const journeyTypes = ['One Way', 'Round Trip']
 const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const travelPeriods = ['Regular Day', 'Jatara Period']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -45,112 +44,122 @@ const passengerOptions = [
   'More than 12 passengers',
 ]
 
-const bookingOptions = [
+const travelOptions = [
   {
-    title: 'One-Way Cab Service',
-    text: 'For travellers looking for a cab from Hyderabad to Medaram without arranging a return journey. Share your pickup point and date to discuss the trip.',
+    title: 'One-Way Cab',
+    text: 'For devotees who need a single journey from Hyderabad to Medaram.',
     image: '/images/one-way-outstation-cab.webp',
-    alt: 'White cab travelling on an open highway towards a forest region',
+    alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Medaram.',
+      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Medaram.',
   },
   {
-    title: 'Round-Trip Cab Service',
-    text: 'For customers planning their Medaram visit and the return journey to Hyderabad. Tell us your travel date and the day you want to come back.',
+    title: 'Round-Trip Cab',
+    text: 'For customers who need onward and return travel for the same pilgrimage.',
     image: '/images/round-trip-outstation-cab.webp',
-    alt: 'Cab on a highway with green fields on both sides on a return journey',
+    alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Medaram.',
+      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Medaram.',
   },
   {
-    title: 'Family Pilgrimage Travel',
-    text: 'Enquiry options for families travelling together to Medaram. Share your group size and the luggage you carry.',
+    title: 'Medaram Pilgrimage Trip',
+    text: 'For families and devotees whose main plan is a visit to the Sammakka Saralamma shrine.',
     image: '/images/family-pilgrimage-travel.webp',
-    alt: 'Indian family in traditional clothes walking together on a pilgrimage',
+    alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family pilgrimage cab from Hyderabad to Medaram.',
+      'Hello SM Cabs & Tours, I would like to enquire about a Medaram pilgrimage trip from Hyderabad.',
   },
   {
-    title: 'Group Travel',
-    text: 'Discuss suitable vehicle categories for friends, relatives and larger groups, subject to availability on your travel date.',
-    image: '/images/tempo-traveller-cab-vehicle.webp',
-    alt: 'White tempo traveller minibus parked beside a tree-lined road',
-    icon: Building2,
-    message:
-      'Hello SM Cabs and Tours, I would like to enquire about group travel from Hyderabad to Medaram.',
-  },
-  {
-    title: 'Jatara Travel Planning',
-    text: 'For visitors planning travel during Sammakka Saralamma Jatara. Enquire early and confirm vehicle access, pickup points and local restrictions with the team.',
+    title: 'Medaram Jatara Travel Enquiry',
+    text: 'For travellers who plan their journey during the Sammakka Saralamma Jatara period.',
     image: '/images/medaram-forest-track.webp',
-    alt: 'Red earth track between tall teak trees near the Medaram pilgrimage ground',
+    alt: 'Red earth track between tall trees near the Medaram pilgrimage ground',
     icon: CalendarDays,
-    message: jataraMessage,
+    message:
+      'Hello SM Cabs & Tours, I would like to enquire about travel to Medaram during the Jatara period.',
+  },
+]
+
+const pickupAreas = [
+  'Hitech City',
+  'Gachibowli',
+  'Madhapur',
+  'Kondapur',
+  'Kukatpally',
+  'Miyapur',
+  'Ameerpet',
+  'Banjara Hills',
+  'Jubilee Hills',
+  'Secunderabad',
+  'LB Nagar',
+  'Uppal',
+  'Shamshabad',
+  'Rajiv Gandhi International Airport',
+]
+
+const travelInfo = [
+  {
+    label: 'Private Cab from Hyderabad',
+    text: 'One private vehicle for the whole pilgrimage journey.',
+  },
+  {
+    label: 'Pickup at Your Preferred Location',
+    text: 'Your Hyderabad area, address or landmark, subject to confirmation.',
+  },
+  {
+    label: 'One-Way and Round-Trip Options',
+    text: 'Ask for a single journey or a return trip on your own dates.',
+  },
+  {
+    label: 'Families, Devotees and Small Groups',
+    text: 'Share the passenger count, the luggage and your shrine plan.',
+  },
+  {
+    label: 'Advance Planning for Jatara Periods',
+    text: 'Enquire early. Jatara travel needs more planning than a regular day trip.',
+  },
+  {
+    label: 'Direct Team Communication',
+    text: 'Discuss the timing and the fare on WhatsApp or by phone.',
   },
 ]
 
 const attractions = [
   {
-    name: 'Sammakka Saralamma Sacred Site',
-    text: 'The famous pilgrimage destination associated with the worship of Sammakka and Saralamma. It is the main attraction for visitors travelling to Medaram.',
+    name: 'Sammakka Saralamma Shrine',
+    location: 'Medaram village, Mulugu district',
+    text: 'The shrine at Medaram is the main pilgrimage destination for this route. Devotees revere Sammakka and Saralamma, a mother and daughter, as goddesses, and travel here from Telangana, Andhra Pradesh and other states to offer their prayers. The shrine area holds the sacred altars of both deities and stays at the centre of the village life through the year.',
     image: '/images/sammakka-saralamma-sacred-site-medaram.webp',
-    alt: 'Open-air sacred site under forest trees with flowers and earthen lamps at Medaram',
-  },
-  {
-    name: 'Sammakka Gadde',
-    text: 'An important sacred location associated with Sammakka and the Medaram pilgrimage traditions. Visitors should follow local guidance at the site.',
-    image: '/images/sammakka-gadde-medaram.webp',
-    alt: 'Sacred ground with a low stone platform, saffron flags and bells under sal trees',
-  },
-  {
-    name: 'Saralamma Gadde',
-    text: 'A significant sacred location associated with Saralamma and the local pilgrimage. Check local instructions before you plan the stop.',
-    image: '/images/saralamma-gadde-medaram.webp',
-    alt: 'Shaded woodland shrine with a carved stone image and fresh flowers at Medaram',
+    alt: 'Open-air sacred shrine site under forest trees with flowers at Medaram in Telangana',
+    note: 'Rituals, offerings, darshan arrangements and event facilities are managed by the temple and district authorities. Our team arranges the cab travel only.',
+    cta: 'Enquire About a Shrine Visit',
+    message:
+      'Hello SM Cabs & Tours, I would like to enquire about a visit to the Sammakka Saralamma shrine at Medaram.',
   },
   {
     name: 'Jampanna Vagu',
-    text: 'A stream associated with the Medaram pilgrimage traditions and the surrounding area. Take care near the water and follow local advice.',
+    location: 'Beside the Medaram shrine area',
+    text: 'Jampanna Vagu is the stream that flows beside the shrine area, and it is part of the Medaram pilgrimage tradition. Local tradition names the stream after Jampanna, the son of Sammakka, and devotees treat the water with respect during their visit. On ordinary days the stream is a quiet part of the forest landscape around the village.',
     image: '/images/jampanna-vagu-medaram.webp',
-    alt: 'Shallow rocky stream flowing through dry forest near Medaram',
+    alt: 'Shallow rocky stream flowing through dry forest near the Medaram shrine',
+    note: 'The water level and the access to the stream change with the season and with the crowd. Please follow local advice and the barriers on the ground.',
+    cta: 'Ask About Jampanna Vagu',
+    message:
+      'Hello SM Cabs & Tours, I would like to enquire about Jampanna Vagu on a Medaram trip.',
   },
   {
-    name: 'Medaram Forest Surroundings',
-    text: 'The forest landscape around Medaram contributes to the distinctive natural setting of the pilgrimage destination. Visitors should follow local instructions and permitted access routes.',
-    image: '/images/medaram-forest-track.webp',
-    alt: 'Dense teak forest with a red earth track curving between tall trees at Medaram',
-  },
-  {
-    name: 'Tadvai Forest Region',
-    text: 'A forest region in the wider area that travellers may consider when planning an extended visit, subject to local access rules and travel arrangements.',
-    image: '/images/tadvai-forest-region.webp',
-    alt: 'Rolling forest hills with a small road crossing the valley in the Tadvai region',
-  },
-]
-
-const jataraCards = [
-  {
-    icon: Users,
-    title: 'Family Travel Planning',
-    text: 'Discuss suitable vehicle options for family groups travelling to Medaram together.',
-  },
-  {
-    icon: Building2,
-    title: 'Group Journey Enquiries',
-    text: 'Enquire about appropriate transport for larger groups of relatives and friends.',
-  },
-  {
-    icon: CalendarDays,
-    title: 'Travel Date Planning',
-    text: 'Share your preferred travel date and journey requirements with the team.',
-  },
-  {
-    icon: MapPin,
-    title: 'Pickup and Drop Coordination',
-    text: 'Confirm suitable pickup and drop arrangements with the team before you travel.',
+    name: 'Medaram Jatara Grounds',
+    location: 'Medaram village, around the shrine',
+    text: 'The open grounds around the shrine hold the Sammakka Saralamma Jatara, the large tribal religious gathering that made Medaram known across the region. During the event the grounds fill with devotees, temporary facilities and the arrangements of the district administration. On other days the same area is open ground beside the village.',
+    image: '/images/sammakka-gadde-medaram.webp',
+    alt: 'Sacred ground with a low stone platform and saffron flags under trees at Medaram',
+    note: 'The grounds, the temporary facilities and the vehicle access are set up for the Jatara period only. Do not expect festival facilities on a regular day.',
+    cta: 'Ask About Jatara Travel',
+    message:
+      'Hello SM Cabs & Tours, I would like to enquire about travel to the Medaram Jatara grounds.',
   },
 ]
 
@@ -158,30 +167,35 @@ const vehicles = [
   {
     name: 'Hatchback',
     text: 'A compact category for a small group and light luggage.',
+    use: 'Good for a single traveller or a couple.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
   },
   {
     name: 'Sedan',
-    text: 'A comfortable category for a pilgrimage visit with a small family.',
+    text: 'A comfortable category for a couple, a small family or a short pilgrimage.',
+    use: 'Good for a one-way trip with light luggage.',
     image: '/images/sedan-cab-vehicle.webp',
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
     name: 'SUV',
-    text: 'More room for bags and a longer journey through the forest region.',
+    text: 'More room for passengers and luggage on a long journey.',
+    use: 'Good for families with extra bags.',
     image: '/images/suv-cab-vehicle.webp',
-    alt: 'Black SUV on a mountain road with green hills behind',
+    alt: 'Black SUV on a road with green hills behind',
   },
   {
     name: 'Innova',
-    text: 'A roomy category for family and group pilgrimage enquiries.',
+    text: 'A roomy category for family and group enquiries.',
+    use: 'Good for a family visit or a small group trip.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
   },
   {
     name: 'Tempo Traveller',
-    text: 'A larger vehicle option for group travel enquiries to Medaram.',
+    text: 'A larger vehicle option for group travel enquiries.',
+    use: 'Good for a group journey with many bags.',
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
@@ -189,167 +203,136 @@ const vehicles = [
 
 const reasons = [
   {
+    icon: MessageCircle,
+    title: 'Direct WhatsApp Enquiry',
+    text: 'Send your journey details in one message and keep the conversation in one place.',
+  },
+  {
+    icon: MapPin,
+    title: 'Pickup Location Selection',
+    text: 'Give your preferred Hyderabad area or landmark and confirm it with our team.',
+  },
+  {
     icon: RouteIcon,
-    title: 'One-Way and Round-Trip Enquiries',
-    text: 'Tell us which journey type you need and our team will discuss it with you.',
+    title: 'One-Way and Round-Trip Enquiry Options',
+    text: 'Ask about a single journey or a return trip with your own travel dates.',
   },
   {
     icon: Car,
-    title: 'Multiple Vehicle-Category Choices',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller for the trip.',
+    title: 'Vehicle Category Selection',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller for your group.',
   },
   {
     icon: Users,
-    title: 'Family and Group Travel Enquiries',
-    text: 'Share your passenger count and luggage details before you decide.',
+    title: 'Travel Planning for Pilgrimage Visits',
+    text: 'Share the passenger count, the luggage and the shrine plan before you decide.',
   },
   {
-    icon: MessageCircle,
-    title: 'Convenient WhatsApp Booking Enquiries',
-    text: 'Send your pickup location, date and journey type in one message.',
-  },
-  {
-    icon: CalendarDays,
-    title: 'Flexible Travel Planning Discussions',
-    text: 'Talk about your dates, the route and the stops that suit your group.',
-  },
-  {
-    icon: Send,
-    title: 'Simple Enquiry Process',
-    text: 'Fill the form or message us. Our team replies with the details.',
+    icon: Phone,
+    title: 'Direct Communication with the Team',
+    text: 'Talk to our team on WhatsApp or by phone for the details of your journey.',
   },
 ]
 
 const steps = [
   {
     number: '01',
-    title: 'Share Your Travel Details',
-    text: 'Enter your pickup location, destination and travel date.',
+    title: 'Enter Your Pickup Location and Travel Date',
+    text: 'Add your Hyderabad pickup area and the date you want to travel.',
   },
   {
     number: '02',
-    title: 'Choose Your Vehicle Category',
-    text: 'Select a suitable category for your journey and luggage.',
+    title: 'Select Your Journey Type and Vehicle Category',
+    text: 'Choose one way or round trip, then select the vehicle category you prefer.',
   },
   {
     number: '03',
-    title: 'Discuss Your Requirements',
-    text: 'Confirm fare, vehicle availability and pickup arrangements.',
+    title: 'Send Your Enquiry Through WhatsApp',
+    text: 'Submit the form to open WhatsApp with your details filled in.',
   },
   {
     number: '04',
-    title: 'Receive Booking Confirmation',
-    text: 'Proceed after the business confirms your booking.',
+    title: 'Confirm the Final Booking Details',
+    text: 'Discuss the fare, the pickup time and the trip details with our team. An enquiry is not a confirmed booking.',
   },
 ]
 
 const faqs = [
   {
+    q: 'Where is Medaram located?',
+    a: 'Medaram is a small village in Mulugu district, Telangana, in a forest region to the north-east of Warangal. The Sammakka Saralamma shrine stands in the village, and the Jatara grounds are around the shrine.',
+  },
+  {
     q: 'How can I book a cab from Hyderabad to Medaram?',
-    a: 'Submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+    a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
   },
   {
-    q: 'What is Medaram famous for?',
-    a: 'Medaram is famous for Sammakka Saralamma Jatara, an important tribal religious gathering in Telangana.',
+    q: 'Can I book a one-way cab to Medaram?',
+    a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
   },
   {
-    q: 'Can I book a one-way cab from Hyderabad to Medaram?',
-    a: 'You can enquire about one-way cab arrangements. Confirm availability and applicable charges with the team.',
+    q: 'Can I enquire about a round-trip taxi?',
+    a: 'You can enquire about a round trip between Hyderabad and Medaram. Add your return date, and our team will discuss the arrangement and the time needed at the shrine.',
   },
   {
-    q: 'Are round-trip cabs available for Medaram?',
-    a: 'You can enquire about round-trip arrangements by sharing your travel date and return date.',
+    q: 'What is Sammakka Saralamma Jatara?',
+    a: 'It is a large tribal religious gathering held at Medaram in honour of Sammakka and Saralamma, a mother and daughter revered as goddesses. Devotees from Telangana, Andhra Pradesh and other states attend the event. The Jatara is held periodically, not as a daily or annual festival.',
   },
   {
-    q: 'Can I book a cab during Sammakka Saralamma Jatara?',
-    a: 'You can contact the team to discuss travel arrangements. During Jatara periods, local traffic rules, vehicle access and pickup locations may change, so arrangements must be confirmed before travelling.',
+    q: 'Can I travel to Medaram outside the Jatara period?',
+    a: 'Yes. The shrine can be visited on ordinary days, and those days are usually quieter. Shrine timings and local access can change, so please check the current position before you travel.',
   },
   {
-    q: 'Which vehicles can I enquire about?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories, subject to availability.',
+    q: 'Are travel arrangements different during Jatara?',
+    a: 'Yes. Crowd levels, traffic restrictions, parking arrangements and vehicle access change significantly during Jatara periods. The district administration manages these arrangements, and they can change at short notice. Please check the current official announcements and confirm the pickup and drop points with our team before you travel.',
   },
   {
-    q: 'Can families and groups travel to Medaram?',
-    a: 'You can enquire about suitable vehicle categories based on your passenger count and luggage requirements.',
+    q: 'Can I select my pickup location in Hyderabad?',
+    a: 'Yes. Give your preferred area, address or landmark in the form. Pickup arrangements are subject to confirmation by our team before the journey.',
   },
   {
-    q: 'Are Jatara entry and special arrangements included in the cab booking?',
-    a: 'No such arrangements should be assumed. Confirm pilgrimage-related arrangements through official sources.',
+    q: 'Which vehicle categories can I enquire about?',
+    a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
   },
   {
-    q: 'How can I know the cab fare?',
-    a: `Share your travel date, pickup location, journey type, passenger count and vehicle preference. The team can provide a quote after checking your requirements, or call ${company.phoneDisplay}.`,
+    q: 'How do I confirm my cab booking?',
+    a: `Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you. You can also call ${company.phoneDisplay}.`,
   },
 ]
 
-const relatedDestinations = [
+const relatedRoutes = [
   {
-    name: 'Hyderabad to Tirupati Cab Service',
-    text: 'Tirumala, Tiruchanur and city temples, with one-way and round-trip enquiries.',
-    image: '/images/tirumala-venkateswara-temple.webp',
-    alt: 'South Indian hill temple with a tall golden gopuram at Tirumala',
-    href: '/hyderabad-to-tirupati-cab',
-  },
-  {
-    name: 'Hyderabad to Srisailam Cab Service',
-    text: 'Mallikarjuna Swamy Temple, Srisailam Dam and Pathala Ganga.',
-    image: '/images/srisailam-hero-krishna-river-temple.webp',
-    alt: 'Temple tower above wooded hills and the Krishna river near Srisailam',
-    href: '/hyderabad-to-srisailam-cab',
-  },
-  {
-    name: 'Hyderabad to Srikalahasti Cab Service',
-    text: 'The Vayu Lingam temple, Bharadwaja Tirtham and nearby shrines.',
-    image: '/images/sri-kalahasteeswara-temple.webp',
-    alt: 'Ancient South Indian Shiva temple with a carved gopuram in Srikalahasti',
-    href: '/hyderabad-to-srikalahasti-cab',
-  },
-  {
-    name: 'Hyderabad to Yadagirigutta Cab Service',
-    text: 'The Yadadri hill temple, Surendrapuri and Bhongir Fort on the same route.',
-    image: '/images/yadadri-temple-hill.webp',
-    alt: 'Rocky temple hill with steps up to a temple complex at Yadadri',
-    href: '/hyderabad-to-yadagirigutta-cab',
-  },
-  {
-    name: 'Hyderabad to Basara Cab Service',
-    text: 'Gnana Saraswathi Temple, the Godavari river bank and nearby places.',
-    image: '/images/gnana-saraswathi-temple-basara.webp',
-    alt: 'White and gold Saraswathi temple gopuram at Basara',
-    href: '/hyderabad-to-basara-cab',
+    name: 'Hyderabad to Warangal Cab Service',
+    text: 'Heritage and temple travel enquiries to Warangal in Telangana.',
+    image: '/images/hyderabad-warangal-cab-hero-kakatiya-gateway.webp',
+    alt: 'Kakatiya stone gateway in Warangal, Telangana',
+    href: '/hyderabad-to-warangal-cab',
   },
   {
     name: 'Hyderabad to Bhadrachalam Cab Service',
-    text: 'Sri Sita Ramachandra Swamy Temple, Parnasala and the Godavari river.',
-    image: '/images/sita-ramachandra-swamy-temple-bhadrachalam.webp',
-    alt: 'Rama temple with a tall carved gopuram at Bhadrachalam',
+    text: 'Pilgrimage travel enquiries to the Sri Sita Ramachandra Swamy Temple.',
+    image: '/images/bhadrachalam-temple-destination.webp',
+    alt: 'Sri Sita Ramachandra Swamy Temple beside the Godavari river at Bhadrachalam',
     href: '/hyderabad-to-bhadrachalam-cab',
   },
   {
-    name: 'Hyderabad to Annavaram Cab Service',
-    text: 'Sri Veera Venkata Satyanarayana Swamy Temple on Ratnagiri Hill.',
-    image: '/images/satyanarayana-swamy-temple-annavaram.webp',
-    alt: 'Hill temple with a tall white gopuram at Annavaram',
-    href: '/hyderabad-to-annavaram-cab',
-  },
-  {
-    name: 'Hyderabad to Mantralayam Cab Service',
-    text: 'Sri Raghavendra Swamy Mutt, the Tungabhadra river and nearby places.',
-    image: '/images/raghavendra-swamy-mutt-mantralayam.webp',
-    alt: 'White mutt and temple complex at Mantralayam',
-    href: '/hyderabad-to-mantralayam-cab',
-  },
-  {
     name: 'Hyderabad to Vemulawada Cab Service',
-    text: 'Sri Raja Rajeshwara Swamy Temple and the sacred tank in the temple town.',
+    text: 'Temple travel enquiries to the Sri Raja Rajeshwara Swamy Temple.',
     image: '/images/raja-rajeshwara-swamy-temple-vemulawada.webp',
-    alt: 'South Indian Shiva temple with a tall ornate gopuram at Vemulawada',
+    alt: 'Carved temple tower of the Sri Raja Rajeshwara Swamy Temple at Vemulawada',
     href: '/hyderabad-to-vemulawada-cab',
+  },
+  {
+    name: 'Hyderabad to Basara Cab Service',
+    text: 'Temple travel enquiries to Gnana Saraswati Temple on the Godavari.',
+    image: '/images/basara-cab-hero-godavari-temple.webp',
+    alt: 'Gnana Saraswati Temple at Basara near the Godavari river in Telangana',
+    href: '/hyderabad-to-basara-cab',
   },
 ]
 
 const baseMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Medaram cab.'
+  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Medaram cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -390,20 +373,25 @@ function CompactEnquiryForm() {
 
     const firstError = Object.keys(next)[0]
     if (firstError) {
-      document.getElementById(`medaram-hero-${firstError}`)?.focus()
+      document.getElementById(`hyd-mdr-hero-${firstError}`)?.focus()
       return
     }
 
     const lines = [
       baseMessage,
-      `Pickup location: ${form.pickup}`,
-      `Destination: ${form.destination || 'Medaram'}`,
+      `Pickup: ${form.pickup}`,
+      `Drop: ${form.destination || 'Medaram'}`,
       `Journey type: ${form.tripType}`,
       `Travel date: ${form.travelDate}`,
-      form.passengers && `Number of passengers: ${form.passengers}`,
-    ].filter(Boolean)
+      form.passengers && `Passengers: ${form.passengers}`,
+      '',
+      'Please share the booking details.',
+    ]
+      .filter((line) => line !== false && line !== undefined)
+      .join('\n')
+      .replace(/\n{3,}/g, '\n\n')
 
-    window.open(waLink(lines.join('\n')), '_blank', 'noopener,noreferrer')
+    window.open(waLink(lines), '_blank', 'noopener,noreferrer')
   }
 
   const inputClass = (field) =>
@@ -412,76 +400,76 @@ function CompactEnquiryForm() {
   return (
     <form onSubmit={handleSubmit} noValidate className="grid gap-3.5 sm:grid-cols-2">
       <div>
-        <label className="label" htmlFor="medaram-hero-pickup">
-          Pickup Location
+        <label className="label" htmlFor="hyd-mdr-hero-pickup">
+          Pickup
         </label>
         <input
-          id="medaram-hero-pickup"
+          id="hyd-mdr-hero-pickup"
           type="text"
           value={form.pickup}
           onChange={update('pickup')}
           className={inputClass('pickup')}
           aria-invalid={errors.pickup ? 'true' : undefined}
-          aria-describedby={errors.pickup ? 'medaram-hero-pickup-error' : undefined}
+          aria-describedby={errors.pickup ? 'hyd-mdr-hero-pickup-error' : undefined}
         />
-        {errorText('medaram-hero-pickup-error', errors, 'pickup')}
+        {errorText('hyd-mdr-hero-pickup-error', errors, 'pickup')}
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-hero-destination">
+        <label className="label" htmlFor="hyd-mdr-hero-destination">
           Destination
         </label>
         <input
-          id="medaram-hero-destination"
+          id="hyd-mdr-hero-destination"
           type="text"
-          value={form.destination}
-          onChange={update('destination')}
-          className="field"
+          value="Medaram"
+          readOnly
+          className="field bg-mist text-slate"
         />
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-hero-tripType">
+        <label className="label" htmlFor="hyd-mdr-hero-tripType">
           Journey Type
         </label>
         <select
-          id="medaram-hero-tripType"
+          id="hyd-mdr-hero-tripType"
           value={form.tripType}
           onChange={update('tripType')}
           className={inputClass('tripType')}
           aria-invalid={errors.tripType ? 'true' : undefined}
-          aria-describedby={errors.tripType ? 'medaram-hero-tripType-error' : undefined}
+          aria-describedby={errors.tripType ? 'hyd-mdr-hero-tripType-error' : undefined}
         >
           <option value="">Select journey type</option>
           {journeyTypes.map((type) => (
             <option key={type}>{type}</option>
           ))}
         </select>
-        {errorText('medaram-hero-tripType-error', errors, 'tripType')}
+        {errorText('hyd-mdr-hero-tripType-error', errors, 'tripType')}
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-hero-travelDate">
+        <label className="label" htmlFor="hyd-mdr-hero-travelDate">
           Travel Date
         </label>
         <input
-          id="medaram-hero-travelDate"
+          id="hyd-mdr-hero-travelDate"
           type="date"
           value={form.travelDate}
           onChange={update('travelDate')}
           className={inputClass('travelDate')}
           aria-invalid={errors.travelDate ? 'true' : undefined}
-          aria-describedby={errors.travelDate ? 'medaram-hero-travelDate-error' : undefined}
+          aria-describedby={errors.travelDate ? 'hyd-mdr-hero-travelDate-error' : undefined}
         />
-        {errorText('medaram-hero-travelDate-error', errors, 'travelDate')}
+        {errorText('hyd-mdr-hero-travelDate-error', errors, 'travelDate')}
       </div>
 
       <div className="sm:col-span-2">
-        <label className="label" htmlFor="medaram-hero-passengers">
-          Number of Passengers
+        <label className="label" htmlFor="hyd-mdr-hero-passengers">
+          Passengers
         </label>
         <select
-          id="medaram-hero-passengers"
+          id="hyd-mdr-hero-passengers"
           value={form.passengers}
           onChange={update('passengers')}
           className="field"
@@ -496,7 +484,7 @@ function CompactEnquiryForm() {
       <div className="sm:col-span-2">
         <button type="submit" className="btn-primary w-full">
           <MessageCircle className="h-4 w-4" aria-hidden="true" />
-          Submit Enquiry
+          Enquire Now
         </button>
         <p className="mt-2.5 text-[11.5px] leading-relaxed text-slate">
           This form opens WhatsApp with your details filled in. It is an enquiry, not a confirmed
@@ -511,13 +499,14 @@ function MedaramEnquiryForm() {
   const [form, setForm] = useState({
     name: '',
     mobile: '',
-    pickup: '',
-    destination: 'Medaram',
+    pickup: 'Hyderabad',
+    drop: 'Medaram',
     tripType: '',
     travelDate: '',
     returnDate: '',
     passengers: '',
     vehicle: '',
+    travelPeriod: '',
     requirements: '',
   })
   const [errors, setErrors] = useState({})
@@ -533,9 +522,10 @@ function MedaramEnquiryForm() {
     const next = {}
     if (!form.name.trim()) next.name = 'Please enter your full name.'
     if (!form.mobile.trim()) next.mobile = 'Please enter your mobile number.'
-    else if (!/^[0-9+\s-]{10,15}$/.test(form.mobile.trim()))
-      next.mobile = 'Enter a valid mobile number with 10 to 15 digits.'
+    else if (!/^[6-9][0-9]{9}$/.test(form.mobile.replace(/[\s-]/g, '')))
+      next.mobile = 'Enter a valid 10-digit Indian mobile number.'
     if (!form.pickup.trim()) next.pickup = 'Please enter your pickup location.'
+    if (!form.drop.trim()) next.drop = 'Please keep Medaram as the destination.'
     if (!form.tripType) next.tripType = 'Please choose a journey type.'
     if (!form.travelDate) next.travelDate = 'Please select your travel date.'
     else if (form.travelDate < new Date().toISOString().slice(0, 10))
@@ -544,6 +534,7 @@ function MedaramEnquiryForm() {
       next.returnDate = 'Please select your return date.'
     else if (form.returnDate && form.travelDate && form.returnDate < form.travelDate)
       next.returnDate = 'The return date cannot be before the travel date.'
+    if (!form.passengers) next.passengers = 'Please select the number of passengers.'
     return next
   }
 
@@ -555,26 +546,33 @@ function MedaramEnquiryForm() {
     const firstError = Object.keys(next)[0]
     if (firstError) {
       setStatus('Please check the highlighted fields and send the enquiry again.')
-      document.getElementById(`medaram-${firstError}`)?.focus()
+      document.getElementById(`hyd-mdr-${firstError}`)?.focus()
       return
     }
 
     const lines = [
       baseMessage,
-      `Full name: ${form.name}`,
-      `Mobile number: ${form.mobile}`,
-      `Pickup location: ${form.pickup}`,
-      `Destination: ${form.destination || 'Medaram'}`,
-      `Journey type: ${form.tripType}`,
-      `Travel date: ${form.travelDate}`,
-      form.tripType === 'Round Trip' && form.returnDate && `Return date: ${form.returnDate}`,
-      form.passengers && `Number of passengers: ${form.passengers}`,
-      form.vehicle && `Vehicle preference: ${form.vehicle}`,
-      form.requirements && `Additional requirements: ${form.requirements}`,
-    ].filter(Boolean)
+      '',
+      `Name: ${form.name}`,
+      `Mobile: ${form.mobile}`,
+      `Pickup Location: ${form.pickup || 'Hyderabad'}`,
+      `Destination: ${form.drop || 'Medaram'}`,
+      `Journey Type: ${form.tripType}`,
+      `Travel Date: ${form.travelDate}`,
+      form.tripType === 'Round Trip' && form.returnDate && `Return Date: ${form.returnDate}`,
+      form.passengers && `Passengers: ${form.passengers}`,
+      form.vehicle && `Vehicle Category: ${form.vehicle}`,
+      form.travelPeriod && `Travel Period: ${form.travelPeriod}`,
+      form.requirements && `Additional Requirements: ${form.requirements}`,
+      '',
+      'Please share the booking details and current travel arrangements.',
+    ]
+      .filter((line) => line !== false && line !== undefined)
+      .join('\n')
+      .replace(/\n{3,}/g, '\n\n')
 
-    window.open(waLink(lines.join('\n')), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready in WhatsApp. Send the message to reach our team.')
+    window.open(waLink(lines), '_blank', 'noopener,noreferrer')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
   }
 
   const inputClass = (field) =>
@@ -583,28 +581,28 @@ function MedaramEnquiryForm() {
   return (
     <form onSubmit={handleSubmit} noValidate className="grid gap-4 sm:grid-cols-2">
       <div>
-        <label className="label" htmlFor="medaram-name">
+        <label className="label" htmlFor="hyd-mdr-name">
           Full Name
         </label>
         <input
-          id="medaram-name"
+          id="hyd-mdr-name"
           type="text"
           value={form.name}
           onChange={update('name')}
           placeholder="Your full name"
           className={inputClass('name')}
           aria-invalid={errors.name ? 'true' : undefined}
-          aria-describedby={errors.name ? 'medaram-name-error' : undefined}
+          aria-describedby={errors.name ? 'hyd-mdr-name-error' : undefined}
         />
-        {errorText('medaram-name-error', errors, 'name')}
+        {errorText('hyd-mdr-name-error', errors, 'name')}
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-mobile">
+        <label className="label" htmlFor="hyd-mdr-mobile">
           Mobile Number
         </label>
         <input
-          id="medaram-mobile"
+          id="hyd-mdr-mobile"
           type="tel"
           inputMode="tel"
           value={form.mobile}
@@ -612,118 +610,124 @@ function MedaramEnquiryForm() {
           placeholder="For example, 98765 43210"
           className={inputClass('mobile')}
           aria-invalid={errors.mobile ? 'true' : undefined}
-          aria-describedby={errors.mobile ? 'medaram-mobile-error' : undefined}
+          aria-describedby={errors.mobile ? 'hyd-mdr-mobile-error' : undefined}
         />
-        {errorText('medaram-mobile-error', errors, 'mobile')}
+        {errorText('hyd-mdr-mobile-error', errors, 'mobile')}
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-pickup">
+        <label className="label" htmlFor="hyd-mdr-pickup">
           Pickup Location
         </label>
         <input
-          id="medaram-pickup"
+          id="hyd-mdr-pickup"
           type="text"
           value={form.pickup}
           onChange={update('pickup')}
-          placeholder="For example, Uppal, Hyderabad"
           className={inputClass('pickup')}
           aria-invalid={errors.pickup ? 'true' : undefined}
-          aria-describedby={errors.pickup ? 'medaram-pickup-error' : undefined}
+          aria-describedby={errors.pickup ? 'hyd-mdr-pickup-error' : undefined}
         />
-        {errorText('medaram-pickup-error', errors, 'pickup')}
+        {errorText('hyd-mdr-pickup-error', errors, 'pickup')}
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-destination">
+        <label className="label" htmlFor="hyd-mdr-drop">
           Destination
         </label>
         <input
-          id="medaram-destination"
+          id="hyd-mdr-drop"
           type="text"
-          value={form.destination}
-          onChange={update('destination')}
-          className="field"
+          value="Medaram"
+          readOnly
+          className="field bg-mist text-slate"
+          aria-describedby="hyd-mdr-drop-hint"
         />
+        <p id="hyd-mdr-drop-hint" className="mt-1.5 text-[12px] text-slate">
+          Destination is fixed for this route.
+        </p>
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-tripType">
+        <label className="label" htmlFor="hyd-mdr-tripType">
           Journey Type
         </label>
         <select
-          id="medaram-tripType"
+          id="hyd-mdr-tripType"
           value={form.tripType}
           onChange={update('tripType')}
           className={inputClass('tripType')}
           aria-invalid={errors.tripType ? 'true' : undefined}
-          aria-describedby={errors.tripType ? 'medaram-tripType-error' : undefined}
+          aria-describedby={errors.tripType ? 'hyd-mdr-tripType-error' : undefined}
         >
           <option value="">Select journey type</option>
           {journeyTypes.map((type) => (
             <option key={type}>{type}</option>
           ))}
         </select>
-        {errorText('medaram-tripType-error', errors, 'tripType')}
+        {errorText('hyd-mdr-tripType-error', errors, 'tripType')}
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-travelDate">
+        <label className="label" htmlFor="hyd-mdr-travelDate">
           Travel Date
         </label>
         <input
-          id="medaram-travelDate"
+          id="hyd-mdr-travelDate"
           type="date"
           value={form.travelDate}
           onChange={update('travelDate')}
           className={inputClass('travelDate')}
           aria-invalid={errors.travelDate ? 'true' : undefined}
-          aria-describedby={errors.travelDate ? 'medaram-travelDate-error' : undefined}
+          aria-describedby={errors.travelDate ? 'hyd-mdr-travelDate-error' : undefined}
         />
-        {errorText('medaram-travelDate-error', errors, 'travelDate')}
+        {errorText('hyd-mdr-travelDate-error', errors, 'travelDate')}
       </div>
 
       {form.tripType === 'Round Trip' && (
         <div>
-          <label className="label" htmlFor="medaram-returnDate">
+          <label className="label" htmlFor="hyd-mdr-returnDate">
             Return Date
           </label>
           <input
-            id="medaram-returnDate"
+            id="hyd-mdr-returnDate"
             type="date"
             value={form.returnDate}
             onChange={update('returnDate')}
             className={inputClass('returnDate')}
             aria-invalid={errors.returnDate ? 'true' : undefined}
-            aria-describedby={errors.returnDate ? 'medaram-returnDate-error' : undefined}
+            aria-describedby={errors.returnDate ? 'hyd-mdr-returnDate-error' : undefined}
           />
-          {errorText('medaram-returnDate-error', errors, 'returnDate')}
+          {errorText('hyd-mdr-returnDate-error', errors, 'returnDate')}
         </div>
       )}
 
       <div>
-        <label className="label" htmlFor="medaram-passengers">
+        <label className="label" htmlFor="hyd-mdr-passengers">
           Number of Passengers
         </label>
         <select
-          id="medaram-passengers"
+          id="hyd-mdr-passengers"
           value={form.passengers}
           onChange={update('passengers')}
-          className="field"
+          className={inputClass('passengers')}
+          aria-invalid={errors.passengers ? 'true' : undefined}
+          aria-describedby={errors.passengers ? 'hyd-mdr-passengers-error' : undefined}
         >
           <option value="">Select passengers</option>
           {passengerOptions.map((item) => (
             <option key={item}>{item}</option>
           ))}
         </select>
+        {errorText('hyd-mdr-passengers-error', errors, 'passengers')}
       </div>
 
       <div>
-        <label className="label" htmlFor="medaram-vehicle">
-          Vehicle Preference
+        <label className="label" htmlFor="hyd-mdr-vehicle">
+          Vehicle Category
         </label>
         <select
-          id="medaram-vehicle"
+          id="hyd-mdr-vehicle"
           value={form.vehicle}
           onChange={update('vehicle')}
           className="field"
@@ -736,15 +740,42 @@ function MedaramEnquiryForm() {
       </div>
 
       <div className="sm:col-span-2">
-        <label className="label" htmlFor="medaram-requirements">
+        <label className="label" htmlFor="hyd-mdr-travelPeriod">
+          Travel Period
+        </label>
+        <select
+          id="hyd-mdr-travelPeriod"
+          value={form.travelPeriod}
+          onChange={update('travelPeriod')}
+          className="field"
+        >
+          <option value="">Select travel period</option>
+          {travelPeriods.map((item) => (
+            <option key={item}>{item}</option>
+          ))}
+        </select>
+        {form.travelPeriod === 'Jatara Period' && (
+          <p
+            id="hyd-mdr-travelPeriod-note"
+            className="mt-2 rounded-xl border border-orange/40 bg-orange/5 px-3.5 py-3 text-[12.5px] leading-relaxed text-navy"
+          >
+            Please confirm the current access, traffic and parking arrangements with our team before
+            you travel. Crowd levels, vehicle restrictions and local facilities change during Jatara
+            periods. Check the official announcements from the district administration too.
+          </p>
+        )}
+      </div>
+
+      <div className="sm:col-span-2">
+        <label className="label" htmlFor="hyd-mdr-requirements">
           Additional Requirements
         </label>
         <textarea
-          id="medaram-requirements"
+          id="hyd-mdr-requirements"
           rows="3"
           value={form.requirements}
           onChange={update('requirements')}
-          placeholder="For example, Jatara travel, an early morning start or luggage details."
+          placeholder="For example, an early pickup, extra luggage, a return plan or a Jatara travel question."
           className="field resize-y"
         />
       </div>
@@ -760,7 +791,7 @@ function MedaramEnquiryForm() {
           aria-live="polite"
         >
           {status ||
-            'This form opens WhatsApp with your details filled in. No information is stored on this website. Vehicle availability and fares are confirmed by our team.'}
+            'This form opens WhatsApp with your details filled in. No information is stored on this website. Fares and vehicle availability are confirmed by our team.'}
         </p>
       </div>
     </form>
@@ -780,8 +811,8 @@ export default function MedaramCab() {
           fetchpriority="high"
           className="absolute inset-0 -z-10 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/88 to-navy/45" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy/85 via-navy/25 to-navy/50" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/78 to-navy/30" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-navy/80 via-navy/15 to-navy/40" />
 
         <div className="container-x pb-14 pt-8 sm:pb-16 sm:pt-10 lg:pb-20">
           <nav aria-label="Breadcrumb">
@@ -812,14 +843,14 @@ export default function MedaramCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Pilgrimage Cab Services
+                Medaram Pilgrimage, Mulugu District
               </p>
 
               <h1
-                className="animate-fade-up mt-4 font-display text-[34px] font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[52px]"
+                className="animate-fade-up mt-4 font-display text-[30px] font-extrabold leading-[1.08] tracking-tight text-white sm:text-[40px] lg:text-[46px]"
                 style={{ animationDelay: '130ms' }}
               >
-                Hyderabad to Medaram Cab Service
+                Hyderabad to Medaram Cab Service – Travel to Sammakka Saralamma Temple
               </h1>
 
               <div
@@ -831,11 +862,8 @@ export default function MedaramCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a pilgrimage from Hyderabad to Medaram? SM Cabs &amp; Tours helps you enquire
-                about suitable cab options for your journey to the sacred Sammakka Saralamma pilgrimage
-                destination in Telangana. Whether you are travelling with family, friends or a group,
-                share your travel requirements and discuss one-way or round-trip arrangements with our
-                team.
+                Plan your journey from Hyderabad to Medaram with SM Cabs &amp; Tours. Enquire about a
+                private cab for your pilgrimage to the sacred Sammakka Saralamma shrine.
               </p>
 
               <div
@@ -844,14 +872,14 @@ export default function MedaramCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to book a Hyderabad to Medaram cab.',
+                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Medaram cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                  Book Your Medaram Cab
+                  Plan Your Medaram Trip
                 </a>
                 <a href={whatsappNow} target="_blank" rel="noopener noreferrer" className="btn-light">
                   WhatsApp Enquiry
@@ -871,7 +899,10 @@ export default function MedaramCab() {
                 style={{ animationDelay: '400ms' }}
               >
                 {heroHighlights.map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-[13px] font-medium text-white/85">
+                  <li
+                    key={item}
+                    className="flex items-start gap-2 text-[13px] font-medium text-white/85"
+                  >
                     <Check className="mt-0.5 h-4 w-4 shrink-0 text-orange" aria-hidden="true" />
                     {item}
                   </li>
@@ -900,9 +931,9 @@ export default function MedaramCab() {
       <section className="border-b border-navy/10 bg-white">
         <div className="container-x grid gap-3 py-5 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            'Medaram Pilgrimage Travel',
+            'Hyderabad to Medaram Route',
             'One-Way and Round Trip',
-            'Family and Group Enquiries',
+            'Medaram Pilgrimage Trips',
             'WhatsApp Booking Support',
           ].map((item) => (
             <div key={item} className="flex items-center gap-2 text-[13px] font-medium text-navy">
@@ -914,72 +945,87 @@ export default function MedaramCab() {
       </section>
 
       {/* About */}
-      <section id="about-medaram" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+      <section id="about-route" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
-            <p className="section-label">About This Journey</p>
-            <h2 className="mt-3 display-title">Book a Cab from Hyderabad to Medaram</h2>
+            <p className="section-label">Medaram, Mulugu District</p>
+            <h2 className="mt-3 display-title">About Medaram and the Sammakka Saralamma Shrine</h2>
 
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
-                Medaram is a small village in the forest area of Telangana and an important tribal
-                pilgrimage destination. Devotees travel here through the year to visit the sacred sites
-                linked with Sammakka and Saralamma.
+                Medaram is a small village in Mulugu district, Telangana, in a forest region
+                north-east of Warangal. Devotees travel here through the year for the shrine of
+                Sammakka and Saralamma, and the village is best known for the tribal religious
+                gathering held at this site.
               </p>
               <p>
-                Medaram is best known for Sammakka Saralamma Jatara, an important tribal religious
-                gathering in Telangana. The event draws large numbers of devotees and has deep cultural
-                and religious importance for the region.
+                Sammakka and Saralamma are revered as a mother and a daughter. Devotees describe them
+                as Koya tribal women who gave their lives for their people, and they worship the two
+                as goddesses. The shrine area holds the sacred altars of both deities, and pilgrims
+                treat the ground around them with deep respect.
               </p>
               <p>
-                A private cab keeps your group together for the whole journey. Pickup from your home or
-                another point in Hyderabad can be discussed with our team, and the luggage stays in the
-                vehicle.
+                The Sammakka Saralamma Jatara is a major tribal religious gathering at Medaram.
+                Devotees come from Telangana, Andhra Pradesh and other states, and the event is
+                central to the identity of the region. The Jatara takes place periodically, not as a
+                daily festival and not every year, so the village stays quiet for most of the calendar
+                and becomes very busy during a Jatara period.
               </p>
               <p>
-                Medaram cab enquiries can be made for a one-way drop or for a round trip with a return
-                to Hyderabad. Share your travel date, return date and the number of travellers so the
-                team can discuss the arrangement.
+                During the Jatara, crowd levels, access arrangements, transport restrictions and local
+                facilities change significantly. The district administration manages the roads, the
+                parking areas and the public arrangements for the event, and these can change at short
+                notice. Please check the current official announcements before you travel, and confirm
+                the pickup and drop points with our team.
               </p>
               <p>
-                The vehicle category depends on the passenger count and luggage. An individual or a
-                couple may ask about a Hatchback or Sedan, a family about an SUV or Innova, and a larger
-                group about a Tempo Traveller. Availability is confirmed for your date.
+                Our team arranges the cab travel only. Shrine rituals, offerings, darshan
+                arrangements, accommodation and the event facilities are managed by the temple and the
+                district authorities, so please contact them for those details.
               </p>
-              <p>
-                Travel during Jatara periods and travel on other days are different plans. On ordinary
-                days the journey is calmer, and the local sites can be visited at an easy pace. During
-                major Jatara periods, local traffic restrictions, route diversions and parking
-                arrangements can change at short notice. Check the official local announcements and
-                confirm the permitted pickup and drop points before you travel.
-              </p>
+              <ul className="grid gap-2.5 pt-1 text-sm text-navy sm:grid-cols-2">
+                {[
+                  'Hyderabad to Medaram cab enquiries',
+                  'One-way and round-trip options',
+                  'Family and devotee group travel',
+                  'Jatara period travel planning',
+                  'Hyderabad pickup requests',
+                  'WhatsApp booking support',
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-orange" aria-hidden="true" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
               <p>
                 Read more about our{' '}
                 <a
                   href="/pilgrimage-tour-packages-hyderabad"
                   className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
                 >
-                  pilgrimage cab services
+                  pilgrimage tour packages
                 </a>
-                ,{' '}
+                , the{' '}
                 <a
                   href="/outstation-cabs-hyderabad"
                   className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
                 >
-                  outstation travel options
+                  outstation cab services
                 </a>{' '}
-                and other{' '}
+                and the{' '}
                 <a
-                  href="/destinations"
+                  href="/hyderabad-to-warangal-cab"
                   className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
                 >
-                  destinations from Hyderabad
+                  Hyderabad to Warangal route
                 </a>
                 .
               </p>
               <p className="text-[13px] leading-relaxed text-slate">
-                Travel distance, journey time and fare depend on your pickup point, the route and the
-                vehicle. Share your details with our team to discuss the fare and availability.
+                Journey distance, travel time and fare depend on your pickup point, the route and the
+                vehicle. Travel conditions also change during a Jatara period, so no distance, timing
+                or price is fixed on this page.
               </p>
             </div>
 
@@ -990,15 +1036,15 @@ export default function MedaramCab() {
               className="btn-primary mt-7"
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
-              Enquire About This Journey
+              Enquire About a Medaram Trip
             </a>
           </Reveal>
 
           <Reveal delay={120}>
             <figure className="overflow-hidden rounded-[28px] border border-navy/10">
               <img
-                src="/images/sammakka-saralamma-sacred-site-medaram.webp"
-                alt="Open-air sacred site under forest trees with flowers and earthen lamps at Medaram"
+                src={aboutImage}
+                alt="Low stone shrine altar with saffron cloth and garlands under trees at Medaram"
                 width="1184"
                 height="880"
                 loading="lazy"
@@ -1011,7 +1057,9 @@ export default function MedaramCab() {
                 <p className="mt-1 text-sm font-semibold text-navy">Hyderabad to Medaram</p>
               </div>
               <div className="rounded-2xl border border-navy/10 bg-mist px-4 py-3">
-                <p className="text-[11px] font-semibold uppercase tracking-wide text-blue">Contact</p>
+                <p className="text-[11px] font-semibold uppercase tracking-wide text-blue">
+                  Contact
+                </p>
                 <p className="mt-1 text-sm font-semibold text-navy">{company.phoneDisplay}</p>
               </div>
             </div>
@@ -1019,20 +1067,158 @@ export default function MedaramCab() {
         </div>
       </section>
 
-      {/* Booking options */}
-      <section id="booking-options" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
+      {/* Sightseeing */}
+      <section id="sightseeing" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Cab Booking Options</p>
-            <h2 className="mt-3 display-title">Choose Your Hyderabad to Medaram Travel Option</h2>
+            <p className="section-label">Pilgrimage Attractions</p>
+            <h2 className="mt-3 display-title">Sammakka Saralamma Shrine and the Medaram Sites</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Pick the option that fits your pilgrimage plan. Each option starts a WhatsApp enquiry, and
-              our team replies with the details.
+              The shrine, the stream beside it and the Jatara grounds sit in and around the village,
+              so they belong to the same visit. Tell our team which places you want to see, and the
+              pickup time and the plan can be discussed.
             </p>
           </Reveal>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {bookingOptions.map((item, index) => (
+            {attractions.map((place, index) => (
+              <Reveal key={place.name} delay={index * 40}>
+                <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]">
+                  <div className="overflow-hidden">
+                    <img
+                      src={place.image}
+                      alt={place.alt}
+                      width="1184"
+                      height="880"
+                      loading="lazy"
+                      className="h-48 w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col p-5">
+                    <p className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-blue">
+                      {place.location}
+                    </p>
+                    <h3 className="mt-1.5 font-display text-[16.5px] font-bold leading-snug text-navy">
+                      {place.name}
+                    </h3>
+                    <p className="mt-2 text-[13px] leading-relaxed text-slate">{place.text}</p>
+                    <p className="mt-2 flex-1 text-[12.5px] leading-relaxed text-slate">
+                      {place.note}
+                    </p>
+                    <a
+                      href={waLink(place.message)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-flex items-center gap-1.5 self-start text-[12.5px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                      {place.cta}
+                    </a>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-navy/10 bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
+            <p className="max-w-2xl text-[12.5px] leading-relaxed text-slate">
+              We list only the places that are part of a Medaram pilgrimage. The forest area around
+              Medaram has other villages and forest roads, but we do not offer them as fixed stops
+              until the access and the route are checked for your travel date. Shrine rituals,
+              offerings, accommodation and festival facilities are not part of a cab enquiry.
+            </p>
+            <a
+              href={waLink(
+                'Hello SM Cabs & Tours, I would like to enquire about a Medaram trip with a stop at Jampanna Vagu.',
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary shrink-0"
+            >
+              <Camera className="h-4 w-4" aria-hidden="true" />
+              Plan a Medaram Trip
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Cab travel */}
+      <section id="cab-travel" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+        <div className="container-x grid gap-10 lg:grid-cols-2 lg:gap-16">
+          <Reveal>
+            <p className="section-label">Private Cab Travel</p>
+            <h2 className="mt-3 display-title">Hyderabad to Medaram Cab Travel</h2>
+            <div className="mt-4 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
+              <p>
+                A private cab gives your family one vehicle for the whole journey and lets you set
+                the pace of the day. Share your pickup area, your travel date and the number of
+                passengers, and our team will discuss the travel plan with you.
+              </p>
+              <p>
+                Pickup from your preferred Hyderabad location is arranged subject to confirmation.
+                Tell us your street, colony or a nearby landmark so the pickup point can be agreed.
+                You can also ask about one-way and round-trip options and choose a vehicle category
+                that fits your group.
+              </p>
+              <p>
+                Travel during a Jatara period is not the same as travel on a regular day. Festival
+                traffic restrictions, parking arrangements and vehicle access can differ from normal
+                travel conditions, and the district administration can change them at short notice.
+                Please verify the current arrangements before you travel, and confirm the pickup and
+                drop points with our team.
+              </p>
+              <p>
+                Journey distance and travel time depend on the route, the traffic and the stops you
+                plan. Fares and timings are confirmed by our team during the enquiry, so no price is
+                fixed on this page.
+              </p>
+            </div>
+            <a
+              href={waLink(
+                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Medaram cab travel plan.',
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary mt-7"
+            >
+              <RouteIcon className="h-4 w-4" aria-hidden="true" />
+              Discuss Your Travel Plan
+            </a>
+          </Reveal>
+
+          <Reveal delay={100}>
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {travelInfo.map((item) => (
+                <li key={item.label} className="rounded-xl border border-navy/10 bg-mist p-4">
+                  <p className="text-sm font-semibold text-navy">{item.label}</p>
+                  <p className="mt-1 text-[12.5px] leading-relaxed text-slate">{item.text}</p>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-[12.5px] leading-relaxed text-slate">
+              Pickup arrangements, vehicle options and fares are subject to confirmation by our team.
+              This section explains the enquiry process and does not promise availability for a
+              travel date.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Trip options */}
+      <section id="travel-options" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
+        <div className="container-x">
+          <Reveal className="max-w-2xl">
+            <p className="section-label">Trip Options</p>
+            <h2 className="mt-3 display-title">Medaram Trip Options</h2>
+            <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
+              Pick the option that fits your plan. Each option starts a WhatsApp enquiry, and our
+              team replies with the travel options. No price or package inclusion is fixed on this
+              page.
+            </p>
+          </Reveal>
+
+          <div className="mt-10 grid gap-5 sm:grid-cols-2">
+            {travelOptions.map((item, index) => (
               <Reveal key={item.title} delay={index * 50}>
                 <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-32px_rgba(2,34,90,0.45)]">
                   <div className="overflow-hidden">
@@ -1070,130 +1256,35 @@ export default function MedaramCab() {
         </div>
       </section>
 
-      {/* Places to visit */}
-      <section id="medaram-attractions" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+      {/* Hyderabad pickup */}
+      <section id="pickup-locations" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Places to Visit</p>
-            <h2 className="mt-3 display-title">Explore Medaram and Its Important Pilgrimage Attractions</h2>
+            <p className="section-label">Pickup in Hyderabad</p>
+            <h2 className="mt-3 display-title">Hyderabad Pickup Locations</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A Medaram journey can include the sacred sites and the forest area around them. Tell us
-              what you want to cover so our team can discuss the plan with you.
+              These are common areas that travellers ask about. Tell us your street, your colony or a
+              nearby landmark so the pickup point can be discussed.
             </p>
           </Reveal>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {attractions.map((item, index) => (
-              <Reveal key={item.name} delay={index * 40}>
-                <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]">
-                  <div className="overflow-hidden">
-                    <img
-                      src={item.image}
-                      alt={item.alt}
-                      width="1184"
-                      height="880"
-                      loading="lazy"
-                      className="h-44 w-full object-cover transition duration-700 ease-out group-hover:scale-105"
-                    />
-                  </div>
-                  <div className="flex flex-1 flex-col p-5">
-                    <h3 className="font-display text-[15.5px] font-bold leading-snug text-navy">
-                      {item.name}
-                    </h3>
-                    <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
-                    <a
-                      href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Medaram cab trip.`,
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
-                    >
-                      <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
-                      Plan Your Visit
-                    </a>
-                  </div>
-                </article>
+          <div className="mt-9 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {pickupAreas.map((area, index) => (
+              <Reveal key={area} delay={index * 25}>
+                <div className="flex items-center gap-3 rounded-xl border border-navy/10 bg-mist px-4 py-3.5 transition hover:border-blue/40 hover:shadow-[0_16px_30px_-24px_rgba(2,34,90,0.5)]">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-navy text-orange">
+                    <MapPin className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <span className="text-sm font-semibold text-navy">{area}</span>
+                </div>
               </Reveal>
             ))}
           </div>
 
-          <p className="mt-8 max-w-3xl rounded-xl border border-navy/10 bg-mist px-4 py-3 text-[13px] leading-relaxed text-slate">
-            Special darshan, rituals, accommodation, festival arrangements, forest entry and sightseeing
-            admission are not part of the cab service. Please check the current local arrangements and
-            follow the instructions of the local authorities.
+          <p className="mt-5 rounded-xl border border-orange/30 bg-orange/5 p-4 text-[12.5px] leading-relaxed text-navy">
+            The exact pickup point and the pickup arrangements must be confirmed during the enquiry.
+            This list is not a list of confirmed pickup points.
           </p>
-        </div>
-      </section>
-
-      {/* Jatara travel */}
-      <section
-        id="jatara-travel"
-        className="relative isolate scroll-mt-24 overflow-hidden bg-navy py-16 sm:py-20 lg:py-24"
-      >
-        <img
-          src="/images/medaram-forest-track.webp"
-          alt="Red earth track between tall teak trees near the Medaram pilgrimage ground"
-          width="1184"
-          height="880"
-          loading="lazy"
-          className="absolute inset-0 -z-10 h-full w-full object-cover opacity-30"
-        />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-navy via-navy/95 to-navy" />
-
-        <div className="container-x">
-          <Reveal className="max-w-3xl">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-orange">
-              Sammakka Saralamma Jatara
-            </p>
-            <h2 className="mt-3 font-display text-[27px] font-extrabold leading-tight text-white sm:text-[34px] lg:text-[40px]">
-              Plan Your Journey to Sammakka Saralamma Jatara from Hyderabad
-            </h2>
-            <p className="mt-5 text-[15px] leading-relaxed text-white/75 sm:text-base">
-              Medaram is widely known for Sammakka Saralamma Jatara, an important tribal religious
-              gathering in Telangana. Visitors travelling from Hyderabad can enquire about suitable cab
-              arrangements for their pilgrimage.
-            </p>
-          </Reveal>
-
-          <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {jataraCards.map((card, index) => {
-              const Icon = card.icon
-              return (
-                <Reveal key={card.title} delay={index * 60}>
-                  <div className="h-full rounded-2xl border border-white/12 bg-white/[0.06] p-5 backdrop-blur-sm">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-orange text-white">
-                      <Icon className="h-4 w-4" aria-hidden="true" />
-                    </span>
-                    <h3 className="mt-3.5 font-display text-[15px] font-bold text-white">
-                      {card.title}
-                    </h3>
-                    <p className="mt-2 text-[13px] leading-relaxed text-white/65">{card.text}</p>
-                  </div>
-                </Reveal>
-              )
-            })}
-          </div>
-
-          <Reveal delay={120}>
-            <div className="mt-7 flex flex-col gap-5 rounded-2xl border border-orange/40 bg-orange/[0.08] p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
-              <p className="max-w-2xl text-[13px] leading-relaxed text-white/85">
-                <span className="font-semibold text-orange">Please note: </span>
-                During major Jatara periods, traffic management, vehicle entry, parking and local
-                transport rules may change. Please check official local announcements and confirm
-                permitted pickup and drop locations before travelling.
-              </p>
-              <a
-                href={waLink(jataraMessage)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary shrink-0"
-              >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                Enquire About Jatara Travel
-              </a>
-            </div>
-          </Reveal>
         </div>
       </section>
 
@@ -1202,10 +1293,10 @@ export default function MedaramCab() {
         <div className="container-x">
           <Reveal className="max-w-2xl">
             <p className="section-label">Vehicle Categories</p>
-            <h2 className="mt-3 display-title">Choose a Suitable Cab for Your Medaram Trip</h2>
+            <h2 className="mt-3 display-title">Choose a Suitable Cab Category</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Choose a vehicle category while sending your enquiry. Our team confirms the options
-              available for your travel date.
+              Choose a category while sending your enquiry. Our team confirms the vehicle options
+              available for your travel dates.
             </p>
           </Reveal>
 
@@ -1225,10 +1316,13 @@ export default function MedaramCab() {
                   </div>
                   <div className="flex flex-1 flex-col p-5">
                     <h3 className="font-display text-lg font-bold text-navy">{vehicle.name}</h3>
-                    <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate">{vehicle.text}</p>
+                    <p className="mt-2 flex-1 text-[12.5px] leading-relaxed text-blue">
+                      {vehicle.use}
+                    </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Medaram trip.`,
+                        `Hello SM Cabs & Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Medaram trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1263,6 +1357,11 @@ export default function MedaramCab() {
               </div>
             </Reveal>
           </div>
+
+          <p className="mt-6 text-[12.5px] leading-relaxed text-slate">
+            Vehicle models, seating and availability change from time to time. Please confirm the
+            vehicle options with our team during the enquiry.
+          </p>
         </div>
       </section>
 
@@ -1271,9 +1370,7 @@ export default function MedaramCab() {
         <div className="container-x">
           <Reveal className="max-w-2xl">
             <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">
-              Why Enquire with SM Cabs &amp; Tours for Your Medaram Journey?
-            </h2>
+            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1303,9 +1400,10 @@ export default function MedaramCab() {
         <div className="container-x">
           <Reveal className="max-w-2xl">
             <p className="section-label">How to Book</p>
-            <h2 className="mt-3 display-title">Book Your Hyderabad to Medaram Taxi in Four Simple Steps</h2>
+            <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A short conversation on WhatsApp is enough to discuss your pilgrimage journey.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
+              Cabs &amp; Tours verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1344,28 +1442,32 @@ export default function MedaramCab() {
       </section>
 
       {/* Enquiry form */}
-      <section id="medaram-enquiry" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+      <section id="enquiry" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
           <Reveal>
-            <p className="section-label">Cab Enquiry</p>
-            <h2 className="mt-3 display-title">Get a Quote for Hyderabad to Medaram Cab Booking</h2>
+            <p className="section-label">Booking Enquiry</p>
+            <h2 className="mt-3 display-title">Hyderabad to Medaram Enquiry Form</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Fill in your journey details and send the enquiry on WhatsApp. Our team replies with the
-              available options, fare and booking confirmation.
+              Fill in your journey details and send the enquiry on WhatsApp. Our team replies with
+              the available options, the fare and the next steps.
             </p>
 
             <ul className="mt-6 space-y-3 text-sm text-slate">
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-orange" aria-hidden="true" />
-                Add your pickup location in Hyderabad.
+                Add a pickup landmark in Hyderabad for your journey.
               </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-orange" aria-hidden="true" />
-                Choose your travel date and journey type.
+                Choose your travel date and the return date for a round trip.
               </li>
               <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-orange" aria-hidden="true" />
-                List the sacred sites and stops in your plan.
+                <CalendarDays className="mt-0.5 h-4 w-4 shrink-0 text-orange" aria-hidden="true" />
+                Tell us if you travel on a regular day or during a Jatara period.
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Compass className="mt-0.5 h-4 w-4 shrink-0 text-orange" aria-hidden="true" />
+                Ask about a stop at Jampanna Vagu or the Jatara grounds in the form.
               </li>
             </ul>
 
@@ -1391,13 +1493,13 @@ export default function MedaramCab() {
         <div className="container-x grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <Reveal>
             <p className="section-label">Questions</p>
-            <h2 className="mt-3 display-title">Hyderabad to Medaram Cab Service – FAQs</h2>
+            <h2 className="mt-3 display-title">Hyderabad to Medaram Cab – FAQs</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate">
-              Have another question about the Medaram journey? Send it to us on WhatsApp.
+              Have another question about this route? Send it to us on WhatsApp.
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Medaram cab booking.',
+                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Medaram cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1429,19 +1531,19 @@ export default function MedaramCab() {
         </div>
       </section>
 
-      {/* Related destinations */}
-      <section id="related-destinations" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
+      {/* Related routes */}
+      <section id="related-routes" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Related Destinations</p>
-            <h2 className="mt-3 display-title">Explore More Pilgrimage Cab Services from Hyderabad</h2>
+            <p className="section-label">Related Routes</p>
+            <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more temple journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
             </p>
           </Reveal>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {relatedDestinations.map((item, index) => (
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {relatedRoutes.map((item, index) => (
               <Reveal key={item.name} delay={index * 40}>
                 <a
                   href={item.href}
@@ -1462,7 +1564,7 @@ export default function MedaramCab() {
                       {item.name}
                     </h3>
                     <p className="mt-2 flex-1 text-[12.5px] leading-relaxed text-slate">{item.text}</p>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition group-hover:gap-2.5 group-hover:text-navy">
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-blue transition group-hover:gap-2.5 group-hover:text-navy">
                       View cab service
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </span>
@@ -1481,10 +1583,10 @@ export default function MedaramCab() {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
-              href="/pilgrimage-tour-packages-hyderabad"
+              href="/outstation-cabs-hyderabad"
               className="inline-flex items-center gap-1.5 font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
             >
-              Pilgrimage tour packages
+              Outstation cab services
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
@@ -1495,9 +1597,9 @@ export default function MedaramCab() {
       <section id="contact" className="relative isolate scroll-mt-24 overflow-hidden bg-navy">
         <img
           src={ctaImage}
-          alt="Sacred pilgrimage site under forest trees at Medaram"
-          width="1184"
-          height="880"
+          alt="Shrine ground and forest at Medaram in Telangana"
+          width="1392"
+          height="752"
           loading="lazy"
           className="absolute inset-0 -z-10 h-full w-full object-cover"
         />
@@ -1506,41 +1608,38 @@ export default function MedaramCab() {
 
         <div className="container-x py-16 sm:py-20 lg:py-24">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Book Your Medaram Cab</p>
+            <p className="section-label">Book Your Hyderabad to Medaram Cab</p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
-              Planning Your Medaram Pilgrimage from Hyderabad?
+              Planning Your Medaram Pilgrimage?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Plan your journey with SM Cabs &amp; Tours. Share your travel requirements and enquire
-              about suitable cab options for your visit to Medaram.
+              Enquire about your Hyderabad to Medaram cab journey with SM Cabs &amp; Tours.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href="#medaram-enquiry" className="btn-primary">
+              <a href={whatsappNow} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                Enquire About Your Cab
+                Enquire on WhatsApp
               </a>
-              <a href={whatsappNow} target="_blank" rel="noopener noreferrer" className="btn-light">
-                WhatsApp Now
+              <a href={company.phoneHref} className="btn-light">
+                <Phone className="h-4 w-4" aria-hidden="true" />
+                Call {company.phoneDisplay}
               </a>
             </div>
 
             <p className="mt-4 text-[13px] text-white/60">
-              Prefer to talk first? Call{' '}
-              <a
-                href={company.phoneHref}
-                className="font-semibold text-orange underline underline-offset-4"
-              >
-                {company.phoneDisplay}
-              </a>
-              .
+              Or{' '}
+              <a href="#enquiry" className="font-semibold text-orange underline underline-offset-4">
+                fill the enquiry form
+              </a>{' '}
+              and send your details on WhatsApp.
             </p>
           </Reveal>
         </div>
       </section>
 
       {/* Trust line */}
-      <section className="bg-mist">
+      <section className="bg-white">
         <div className="container-x py-6 text-center text-[13px] text-slate">
           <p>
             {company.name} — Your Journey, Our Responsibility. Vehicle availability and fares are

@@ -55,6 +55,11 @@ const routes = [
     priority: '0.8',
   },
   {
+    path: '/hyderabad-to-jogulamba-cab',
+    out: 'hyderabad-to-jogulamba-cab/index.html',
+    priority: '0.8',
+  },
+  {
     path: '/hyderabad-to-annavaram-cab',
     out: 'hyderabad-to-annavaram-cab/index.html',
     priority: '0.8',
@@ -75,6 +80,21 @@ const routes = [
     priority: '0.8',
   },
   {
+    path: '/hyderabad-to-udupi-cab',
+    out: 'hyderabad-to-udupi-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-murudeshwara-cab',
+    out: 'hyderabad-to-murudeshwara-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-gokarna-cab',
+    out: 'hyderabad-to-gokarna-cab/index.html',
+    priority: '0.8',
+  },
+  {
     path: '/hyderabad-to-vijayawada-cab',
     out: 'hyderabad-to-vijayawada-cab/index.html',
     priority: '0.8',
@@ -87,6 +107,116 @@ const routes = [
   {
     path: '/hyderabad-to-goa-cab',
     out: 'hyderabad-to-goa-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-ooty-cab',
+    out: 'hyderabad-to-ooty-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-coorg-cab',
+    out: 'hyderabad-to-coorg-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-kodaikanal-cab',
+    out: 'hyderabad-to-kodaikanal-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-munnar-cab',
+    out: 'hyderabad-to-munnar-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/vijayawada-to-hyderabad-cab',
+    out: 'vijayawada-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/tirupati-to-hyderabad-cab',
+    out: 'tirupati-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/warangal-to-hyderabad-cab',
+    out: 'warangal-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/srisailam-to-hyderabad-cab',
+    out: 'srisailam-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/mancherial-to-hyderabad-cab',
+    out: 'mancherial-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/rajahmundry-to-hyderabad-cab',
+    out: 'rajahmundry-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/bangalore-to-hyderabad-cab',
+    out: 'bangalore-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/kurnool-to-hyderabad-cab',
+    out: 'kurnool-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/khammam-to-hyderabad-cab',
+    out: 'khammam-to-hyderabad-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-warangal-cab',
+    out: 'hyderabad-to-warangal-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-rajahmundry-cab',
+    out: 'hyderabad-to-rajahmundry-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-bangalore-cab',
+    out: 'hyderabad-to-bangalore-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-kurnool-cab',
+    out: 'hyderabad-to-kurnool-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-khammam-cab',
+    out: 'hyderabad-to-khammam-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-mancherial-cab',
+    out: 'hyderabad-to-mancherial-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-yaganti-cab',
+    out: 'hyderabad-to-yaganti-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-sightseeing-cab',
+    out: 'hyderabad-sightseeing-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-vikarabad-cab',
+    out: 'hyderabad-to-vikarabad-cab/index.html',
     priority: '0.8',
   },
   {
