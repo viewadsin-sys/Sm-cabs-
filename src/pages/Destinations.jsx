@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { ArrowRight, ChevronRight, MapPin, MessageCircle, Phone, Plus } from 'lucide-react'
 import Reveal from '../components/Reveal.jsx'
+import ReturnRouteGroup from '../components/ReturnRouteGroup.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
 
 const heroImage = '/images/destinations-hero-south-india.webp'
@@ -996,6 +997,13 @@ export default function Destinations() {
           </div>
         </div>
       </section>
+
+      {/* Return journeys to Hyderabad */}
+      <ReturnRouteGroup
+        label="Routes That End in Hyderabad"
+        intro="Planning the trip home? These pages cover journeys from a city or temple town back to Hyderabad, with the same enquiry process as every other route."
+        tone="white"
+      />
 
       {/* Explore by state */}
       <section id="explore-by-state" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">

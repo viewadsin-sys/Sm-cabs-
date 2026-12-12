@@ -13,6 +13,7 @@ import {
   Users,
 } from 'lucide-react'
 import Reveal from '../components/Reveal.jsx'
+import ReturnRouteGroup from '../components/ReturnRouteGroup.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
 import { localCabAreas } from '../data/localCabAreas.js'
 import { airportAreas } from '../data/airportAreas.js'
@@ -612,6 +613,13 @@ export default function Services() {
           </div>
         </div>
       </section>
+
+      {/* Return journeys to Hyderabad */}
+      <ReturnRouteGroup
+        label="One-Way Routes Into Hyderabad"
+        intro="Some journeys end in Hyderabad. These route pages cover the return direction, for travel from a nearby city or temple town back to the city."
+        tone="mist"
+      />
 
       {/* Vehicle preferences */}
       <section id="vehicles" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
