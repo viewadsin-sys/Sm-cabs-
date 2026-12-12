@@ -162,6 +162,60 @@ const transferRoutesBase = [
     image: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
     alt: 'White SUV cab on a highway through green hills at sunrise',
   },
+  {
+    name: 'Hyderabad Airport to Dammaiguda',
+    text: 'Airport transfer enquiries for Dammaiguda and nearby areas.',
+    image: '/images/point-to-point-city-cab.webp',
+    alt: 'White sedan cab waiting beside a city street with modern buildings behind it',
+  },
+  {
+    name: 'Hyderabad Airport to Yapral',
+    text: 'Airport transfer enquiries for the Yapral area.',
+    image: '/images/local-cab-service-hyderabad-city.webp',
+    alt: 'White city cab on a road with office buildings and trees in Hyderabad',
+  },
+  {
+    name: 'Hyderabad Airport to Sainikpuri',
+    text: 'Airport transfer enquiries for Sainikpuri and nearby areas.',
+    image: '/images/local-cab-hero-hyderabad-city.webp',
+    alt: 'White sedan cab on a city road at dusk with modern office towers behind',
+  },
+  {
+    name: 'Hyderabad Airport to Alwal',
+    text: 'Airport transfer enquiries for Alwal and nearby locations.',
+    image: '/images/hourly-cab-rental-city-stops.webp',
+    alt: 'Silver sedan cab parked outside a shopping mall entrance in the city',
+  },
+  {
+    name: 'Hyderabad Airport to Tellapur',
+    text: 'Airport transfer enquiries for the Tellapur area.',
+    image: '/images/airport-city-transfer-road.webp',
+    alt: 'White cab on a wide city road with palm trees and office buildings beside it',
+  },
+  {
+    name: 'Hyderabad Airport to Bachupally',
+    text: 'Airport transfer enquiries for Bachupally and nearby areas.',
+    image: '/images/full-day-cab-family-city.webp',
+    alt: 'White SUV cab waiting on a tree-lined avenue with a family and bags beside it',
+  },
+  {
+    name: 'Hyderabad Airport to Chandanagar',
+    text: 'Airport transfer enquiries for the Chandanagar area.',
+    image: '/images/local-cab-driver-ready.webp',
+    alt: 'Driver standing beside a clean white cab on a quiet city street',
+  },
+  {
+    name: 'Hyderabad Airport to Nallagandla',
+    text: 'Airport transfer enquiries for Nallagandla and nearby areas.',
+    image: '/images/corporate-cab-business-travel.webp',
+    alt: 'Business traveller stepping into a sedan cab outside a modern office building',
+  },
+  {
+    name: 'Hyderabad Airport to AS Rao Nagar',
+    text: 'Airport transfer enquiries for AS Rao Nagar and nearby areas.',
+    image: '/images/hyderabad-sightseeing-tour.webp',
+    alt: 'Historic monument with four tall minarets and large arches in Hyderabad',
+  },
 ]
 
 const transferRoutes = transferRoutesBase.map((route) => ({

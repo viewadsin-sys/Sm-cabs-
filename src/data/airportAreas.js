@@ -118,6 +118,87 @@ const areas = [
     image: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
     imageAlt: 'White SUV cab on a highway through green hills at sunrise',
   },
+  {
+    slug: 'dammaiguda',
+    name: 'Dammaiguda',
+    descriptor: 'residential area in north-east Hyderabad',
+    sentence:
+      'Dammaiguda is a residential area in north-east Hyderabad, so an airport transfer from here crosses the city to reach Shamshabad.',
+    image: '/images/point-to-point-city-cab.webp',
+    imageAlt: 'White sedan cab waiting beside a city street with modern buildings behind it',
+  },
+  {
+    slug: 'yapral',
+    name: 'Yapral',
+    descriptor: 'residential area in north-east Hyderabad',
+    sentence:
+      'Yapral is a residential area in north-east Hyderabad, and airport pickup enquiries here often include early morning arrivals.',
+    image: '/images/local-cab-service-hyderabad-city.webp',
+    imageAlt: 'White city cab on a road with office buildings and trees in Hyderabad',
+  },
+  {
+    slug: 'sainikpuri',
+    name: 'Sainikpuri',
+    descriptor: 'residential area in Secunderabad',
+    sentence:
+      'Sainikpuri is a residential area in Secunderabad, and airport drops from here are usually planned around the flight time.',
+    image: '/images/local-cab-hero-hyderabad-city.webp',
+    imageAlt: 'White sedan cab on a city road at dusk with modern office towers behind',
+  },
+  {
+    slug: 'alwal',
+    name: 'Alwal',
+    descriptor: 'residential and commercial area in north Hyderabad',
+    sentence:
+      'Alwal is a residential and commercial area in north Hyderabad, and airport transfers from here cover a longer city route.',
+    image: '/images/hourly-cab-rental-city-stops.webp',
+    imageAlt: 'Silver sedan cab parked outside a shopping mall entrance in the city',
+  },
+  {
+    slug: 'tellapur',
+    name: 'Tellapur',
+    descriptor: 'residential area in west Hyderabad',
+    sentence:
+      'Tellapur is a residential area in west Hyderabad, and airport drops from here often start before the morning traffic builds.',
+    image: '/images/airport-city-transfer-road.webp',
+    imageAlt: 'White cab on a wide city road with palm trees and office buildings beside it',
+  },
+  {
+    slug: 'bachupally',
+    name: 'Bachupally',
+    descriptor: 'residential area in north-west Hyderabad',
+    sentence:
+      'Bachupally is a residential area in north-west Hyderabad, and families here often enquire about airport transfers with luggage.',
+    image: '/images/full-day-cab-family-city.webp',
+    imageAlt: 'White SUV cab waiting on a tree-lined avenue with a family and bags beside it',
+  },
+  {
+    slug: 'chandanagar',
+    name: 'Chandanagar',
+    descriptor: 'residential and commercial area in north-west Hyderabad',
+    sentence:
+      'Chandanagar is a residential and commercial area in north-west Hyderabad, close to the Miyapur side of the city.',
+    image: '/images/local-cab-driver-ready.webp',
+    imageAlt: 'Driver standing beside a clean white cab on a quiet city street',
+  },
+  {
+    slug: 'nallagandla',
+    name: 'Nallagandla',
+    descriptor: 'residential area in west Hyderabad',
+    sentence:
+      'Nallagandla is a residential area in west Hyderabad, and airport enquiries here often include hotel and guest pickups.',
+    image: '/images/corporate-cab-business-travel.webp',
+    imageAlt: 'Business traveller stepping into a sedan cab outside a modern office building',
+  },
+  {
+    slug: 'as-rao-nagar',
+    name: 'AS Rao Nagar',
+    descriptor: 'residential and commercial area in north-east Hyderabad',
+    sentence:
+      'AS Rao Nagar is a residential and commercial area in north-east Hyderabad, and airport transfers from here cover the full city route.',
+    image: '/images/hyderabad-sightseeing-tour.webp',
+    imageAlt: 'Historic monument with four tall minarets and large arches in Hyderabad',
+  },
 ]
 
 export const airportAreas = areas.map((area) => ({

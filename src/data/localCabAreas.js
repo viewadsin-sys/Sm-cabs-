@@ -112,6 +112,69 @@ const areas = [
     sentence:
       'Shamshabad is near Rajiv Gandhi International Airport, so airport transfers and city-to-airport rides are common here.',
   },
+  {
+    slug: 'dammaiguda',
+    name: 'Dammaiguda',
+    descriptor: 'residential area in north-east Hyderabad',
+    sentence:
+      'Dammaiguda is a residential area in north-east Hyderabad, near Sainikpuri and the Secunderabad side of the city.',
+  },
+  {
+    slug: 'yapral',
+    name: 'Yapral',
+    descriptor: 'residential area in north-east Hyderabad',
+    sentence:
+      'Yapral is a residential area near Sainikpuri and Bolarum, in the north-east part of Hyderabad.',
+  },
+  {
+    slug: 'sainikpuri',
+    name: 'Sainikpuri',
+    descriptor: 'residential area in Secunderabad',
+    sentence:
+      'Sainikpuri is a residential area in Secunderabad, and local travel enquiries here often include shopping trips and appointments.',
+  },
+  {
+    slug: 'alwal',
+    name: 'Alwal',
+    descriptor: 'residential and commercial area in north Hyderabad',
+    sentence:
+      'Alwal is a residential and commercial area in north Hyderabad, close to Secunderabad.',
+  },
+  {
+    slug: 'tellapur',
+    name: 'Tellapur',
+    descriptor: 'residential area in west Hyderabad',
+    sentence:
+      'Tellapur is a residential area on the west side of Hyderabad, near Gachibowli and Nallagandla.',
+  },
+  {
+    slug: 'bachupally',
+    name: 'Bachupally',
+    descriptor: 'residential area in north-west Hyderabad',
+    sentence:
+      'Bachupally is a residential area in north-west Hyderabad, near Miyapur and Nizampet.',
+  },
+  {
+    slug: 'chandanagar',
+    name: 'Chandanagar',
+    descriptor: 'residential and commercial area in north-west Hyderabad',
+    sentence:
+      'Chandanagar is a residential and commercial area in north-west Hyderabad, close to Miyapur.',
+  },
+  {
+    slug: 'nallagandla',
+    name: 'Nallagandla',
+    descriptor: 'residential area in west Hyderabad',
+    sentence:
+      'Nallagandla is a residential area in west Hyderabad, near Tellapur and Gachibowli.',
+  },
+  {
+    slug: 'as-rao-nagar',
+    name: 'AS Rao Nagar',
+    descriptor: 'residential and commercial area in north-east Hyderabad',
+    sentence:
+      'AS Rao Nagar is a residential and commercial area in north-east Hyderabad, close to Sainikpuri and Secunderabad.',
+  },
 ]
 
 export const localCabAreas = areas.map((area) => ({
