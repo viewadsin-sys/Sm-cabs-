@@ -121,6 +121,12 @@ export const pages = {
     ],
     image: '/images/services-hero-premium-cab-highway.webp',
     imageAlt: 'Premium white SUV with a driver on a palm-lined South Indian highway at golden hour',
+    service: {
+      name: 'Cab and Travel Services in Hyderabad',
+      type: 'Cab booking and travel enquiry services',
+      description:
+        'Enquiries for local cabs, airport transfers, outstation trips, pilgrimage journeys, holiday travel and corporate cab services from Hyderabad.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
@@ -257,6 +263,12 @@ export const pages = {
     ],
     image: '/images/local-cab-hero-hyderabad-city.webp',
     imageAlt: 'White sedan cab on a Hyderabad city road at dusk with modern office towers behind',
+    service: {
+      name: 'Local Cab Services in Hyderabad',
+      type: 'Local cab booking and city travel enquiries',
+      description:
+        'Local cab enquiries in Hyderabad for point-to-point rides, hourly rentals, full-day city travel and multi-stop journeys.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Local Cab Services', path: '/local-cab-services-hyderabad' },
@@ -324,6 +336,12 @@ export const pages = {
     ],
     image: '/images/outstation-hero-indian-highway.webp',
     imageAlt: 'White SUV travelling on a scenic Indian highway at sunrise with palm trees and hills',
+    service: {
+      name: 'Outstation Cabs from Hyderabad',
+      type: 'Outstation cab booking enquiries',
+      description:
+        'Outstation cab enquiries from Hyderabad to destinations across Telangana, Andhra Pradesh and South India, including one-way and round-trip journeys.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Outstation Cabs', path: '/outstation-cabs-hyderabad' },
@@ -392,6 +410,12 @@ export const pages = {
     ],
     image: '/images/airport-cab-terminal-dusk.webp',
     imageAlt: 'White sedan cab waiting outside a modern airport terminal at dusk',
+    service: {
+      name: 'Airport Cab Services in Hyderabad',
+      type: 'Airport pickup and drop cab enquiries',
+      description:
+        'Airport transfer enquiries between Hyderabad city and Rajiv Gandhi International Airport at Shamshabad, based on pickup address and flight schedule.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Airport Cabs', path: '/airport-cab-services-hyderabad' },
@@ -460,6 +484,12 @@ export const pages = {
     ],
     image: '/images/pilgrimage-hero-south-india-temple.webp',
     imageAlt: 'South Indian temple gopuram at golden hour with carved stone towers and pilgrims',
+    service: {
+      name: 'Pilgrimage Tour Packages from Hyderabad',
+      type: 'Temple and pilgrimage travel enquiries',
+      description:
+        'Pilgrimage travel enquiries from Hyderabad to temples such as Tirupati, Srisailam, Srikalahasti and Yadagirigutta.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Pilgrimage Tours', path: '/pilgrimage-tour-packages-hyderabad' },
@@ -526,6 +556,12 @@ export const pages = {
     ],
     image: '/images/holiday-hero-south-india.webp',
     imageAlt: 'Green hills, a lake and a winding road at sunrise on a South India holiday route',
+    service: {
+      name: 'Holiday Packages from Hyderabad',
+      type: 'Holiday and sightseeing travel enquiries',
+      description:
+        'Holiday travel enquiries from Hyderabad for family trips, weekend getaways, hill stations and multi-destination journeys.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Holiday Packages', path: '/holiday-packages-from-hyderabad' },
@@ -592,6 +628,12 @@ export const pages = {
     ],
     image: '/images/corporate-hero-business-travel.webp',
     imageAlt: 'Business professional opening the door of a premium cab outside a modern office building',
+    service: {
+      name: 'Corporate Cab Services in Hyderabad',
+      type: 'Employee transportation and business travel enquiries',
+      description:
+        'Corporate cab enquiries in Hyderabad for employee pickup and drop, office travel and business journeys.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Corporate Cab Services', path: '/corporate-cab-services-hyderabad' },
@@ -645,6 +687,12 @@ export const pages = {
     keywords: oneWayService.keywords,
     image: oneWayService.heroImage,
     imageAlt: oneWayService.heroAlt,
+    service: {
+      name: oneWayService.name,
+      type: 'One-way intercity cab enquiries',
+      description:
+        'One-way cab enquiries from Hyderabad to intercity destinations, based on your pickup and drop locations.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
@@ -658,6 +706,12 @@ export const pages = {
     keywords: roundTripService.keywords,
     image: roundTripService.heroImage,
     imageAlt: roundTripService.heroAlt,
+    service: {
+      name: roundTripService.name,
+      type: 'Round-trip cab booking enquiries',
+      description:
+        'Round-trip cab enquiries from Hyderabad for return journeys, family trips and pilgrimage travel.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
@@ -671,6 +725,12 @@ export const pages = {
     keywords: multiDayService.keywords,
     image: multiDayService.heroImage,
     imageAlt: multiDayService.heroAlt,
+    service: {
+      name: multiDayService.name,
+      type: 'Multi-day tour travel enquiries',
+      description:
+        'Multi-day tour cab enquiries from Hyderabad for journeys that cover several destinations.',
+    },
     breadcrumb: [
       { name: 'Home', path: '/' },
       { name: 'Services', path: '/services' },
@@ -4598,6 +4658,45 @@ export function buildSeo(path = '/') {
       }
     : null
 
+  // A service page names its own service, with the same phone number as WhatsApp.
+  const serviceNode =
+    page.service || page.services
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          '@id': `${url}#service`,
+          name: page.service?.name || 'Cab and Travel Services in Hyderabad',
+          serviceType: page.service?.type || 'Cab booking and travel enquiry services',
+          description: page.service?.description || page.description,
+          url,
+          // Point at the one LocalBusiness node in the head. Do not repeat it here.
+          provider: { '@id': `${company.baseUrl}/#localbusiness` },
+          areaServed: [
+            { '@type': 'City', name: 'Hyderabad' },
+            { '@type': 'State', name: 'Telangana' },
+            { '@type': 'State', name: 'Andhra Pradesh' },
+            { '@type': 'Place', name: 'South India' },
+          ],
+          ...(page.services
+            ? {
+                hasOfferCatalog: {
+                  '@type': 'OfferCatalog',
+                  name: 'SM Cabs & Tours Services',
+                  itemListElement: page.services.map((item) => ({
+                    '@type': 'Offer',
+                    itemOffered: {
+                      '@type': 'Service',
+                      name: item.name,
+                      description: item.description,
+                      provider: { '@id': `${company.baseUrl}/#organization` },
+                    },
+                  })),
+                },
+              }
+            : {}),
+        }
+      : null
+
   const tags = [
     `<title>${escapeAttr(page.title)}</title>`,
     `<meta name="description" content="${escapeAttr(page.description)}" />`,
@@ -4640,37 +4739,8 @@ export function buildSeo(path = '/') {
           })}</script>`,
         ]
       : []),
-    ...(page.services
-      ? [
-          `<script type="application/ld+json">${JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'Service',
-            '@id': `${url}#service`,
-            name: 'Cab and Travel Services in Hyderabad',
-            serviceType: 'Cab booking and travel enquiry services',
-            url,
-            provider: { '@id': `${company.baseUrl}/#organization` },
-            areaServed: [
-              { '@type': 'City', name: 'Hyderabad' },
-              { '@type': 'State', name: 'Telangana' },
-              { '@type': 'State', name: 'Andhra Pradesh' },
-              { '@type': 'Place', name: 'South India' },
-            ],
-            hasOfferCatalog: {
-              '@type': 'OfferCatalog',
-              name: 'SM Cabs & Tours Services',
-              itemListElement: page.services.map((item) => ({
-                '@type': 'Offer',
-                itemOffered: {
-                  '@type': 'Service',
-                  name: item.name,
-                  description: item.description,
-                  provider: { '@id': `${company.baseUrl}/#organization` },
-                },
-              })),
-            },
-          })}</script>`,
-        ]
+    ...(serviceNode
+      ? [`<script type="application/ld+json">${JSON.stringify(serviceNode)}</script>`]
       : []),
     ...(page.aboutPage
       ? [
