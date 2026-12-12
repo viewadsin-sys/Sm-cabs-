@@ -234,6 +234,15 @@ const states = [
               href: '/hyderabad-to-udupi-cab',
         linkLabel: 'Hyderabad to Udupi cab service',
 },
+      {
+        id: 'bangalore',
+        name: 'Bangalore',
+        text: 'A city journey to Bengaluru for work, family or a short stay.',
+        image: '/images/bangalore-palace.webp',
+        alt: 'Bangalore Palace with its towers and gardens in Bengaluru, Karnataka',
+        href: '/hyderabad-to-bangalore-cab',
+        linkLabel: 'Hyderabad to Bangalore cab service',
+      },
     ],
   },
   {
@@ -395,6 +404,14 @@ const routes = [
     text: 'Discuss a pilgrimage journey to Sri Satyanarayana Swamy Temple.',
     image: '/images/annavaram-temple-destination.webp',
     alt: 'Temple with a tall gopuram on a hill surrounded by palm trees',
+  },
+  {
+    name: 'Hyderabad to Bangalore Cab',
+    href: '/hyderabad-to-bangalore-cab',
+    linkLabel: 'Hyderabad to Bangalore cab service',
+    text: 'An intercity journey to Bengaluru for work, family or a city visit.',
+    image: '/images/hyderabad-bangalore-highway-journey.webp',
+    alt: 'Highway between Hyderabad and Bangalore with trees on both sides',
   },
 ]
 

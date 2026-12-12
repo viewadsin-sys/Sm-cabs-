@@ -696,12 +696,22 @@ export const statePages = {
         cta: 'Explore Kodaikanal',
         state: 'Tamil Nadu',
       },
+      {
+        name: 'Thanjavur',
+        title: 'Hyderabad to Thanjavur Cab Service',
+        text: "Discover Thanjavur, home to the Brihadeeswara Temple and the city's royal palace.",
+        image: '/images/thanjavur-cab-hero-brihadeeswara-temple.webp',
+        alt: 'Brihadeeswara Temple in Thanjavur with its tall carved stone tower at golden hour',
+        href: '/hyderabad-to-thanjavur-cab',
+        cta: 'Explore Thanjavur',
+        state: 'Tamil Nadu',
+      },
     ],
 
     faqs: [
       {
         q: 'What are the popular tourist destinations in Tamil Nadu?',
-        a: 'Travellers often ask about Madurai, Kanyakumari, Kanchipuram, Tiruvannamalai, Kumbakonam, Ooty and Kodaikanal. Our team can discuss the route and the time needed for each one.',
+        a: 'Travellers often ask about Madurai, Kanyakumari, Kanchipuram, Tiruvannamalai, Kumbakonam, Ooty, Kodaikanal and Thanjavur. Our team can discuss the route and the time needed for each one.',
       },
       {
         q: 'Can I book a cab from Hyderabad to Madurai?',

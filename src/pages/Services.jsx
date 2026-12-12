@@ -75,6 +75,11 @@ const serviceSections = [
       label: 'Read more about outstation cabs from Hyderabad',
       href: '/outstation-cabs-hyderabad',
     },
+    routes: [
+      { name: 'Hyderabad to Bangalore', href: '/hyderabad-to-bangalore-cab' },
+      { name: 'Bangalore to Hyderabad', href: '/bangalore-to-hyderabad-cab' },
+    ],
+    routesLabel: 'Bangalore route pages',
   },
   {
     id: 'airport-transfers',
@@ -332,6 +337,26 @@ function ServiceBlock({ service, index }) {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </p>
+          )}
+
+          {service.routes && (
+            <div className="mt-5 rounded-2xl border border-navy/10 bg-mist px-4 py-3.5">
+              <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-orange">
+                {service.routesLabel || 'Route pages'}
+              </p>
+              <ul className="mt-2.5 flex flex-wrap gap-x-3 gap-y-1.5">
+                {service.routes.map((route) => (
+                  <li key={route.href}>
+                    <a
+                      href={route.href}
+                      className="text-[13px] font-medium text-blue underline decoration-blue/30 underline-offset-4 transition hover:text-navy"
+                    >
+                      {route.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           )}
 
           {service.areas && (
