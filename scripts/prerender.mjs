@@ -490,6 +490,15 @@ for (const route of routes) {
   </url>`)
 }
 
+// A copy inside a folder, so a host worker can serve the page for unknown paths.
+// The clean URL /404.html is redirected by some hosts, and /404/ is not.
+await mkdir(path.join(dist, '404'), { recursive: true })
+await writeFile(
+  path.join(dist, '404', 'index.html'),
+  await readFile(path.join(dist, '404.html'), 'utf8'),
+  'utf8',
+)
+
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.join('\n')}
