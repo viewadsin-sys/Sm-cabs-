@@ -18,6 +18,7 @@ import {
   Phone,
 } from 'lucide-react'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
+import { destinationPaths } from '../data/links.js'
 
 const trust = ['Outstation Travel', 'Pilgrimage Journeys', 'Sightseeing Trips', 'One-Way & Round Trips']
 
@@ -72,7 +73,7 @@ const destinations = [
     image: '/images/hyderabad-to-tirupati-cab-service.webp',
     alt: 'South Indian temple gopuram against a blue sky, a pilgrimage destination near Tirupati',
     text: 'Plan a spiritual journey to Tirumala, Tirupati, Kanipakam, Kapila Theertham, Chandragiri and nearby attractions.',
-    href: '/hyderabad-to-tirupati-cab',
+    page: 'Tirupati',
     linkLabel: 'Hyderabad to Tirupati cab service',
   },
   {
@@ -80,7 +81,7 @@ const destinations = [
     image: '/images/srisailam-pilgrimage-tour.webp',
     alt: 'A dam across a wide river with forested hills, the setting of Srisailam',
     text: 'Explore the spiritual and natural attractions of Srisailam, including Mallikarjuna Swamy Temple, Bhramaramba Temple, Pathala Ganga and Srisailam Dam.',
-    href: '/hyderabad-to-srisailam-cab',
+    page: 'Srisailam',
     linkLabel: 'Hyderabad to Srisailam cab service',
   },
   {
@@ -88,7 +89,7 @@ const destinations = [
     image: '/images/araku-valley-tour-destination.webp',
     alt: 'Green coffee plantation hills with light mist in a valley near Araku',
     text: 'Discover the scenic beauty of Araku Valley, Borra Caves, Katiki Waterfalls, Ananthagiri and coffee plantations.',
-    href: '/hyderabad-to-araku-cab',
+    page: 'Araku Valley',
     linkLabel: 'Hyderabad to Araku Valley cab service',
   },
   {
@@ -96,7 +97,7 @@ const destinations = [
     image: '/images/vijayawada-tour-destination.webp',
     alt: 'A river barrage with water flowing over the gates and hills behind, near Vijayawada',
     text: 'Visit Kanaka Durga Temple, Prakasam Barrage, Mangalagiri and nearby destinations around Vijayawada.',
-    href: '/hyderabad-to-vijayawada-cab',
+    page: 'Vijayawada',
     linkLabel: 'Hyderabad to Vijayawada cab service',
   },
   {
@@ -104,7 +105,7 @@ const destinations = [
     image: '/images/hyderabad-sightseeing-tour.webp',
     alt: 'A historic Indian monument with four tall minarets and large arches in Hyderabad',
     text: 'Explore Charminar, Golconda Fort, Chowmahalla Palace, Ramoji Film City, Statue of Equality and other popular attractions.',
-    href: '/hyderabad-sightseeing-cab',
+    page: 'Hyderabad',
     linkLabel: 'Hyderabad sightseeing cab service',
   },
   {
@@ -112,7 +113,7 @@ const destinations = [
     image: '/images/srikalahasti-temple-tour.webp',
     alt: 'An ancient South Indian temple entrance with a tall white gopuram and lamp pillars',
     text: 'Plan a spiritual visit to Srikalahasteeswara Temple and nearby attractions.',
-    href: '/hyderabad-to-srikalahasti-cab',
+    page: 'Srikalahasti',
     linkLabel: 'Hyderabad to Srikalahasti cab service',
   },
 ]
@@ -135,6 +136,13 @@ const otherDestinations = [
   'Kumarakom',
   'Athirappilly',
 ]
+
+// These three places share a page with a nearby place. Say so on the chip.
+const sharedPageNotes = {
+  Mahanandi: 'Mahanandi is covered on the Hyderabad to Yaganti cab page.',
+  Kumarakom: 'Kumarakom is covered on the Hyderabad to Kottayam cab page.',
+  Athirappilly: 'Athirappilly is covered on the Hyderabad to Thrissur cab page.',
+}
 
 const routes = [
   'Tirupati',
@@ -628,9 +636,11 @@ export default function Home() {
           />
 
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {destinations.map((place) => (
+            {destinations.map((place) => {
+              const href = destinationPaths[place.page]
+              return (
               <article key={place.name} className="card card-hover flex flex-col overflow-hidden p-0">
-                <a href={place.href} className="block overflow-hidden">
+                <a href={href} className="block overflow-hidden">
                   <img
                     src={place.image}
                     alt={place.alt}
@@ -643,7 +653,7 @@ export default function Home() {
                 <div className="flex flex-1 flex-col p-5">
                   <h3 className="flex items-center gap-2 text-lg font-bold text-ink">
                     <a
-                      href={place.href}
+                      href={href}
                       className="flex items-center gap-2 transition hover:text-blue"
                     >
                       <MapPin className="h-4 w-4 text-orange" aria-hidden="true" />
@@ -652,7 +662,7 @@ export default function Home() {
                   </h3>
                   <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{place.text}</p>
                   <a
-                    href={place.href}
+                    href={href}
                     className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
                   >
                     {place.linkLabel}
@@ -660,7 +670,8 @@ export default function Home() {
                   </a>
                 </div>
               </article>
-            ))}
+              )
+            })}
           </div>
 
           <div className="mt-10 rounded-3xl border border-navy/10 bg-white p-6 sm:p-8">
@@ -669,11 +680,8 @@ export default function Home() {
               {otherDestinations.map((place) => (
                 <li key={place}>
                   <a
-                    href={waLink(
-                      `Hello SM Cabs and Tours, I would like to enquire about a cab journey to ${place}.`,
-                    )}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={destinationPaths[place]}
+                    title={sharedPageNotes[place]}
                     className="inline-flex items-center rounded-full border border-navy/12 bg-mist px-3.5 py-1.5 text-[13px] font-medium text-navy transition hover:border-blue/40 hover:bg-white"
                   >
                     {place}
@@ -681,12 +689,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <a
-              href={waLink('Hello SM Cabs and Tours, I would like to explore more destinations with you.')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-navy mt-6"
-            >
+            <a href="/destinations" className="btn-navy mt-6">
               Explore More Destinations
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
@@ -723,11 +726,7 @@ export default function Home() {
             {routes.map((place) => (
               <li key={place}>
                 <a
-                  href={waLink(
-                    `Hello SM Cabs and Tours, I would like to enquire about a cab from Hyderabad to ${place}.`,
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={destinationPaths[place]}
                   className="group flex items-center justify-between gap-3 rounded-xl border border-navy/10 bg-white px-4 py-3 text-sm font-medium text-navy transition hover:border-blue/40 hover:bg-mist"
                 >
                   <span className="flex items-center gap-2.5">

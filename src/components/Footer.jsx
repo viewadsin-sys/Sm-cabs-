@@ -1,5 +1,6 @@
 import { MessageCircle, Phone } from 'lucide-react'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
+import { destinationPaths, servicePaths } from '../data/links.js'
 
 const quickLinks = [
   { label: 'Home', href: '/' },
@@ -15,23 +16,9 @@ const quickLinks = [
   { label: 'Contact Us', href: '/contact-us' },
 ]
 
-const serviceLinks = [
-  'Outstation Cab Services',
-  'Pilgrimage Tours',
-  'Local Sightseeing',
-  'One-Way Cab Services',
-  'Round-Trip Cab Services',
-  'Multi-Day Tours',
-]
+const serviceLinks = Object.entries(servicePaths)
 
-const destinationLinks = [
-  'Tirupati',
-  'Srisailam',
-  'Araku',
-  'Vijayawada',
-  'Srikalahasti',
-  'Mantralayam',
-]
+const destinationLinks = ['Tirupati', 'Srisailam', 'Araku', 'Vijayawada', 'Srikalahasti', 'Mantralayam']
 
 export default function Footer() {
   return (
@@ -74,15 +61,10 @@ export default function Footer() {
         <div>
           <h2 className="font-display text-sm font-bold uppercase tracking-[0.14em] text-white">Our Services</h2>
           <ul className="mt-4 space-y-2.5">
-            {serviceLinks.map((item) => (
-              <li key={item}>
-                <a
-                  href={waLink(`Hello SM Cabs and Tours, I would like to enquire about ${item}.`)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm text-white/70 transition hover:text-orange"
-                >
-                  {item}
+            {serviceLinks.map(([label, href]) => (
+              <li key={label}>
+                <a href={href} className="text-sm text-white/70 transition hover:text-orange">
+                  {label}
                 </a>
               </li>
             ))}
@@ -94,15 +76,10 @@ export default function Footer() {
             Popular Destinations
           </h2>
           <ul className="mt-4 space-y-2.5">
-            {destinationLinks.map((item) => (
-              <li key={item}>
-                <a
-                  href={waLink(`Hello SM Cabs and Tours, I would like to enquire about a cab to ${item}.`)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm text-white/70 transition hover:text-orange"
-                >
-                  {item}
+            {destinationLinks.map((place) => (
+              <li key={place}>
+                <a href={destinationPaths[place]} className="text-sm text-white/70 transition hover:text-orange">
+                  {place}
                 </a>
               </li>
             ))}

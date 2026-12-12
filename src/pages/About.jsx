@@ -10,6 +10,7 @@ import {
 } from 'lucide-react'
 import Reveal from '../components/Reveal.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
+import { destinationPaths, statePaths } from '../data/links.js'
 
 const heroImage = '/images/about-hero-indian-highway.webp'
 const ctaImage = '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp'
@@ -472,37 +473,42 @@ export default function About() {
                 delay={index * 60}
                 className={index < 2 ? 'lg:col-span-3' : 'lg:col-span-2'}
               >
-                <a
-                  href={waLink(
-                    `Hello SM Cabs and Tours, I would like to enquire about travel in ${state.name}.`,
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="zoom-parent group relative block h-72 overflow-hidden rounded-3xl sm:h-80"
-                >
-                  <img
-                    src={state.image}
-                    alt={state.alt}
-                    width="1184"
-                    height="880"
-                    loading="lazy"
-                    className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/55 to-transparent" />
+                <article className="zoom-parent group relative h-72 overflow-hidden rounded-3xl sm:h-80">
+                  <a
+                    href={statePaths[state.name]}
+                    className="block h-full"
+                    aria-label={`Explore ${state.name} destinations`}
+                  >
+                    <img
+                      src={state.image}
+                      alt={state.alt}
+                      width="1184"
+                      height="880"
+                      loading="lazy"
+                      className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/55 to-transparent" />
+                  </a>
                   <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6">
-                    <h3 className="font-display text-lg font-extrabold text-orange sm:text-xl">{state.name}</h3>
+                    <h3 className="font-display text-lg font-extrabold text-orange sm:text-xl">
+                      <a href={statePaths[state.name]} className="transition hover:text-white">
+                        {state.name}
+                      </a>
+                    </h3>
                     <ul className="mt-3 flex flex-wrap gap-1.5">
                       {state.places.map((place) => (
-                        <li
-                          key={place}
-                          className="rounded-full border border-white/20 bg-white/10 px-2.5 py-1 text-[11px] font-medium text-white/90 backdrop-blur-sm"
-                        >
-                          {place}
+                        <li key={place}>
+                          <a
+                            href={destinationPaths[place]}
+                            className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-2.5 py-1 text-[11px] font-medium text-white/90 backdrop-blur-sm transition hover:border-orange/60 hover:text-white"
+                          >
+                            {place}
+                          </a>
                         </li>
                       ))}
                     </ul>
                   </div>
-                </a>
+                </article>
               </Reveal>
             ))}
           </div>
