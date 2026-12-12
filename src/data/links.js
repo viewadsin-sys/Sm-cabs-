@@ -49,6 +49,7 @@ export const destinationPaths = {
   Thrissur: '/hyderabad-to-thrissur-cab',
   Athirappilly: '/hyderabad-to-thrissur-cab',
   Sabarimala: '/hyderabad-to-sabarimala-cab',
+  Ananthapadmanabha: '/hyderabad-to-ananthapadmanabha-cab',
 }
 
 export const statePaths = {

@@ -138,7 +138,7 @@ const states = [
     name: 'Kerala',
     image: '/images/kerala-backwaters-travel-destination.webp',
     alt: 'Traditional wooden houseboat on calm backwaters lined with palm trees',
-    places: ['Kottayam', 'Kumarakom', 'Thrissur', 'Athirappilly', 'Sabarimala'],
+    places: ['Kottayam', 'Kumarakom', 'Thrissur', 'Athirappilly', 'Sabarimala', 'Ananthapadmanabha'],
   },
 ]
 

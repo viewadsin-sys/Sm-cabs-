@@ -87,6 +87,9 @@ const areaLoaders = {
 // The home page is part of the first load, so it keeps a direct import.
 export const homeLoader = () => import('./pages/Home.jsx')
 
+// Any address that is not in the list above opens the 404 page.
+const notFoundLoader = () => import('./pages/NotFound.jsx')
+
 export function resolveRoute(path = '/') {
   const normalized = path.replace(/\/+$/, '') || '/'
   const corporatePrefix = '/corporate-cab-services-hyderabad/'
@@ -106,12 +109,17 @@ export function resolveRoute(path = '/') {
     if (area) return { loader: areaLoaders.airport, props: { area } }
   }
 
-  const loader = pageLoaders[normalized] || homeLoader
+  const loader = normalized === '/' ? homeLoader : pageLoaders[normalized] || notFoundLoader
   return { loader, props: {} }
 }
 
 // The prerender step renders every page in one process, so load all page code first.
 export function preloadRoutes() {
-  const loaders = new Set([homeLoader, ...Object.values(pageLoaders), ...Object.values(areaLoaders)])
+  const loaders = new Set([
+    homeLoader,
+    notFoundLoader,
+    ...Object.values(pageLoaders),
+    ...Object.values(areaLoaders),
+  ])
   return Promise.all([...loaders].map((load) => load()))
 }

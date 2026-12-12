@@ -430,6 +430,7 @@ const routes = [
     priority: '0.8',
   },
   { path: '/contact-us', out: 'contact-us/index.html', priority: '0.7' },
+  { path: '/404', out: '404.html', priority: '0.1', noindex: true },
 ]
 
 for (const area of corporateAreas) {
@@ -469,6 +470,8 @@ for (const route of routes) {
   const outPath = path.join(dist, route.out)
   await mkdir(path.dirname(outPath), { recursive: true })
   await writeFile(outPath, html, 'utf8')
+
+  if (route.noindex) continue
 
   urls.push(`  <url>
     <loc>${company.baseUrl}${route.path}</loc>

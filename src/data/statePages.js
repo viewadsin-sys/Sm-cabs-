@@ -817,6 +817,16 @@ export const statePages = {
         cta: 'Explore Munnar',
         state: 'Kerala',
       },
+      {
+        name: 'Ananthapadmanabha',
+        title: 'Hyderabad to Ananthapadmanabha Temple Cab Service',
+        text: 'Temple travel enquiries to Ananthapadmanabha Temple in Kerala, with the stops you want on the way.',
+        image: '/images/ananthapadmanabha-temple-pilgrimage.webp',
+        alt: 'Kerala style temple with a tall golden flagstaff and ornate roof',
+        href: '/hyderabad-to-ananthapadmanabha-cab',
+        cta: 'Explore Ananthapadmanabha',
+        state: 'Kerala',
+      },
     ],
 
     faqs: [

@@ -4498,6 +4498,17 @@ for (const area of localCabAreas) {
   }
 }
 
+// The 404 page is not indexed and is not in the sitemap.
+pages['/404'] = {
+  title: 'Page Not Found | SM Cabs & Tours',
+  description:
+    'This address is not part of the SM Cabs & Tours website. Use the links to reach cab services, destinations or the contact page.',
+  keywords: ['SM Cabs and Tours'],
+  image: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
+  imageAlt: 'White SUV cab on a highway through green hills at sunrise',
+  noindex: true,
+}
+
 export const seoForPath = (path) => pages[path] || pages['/']
 
 const escapeAttr = (value) =>
@@ -4544,6 +4555,36 @@ export function buildSeo(path = '/') {
     publisher: { '@id': `${company.baseUrl}/#organization` },
   }
 
+  // The business itself, so search engines can read the type, phone and area.
+  const localBusiness = {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    additionalType: 'https://schema.org/TaxiService',
+    '@id': `${company.baseUrl}/#localbusiness`,
+    name: company.name,
+    url: `${company.baseUrl}/`,
+    image: `${company.baseUrl}/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp`,
+    logo: `${company.baseUrl}/favicon.svg`,
+    telephone: '+918008238450',
+    description:
+      'Cab and tour enquiry service that plans local rides, airport transfers, outstation trips, pilgrimage journeys and holiday travel from Hyderabad.',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Hyderabad',
+      addressRegion: 'Telangana',
+      addressCountry: 'IN',
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Hyderabad' },
+      { '@type': 'State', name: 'Telangana' },
+      { '@type': 'State', name: 'Andhra Pradesh' },
+      { '@type': 'State', name: 'Karnataka' },
+      { '@type': 'State', name: 'Tamil Nadu' },
+      { '@type': 'State', name: 'Kerala' },
+    ],
+    parentOrganization: { '@id': `${company.baseUrl}/#organization` },
+  }
+
   const faqPage = page.faqs
     ? {
         '@context': 'https://schema.org',
@@ -4561,8 +4602,10 @@ export function buildSeo(path = '/') {
     `<title>${escapeAttr(page.title)}</title>`,
     `<meta name="description" content="${escapeAttr(page.description)}" />`,
     `<meta name="keywords" content="${escapeAttr(page.keywords.join(', '))}" />`,
-    `<meta name="robots" content="index, follow, max-image-preview:large" />`,
-    `<link rel="canonical" href="${escapeAttr(url)}" />`,
+    `<meta name="robots" content="${
+      page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'
+    }" />`,
+    ...(page.noindex ? [] : [`<link rel="canonical" href="${escapeAttr(url)}" />`]),
     `<meta property="og:type" content="website" />`,
     `<meta property="og:site_name" content="${escapeAttr(company.name)}" />`,
     `<meta property="og:locale" content="en_IN" />`,
@@ -4577,6 +4620,7 @@ export function buildSeo(path = '/') {
     `<meta name="twitter:image" content="${escapeAttr(image)}" />`,
     `<meta name="theme-color" content="#02225A" />`,
     `<script type="application/ld+json">${JSON.stringify(organization)}</script>`,
+    `<script type="application/ld+json">${JSON.stringify(localBusiness)}</script>`,
     `<script type="application/ld+json">${JSON.stringify(website)}</script>`,
     ...(page.faqs
       ? [`<script type="application/ld+json">${JSON.stringify(faqPage)}</script>`]
