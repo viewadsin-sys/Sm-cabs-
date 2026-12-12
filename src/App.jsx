@@ -5,6 +5,12 @@ import Home from './pages/Home.jsx'
 import About from './pages/About.jsx'
 import Services from './pages/Services.jsx'
 import Destinations from './pages/Destinations.jsx'
+import TelanganaDestinationsPage from './pages/TelanganaDestinationsPage.jsx'
+import AndhraPradeshDestinationsPage from './pages/AndhraPradeshDestinationsPage.jsx'
+import KarnatakaDestinationsPage from './pages/KarnatakaDestinationsPage.jsx'
+import TamilNaduDestinationsPage from './pages/TamilNaduDestinationsPage.jsx'
+import KeralaDestinationsPage from './pages/KeralaDestinationsPage.jsx'
+import GoaDestinationsPage from './pages/GoaDestinationsPage.jsx'
 import LocalCabServices from './pages/LocalCabServices.jsx'
 import OutstationCabs from './pages/OutstationCabs.jsx'
 import AirportCabs from './pages/AirportCabs.jsx'
@@ -30,6 +36,19 @@ import MedaramCab from './pages/MedaramCab.jsx'
 import UdupiCab from './pages/UdupiCab.jsx'
 import MurudeshwaraCab from './pages/MurudeshwaraCab.jsx'
 import GokarnaCab from './pages/GokarnaCab.jsx'
+import KarkalaCab from './pages/KarkalaCab.jsx'
+import KotilingeshwaraCab from './pages/KotilingeshwaraCab.jsx'
+import HampiCab from './pages/HampiCab.jsx'
+import MaduraiCab from './pages/MaduraiCab.jsx'
+import KanyakumariCab from './pages/KanyakumariCab.jsx'
+import KanchipuramCab from './pages/KanchipuramCab.jsx'
+import TiruvannamalaiCab from './pages/TiruvannamalaiCab.jsx'
+import KumbakonamCab from './pages/KumbakonamCab.jsx'
+import KottayamCab from './pages/KottayamCab.jsx'
+import ThrissurCab from './pages/ThrissurCab.jsx'
+import SabarimalaCab from './pages/SabarimalaCab.jsx'
+import AnanthapadmanabhaCab from './pages/AnanthapadmanabhaCab.jsx'
+import ThanjavurCab from './pages/ThanjavurCab.jsx'
 import VijayawadaCab from './pages/VijayawadaCab.jsx'
 import VisakhapatnamCab from './pages/VisakhapatnamCab.jsx'
 import GoaCab from './pages/GoaCab.jsx'
@@ -63,6 +82,12 @@ const pageForPath = (path) => {
   if (path === '/about') return About
   if (path === '/services') return Services
   if (path === '/destinations') return Destinations
+  if (path === '/destinations/telangana') return TelanganaDestinationsPage
+  if (path === '/destinations/andhra-pradesh') return AndhraPradeshDestinationsPage
+  if (path === '/destinations/karnataka') return KarnatakaDestinationsPage
+  if (path === '/destinations/tamil-nadu') return TamilNaduDestinationsPage
+  if (path === '/destinations/kerala') return KeralaDestinationsPage
+  if (path === '/destinations/goa') return GoaDestinationsPage
   if (path === '/hyderabad-to-srisailam-cab') return SrisailamCab
   if (path === '/hyderabad-to-araku-cab') return ArakuCab
   if (path === '/hyderabad-to-tirupati-cab') return TirupatiCab
@@ -78,6 +103,19 @@ const pageForPath = (path) => {
   if (path === '/hyderabad-to-udupi-cab') return UdupiCab
   if (path === '/hyderabad-to-murudeshwara-cab') return MurudeshwaraCab
   if (path === '/hyderabad-to-gokarna-cab') return GokarnaCab
+  if (path === '/hyderabad-to-karkala-cab') return KarkalaCab
+  if (path === '/hyderabad-to-kotilingeshwara-cab') return KotilingeshwaraCab
+  if (path === '/hyderabad-to-hampi-cab') return HampiCab
+  if (path === '/hyderabad-to-madurai-cab') return MaduraiCab
+  if (path === '/hyderabad-to-kanyakumari-cab') return KanyakumariCab
+  if (path === '/hyderabad-to-kanchipuram-cab') return KanchipuramCab
+  if (path === '/hyderabad-to-tiruvannamalai-cab') return TiruvannamalaiCab
+  if (path === '/hyderabad-to-kumbakonam-cab') return KumbakonamCab
+  if (path === '/hyderabad-to-kottayam-cab') return KottayamCab
+  if (path === '/hyderabad-to-thrissur-cab') return ThrissurCab
+  if (path === '/hyderabad-to-sabarimala-cab') return SabarimalaCab
+  if (path === '/hyderabad-to-ananthapadmanabha-cab') return AnanthapadmanabhaCab
+  if (path === '/hyderabad-to-thanjavur-cab') return ThanjavurCab
   if (path === '/hyderabad-to-vijayawada-cab') return VijayawadaCab
   if (path === '/hyderabad-to-visakhapatnam-cab') return VisakhapatnamCab
   if (path === '/hyderabad-to-goa-cab') return GoaCab

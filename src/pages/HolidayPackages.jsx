@@ -93,18 +93,24 @@ const destinationGroups = [
         text: 'A coastal city with beaches, hill viewpoints and a busy harbour.',
         image: '/images/visakhapatnam-holiday-destination.webp',
         alt: 'Coastal city with a beach, blue sea and green hills',
+        href: '/hyderabad-to-visakhapatnam-cab',
+        linkLabel: 'Hyderabad to Visakhapatnam cab service',
       },
       {
         name: 'Lambasingi',
         text: 'A cool hill village in Andhra Pradesh often visited for misty mornings and plantations.',
         image: '/images/lambasingi-hill-destination.webp',
         alt: 'Misty hill village with greenery and low clouds',
+        href: '/destinations/andhra-pradesh',
+        linkLabel: 'Explore Andhra Pradesh destinations',
       },
       {
         name: 'Vijayawada',
         text: 'A river-side city with temples, ghats and a well-known hill shrine.',
         image: '/images/vijayawada-tour-destination.webp',
         alt: 'River and city view with temple architecture in Vijayawada',
+        href: '/hyderabad-to-vijayawada-cab',
+        linkLabel: 'Hyderabad to Vijayawada cab service',
       },
     ],
   },
@@ -117,18 +123,24 @@ const destinationGroups = [
         text: 'A historic city with forts, temples and stone gateways.',
         image: '/images/warangal-fort-destination.webp',
         alt: 'Historic stone fort walls and gateways in Warangal',
+        href: '/hyderabad-to-warangal-cab',
+        linkLabel: 'Hyderabad to Warangal cab service',
       },
       {
         name: 'Laknavaram',
         text: 'A lake destination surrounded by forested hills, popular for quiet day trips.',
         image: '/images/laknavaram-lake-destination.webp',
         alt: 'Calm lake with forested hills and a small boat',
+        href: '/destinations/telangana',
+        linkLabel: 'Explore Telangana destinations',
       },
       {
         name: 'Ananthagiri Hills',
         text: 'A green hill area near Hyderabad with viewpoints and temple trails.',
         image: '/images/ananthagiri-hills-destination.webp',
         alt: 'Green wooded hills with a path near Ananthagiri',
+        href: '/hyderabad-to-vikarabad-cab',
+        linkLabel: 'Hyderabad to Vikarabad cab service',
       },
     ],
   },
@@ -141,24 +153,32 @@ const destinationGroups = [
         text: 'Coffee country with misty hills, plantations and waterfalls.',
         image: '/images/coorg-holiday-destination.webp',
         alt: 'Coffee plantation hills with mist and a small road',
+        href: '/hyderabad-to-coorg-cab',
+        linkLabel: 'Hyderabad to Coorg cab service',
       },
       {
         name: 'Mysore',
         text: 'A royal city known for its palace, gardens and markets.',
         image: '/images/mysore-palace-destination.webp',
         alt: 'Ornate palace with domes and gardens under a blue sky',
+        href: '/destinations/karnataka',
+        linkLabel: 'Explore Karnataka destinations',
       },
       {
         name: 'Hampi',
         text: 'A UNESCO-listed heritage site with temple ruins and boulder landscapes.',
         image: '/images/hampi-karnataka-travel-destination.webp',
         alt: 'Ancient stone temple ruins among rocky hills',
+        href: '/hyderabad-to-hampi-cab',
+        linkLabel: 'Hyderabad to Hampi cab service',
       },
       {
         name: 'Gokarna',
         text: 'A temple town on the coast with quiet beaches nearby.',
         image: '/images/gokarna-beach-destination.webp',
         alt: 'Coastal beach with rocks and palm trees at Gokarna',
+        href: '/hyderabad-to-gokarna-cab',
+        linkLabel: 'Hyderabad to Gokarna cab service',
       },
     ],
   },
@@ -171,24 +191,32 @@ const destinationGroups = [
         text: 'Tea gardens, winding hill roads and cool weather.',
         image: '/images/munnar-hill-station-destination.webp',
         alt: 'Tea plantation hills with mist in Munnar',
+        href: '/hyderabad-to-munnar-cab',
+        linkLabel: 'Hyderabad to Munnar cab service',
       },
       {
         name: 'Alleppey',
         text: 'Backwaters, canals and houseboats in the Kerala lowlands.',
         image: '/images/alleppey-backwaters-destination.webp',
         alt: 'Houseboat on calm backwaters lined with coconut palms',
+        href: '/destinations/kerala',
+        linkLabel: 'Explore Kerala destinations',
       },
       {
         name: 'Wayanad',
         text: 'Forests, waterfalls and hill viewpoints in northern Kerala.',
         image: '/images/wayanad-hills-destination.webp',
         alt: 'Forested hills and a waterfall valley in Wayanad',
+        href: '/destinations/kerala',
+        linkLabel: 'Explore Kerala destinations',
       },
       {
         name: 'Thekkady',
         text: 'Spice plantations and wildlife surroundings near Periyar.',
         image: '/images/thekkady-spice-hills-destination.webp',
         alt: 'Spice plantation with tall trees and green hills',
+        href: '/destinations/kerala',
+        linkLabel: 'Explore Kerala destinations',
       },
     ],
   },
@@ -201,30 +229,40 @@ const destinationGroups = [
         text: 'A hill station with tea gardens, lakes and colonial-era streets.',
         image: '/images/ooty-tea-gardens-destination.webp',
         alt: 'Rolling tea gardens under a blue sky in Ooty',
+        href: '/hyderabad-to-ooty-cab',
+        linkLabel: 'Hyderabad to Ooty cab service',
       },
       {
         name: 'Kodaikanal',
         text: 'A cool hill town with a lake, pine forests and viewpoints.',
         image: '/images/kodaikanal-lake-destination.webp',
         alt: 'Misty pine forest and lake viewpoint in Kodaikanal',
+        href: '/hyderabad-to-kodaikanal-cab',
+        linkLabel: 'Hyderabad to Kodaikanal cab service',
       },
       {
         name: 'Madurai',
         text: 'A temple city with grand gopurams and busy bazaars.',
         image: '/images/madurai-tamil-nadu-temple.webp',
         alt: 'Tall temple gopuram with carved towers in Madurai',
+        href: '/hyderabad-to-madurai-cab',
+        linkLabel: 'Hyderabad to Madurai cab service',
       },
       {
         name: 'Rameswaram',
         text: 'An island temple town with coastal views and long causeways.',
         image: '/images/rameswaram-coast-destination.webp',
         alt: 'Coastal temple town with palm trees near the sea',
+        href: '/destinations/tamil-nadu',
+        linkLabel: 'Explore Tamil Nadu destinations',
       },
       {
         name: 'Kanyakumari',
         text: 'The southern tip of India, known for sunrise and sunset sea views.',
         image: '/images/kanyakumari-coast-destination.webp',
         alt: 'Sea horizon at the southern coast with rocky shoreline',
+        href: '/hyderabad-to-kanyakumari-cab',
+        linkLabel: 'Hyderabad to Kanyakumari cab service',
       },
     ],
   },
@@ -237,18 +275,24 @@ const destinationGroups = [
         text: 'Beaches, Portuguese-era churches and relaxed coastal travel.',
         image: '/images/goa-beach-holiday-destination.webp',
         alt: 'Golden beach with palm trees and turquoise sea at sunset',
+        href: '/hyderabad-to-goa-cab',
+        linkLabel: 'Hyderabad to Goa cab service',
       },
       {
         name: 'Udupi',
         text: 'A coastal temple town with maths, beaches and local food.',
         image: '/images/udupi-krishna-matha-destination.webp',
         alt: 'Temple town street with traditional architecture in Udupi',
+        href: '/hyderabad-to-udupi-cab',
+        linkLabel: 'Hyderabad to Udupi cab service',
       },
       {
         name: 'Murudeshwar',
         text: 'A coastal town with a tall Shiva statue and sea-facing temple.',
         image: '/images/murudeshwar-temple-coast-destination.webp',
         alt: 'Temple tower beside the sea at Murudeshwar',
+        href: '/hyderabad-to-murudeshwara-cab',
+        linkLabel: 'Hyderabad to Murudeshwar cab service',
       },
     ],
   },
@@ -419,31 +463,43 @@ function DestinationCard({ name, text, image, alt, href, linkLabel }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white shadow-[0_18px_40px_-32px_rgba(2,34,90,0.5)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-28px_rgba(2,34,90,0.45)]">
       <div className="aspect-[4/3] overflow-hidden">
-        <img
-          src={image}
-          alt={alt}
-          width="1184"
-          height="880"
-          loading="lazy"
-          className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-        />
+        {href ? (
+          <a href={href} className="block h-full">
+            <img
+              src={image}
+              alt={alt}
+              width="1184"
+              height="880"
+              loading="lazy"
+              className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+            />
+          </a>
+        ) : (
+          <img
+            src={image}
+            alt={alt}
+            width="1184"
+            height="880"
+            loading="lazy"
+            className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+          />
+        )}
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-display text-[17px] font-bold text-navy">{name}</h3>
+        <h3 className="font-display text-[17px] font-bold text-navy">
+          {href ? (
+            <a href={href} className="transition hover:text-blue">
+              {name}
+            </a>
+          ) : (
+            name
+          )}
+        </h3>
         <p className="mt-2 flex-1 text-[13.5px] leading-relaxed text-slate">{text}</p>
-        <a
-          href={waLink(`Hello SM Cabs and Tours, I would like to enquire about a holiday trip to ${name}.`)}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:text-navy"
-        >
-          Enquire Now
-          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-        </a>
         {href && (
           <a
             href={href}
-            className="mt-2.5 inline-flex items-center gap-1.5 self-start text-[13px] font-semibold text-navy underline decoration-navy/25 underline-offset-4 transition hover:text-blue"
+            className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
           >
             {linkLabel}
             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

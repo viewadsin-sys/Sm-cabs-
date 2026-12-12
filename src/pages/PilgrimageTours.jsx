@@ -146,6 +146,8 @@ const destinationGroups = [
         text: 'Explore Uma Maheshwara Temple and nearby attractions.',
         image: '/images/yaganti-temple-pilgrimage.webp',
         alt: 'Ancient stone temple among rocky hills at Yaganti',
+        href: '/hyderabad-to-yaganti-cab',
+        linkLabel: 'Hyderabad to Yaganti cab service',
       },
       {
         name: 'Mantralayam',
@@ -198,6 +200,8 @@ const destinationGroups = [
         text: 'Explore Sree Jogulamba Ammavari Temple and Bala Brahmeswara Temple.',
         image: '/images/alampur-temple-pilgrimage.webp',
         alt: 'Ancient stone temple complex with carved pillars beside a river',
+        href: '/hyderabad-to-jogulamba-cab',
+        linkLabel: 'Hyderabad to Jogulamba cab service',
       },
       {
         name: 'Medaram',
@@ -218,54 +222,72 @@ const destinationGroups = [
         text: 'Experience the spiritual atmosphere of Sri Krishna Matha.',
         image: '/images/udupi-krishna-matha-destination.webp',
         alt: 'Temple courtyard with a sacred tank and white pillared hall',
+        href: '/hyderabad-to-udupi-cab',
+        linkLabel: 'Hyderabad to Udupi cab service',
       },
       {
         name: 'Murudeshwar',
         text: 'Visit the Shiva temple and its coastal surroundings.',
         image: '/images/murudeshwar-temple-coast-destination.webp',
         alt: 'Tall Shiva statue beside a coastal temple and the blue Arabian Sea',
+        href: '/hyderabad-to-murudeshwara-cab',
+        linkLabel: 'Hyderabad to Murudeshwar cab service',
       },
       {
         name: 'Madurai',
         text: 'Visit Meenakshi Amman Temple and explore the city heritage.',
         image: '/images/madurai-tamil-nadu-temple.webp',
         alt: 'Tall colourful South Indian temple tower with painted sculptures',
+        href: '/hyderabad-to-madurai-cab',
+        linkLabel: 'Hyderabad to Madurai cab service',
       },
       {
         name: 'Kanchipuram',
         text: 'Explore the famous temples and traditional heritage.',
         image: '/images/kanchipuram-temple-destination.webp',
         alt: 'Ancient temple with a tall carved gopuram and stone corridor',
+        href: '/hyderabad-to-kanchipuram-cab',
+        linkLabel: 'Hyderabad to Kanchipuram cab service',
       },
       {
         name: 'Tiruvannamalai',
         text: 'Plan a visit to the temple town of Tiruvannamalai.',
         image: '/images/tiruvannamalai-temple-pilgrimage.webp',
         alt: 'Large South Indian temple gopuram with green hills behind',
+        href: '/hyderabad-to-tiruvannamalai-cab',
+        linkLabel: 'Hyderabad to Tiruvannamalai cab service',
       },
       {
         name: 'Kumbakonam',
         text: 'Explore temple town heritage and nearby shrines.',
         image: '/images/kumbakonam-temple-pilgrimage.webp',
         alt: 'Temple with a tall gopuram and a sacred temple tank with stone steps',
+        href: '/hyderabad-to-kumbakonam-cab',
+        linkLabel: 'Hyderabad to Kumbakonam cab service',
       },
       {
         name: 'Thanjavur',
         text: 'Discover Brihadeeswara Temple and historic landmarks.',
         image: '/images/thanjavur-brihadeeswara-destination.webp',
         alt: 'Great stone temple tower with tiered architecture and green lawns',
+        href: '/hyderabad-to-thanjavur-cab',
+        linkLabel: 'Hyderabad to Thanjavur cab service',
       },
       {
         name: 'Sabarimala',
         text: 'Plan your pilgrimage journey to the sacred Ayyappa Temple.',
         image: '/images/sabarimala-pilgrimage-destination.webp',
         alt: 'Pilgrimage hill temple surrounded by forested hills at sunrise',
+        href: '/hyderabad-to-sabarimala-cab',
+        linkLabel: 'Hyderabad to Sabarimala cab service',
       },
       {
         name: 'Ananthapadmanabha Temple',
         text: 'Enquire about a visit to Ananthapadmanabha Temple in Kerala.',
         image: '/images/ananthapadmanabha-temple-pilgrimage.webp',
         alt: 'Kerala style temple with a tall golden flagstaff and ornate roof',
+        href: '/hyderabad-to-ananthapadmanabha-cab',
+        linkLabel: 'Hyderabad to Ananthapadmanabha Temple cab service',
       },
     ],
   },
@@ -277,18 +299,24 @@ const routes = [
     text: 'Enquire about a temple journey for darshan at Tirumala.',
     image: '/images/hyderabad-to-tirupati-cab-service.webp',
     alt: 'South Indian temple gopuram against a blue sky',
+    href: '/hyderabad-to-tirupati-cab',
+    linkLabel: 'Hyderabad to Tirupati cab service',
   },
   {
     name: 'Hyderabad to Srisailam',
     text: 'Plan a visit to Mallikarjuna Swamy Temple and nearby shrines.',
     image: '/images/srisailam-pilgrimage-tour.webp',
     alt: 'Temple and river views at Srisailam in Andhra Pradesh',
+    href: '/hyderabad-to-srisailam-cab',
+    linkLabel: 'Hyderabad to Srisailam cab service',
   },
   {
     name: 'Hyderabad to Yadagirigutta',
     text: 'Discuss a journey to Sri Lakshmi Narasimha Swamy Temple.',
     image: '/images/yadagirigutta-temple-destination.webp',
     alt: 'Hilltop temple complex with a white gopuram and rock hills around it',
+    href: '/hyderabad-to-yadagirigutta-cab',
+    linkLabel: 'Hyderabad to Yadagirigutta cab service',
   },
   {
     name: 'Hyderabad to Basara',
@@ -311,6 +339,8 @@ const routes = [
     text: 'Enquire about a visit to Srikalahasteeswara Temple.',
     image: '/images/srikalahasti-temple-tour.webp',
     alt: 'South Indian temple entrance with a tall white gopuram and lamp pillars',
+    href: '/hyderabad-to-srikalahasti-cab',
+    linkLabel: 'Hyderabad to Srikalahasti cab service',
   },
   {
     name: 'Hyderabad to Annavaram',
@@ -1118,37 +1148,45 @@ export default function PilgrimageTours() {
                     <Reveal key={destination.name} delay={index * 35}>
                       <article className="zoom-parent group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]">
                         <div className="overflow-hidden">
-                          <img
-                            src={destination.image}
-                            alt={destination.alt}
-                            width="1184"
-                            height="880"
-                            loading="lazy"
-                            className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
-                          />
+                          {destination.href ? (
+                            <a href={destination.href} className="block overflow-hidden">
+                              <img
+                                src={destination.image}
+                                alt={destination.alt}
+                                width="1184"
+                                height="880"
+                                loading="lazy"
+                                className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
+                              />
+                            </a>
+                          ) : (
+                            <img
+                              src={destination.image}
+                              alt={destination.alt}
+                              width="1184"
+                              height="880"
+                              loading="lazy"
+                              className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
+                            />
+                          )}
                         </div>
                         <div className="flex flex-1 flex-col p-5">
                           <h4 className="font-display text-base font-bold leading-snug text-navy">
-                            {destination.name}
+                            {destination.href ? (
+                              <a href={destination.href} className="transition hover:text-blue">
+                                {destination.name}
+                              </a>
+                            ) : (
+                              destination.name
+                            )}
                           </h4>
                           <p className="mt-1.5 flex-1 text-[13px] leading-relaxed text-slate">
                             {destination.text}
                           </p>
-                          <a
-                            href={waLink(
-                              `Hello SM Cabs and Tours, I would like to enquire about a pilgrimage cab to ${destination.name}.`,
-                            )}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
-                          >
-                            Enquire About This Destination
-                            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                          </a>
                           {destination.href && (
                             <a
                               href={destination.href}
-                              className="mt-2.5 inline-flex items-center gap-1.5 self-start text-[13px] font-semibold text-navy underline decoration-navy/25 underline-offset-4 transition hover:text-blue"
+                              className="mt-4 inline-flex items-center gap-1.5 self-start text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
                             >
                               {destination.linkLabel}
                               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1199,20 +1237,24 @@ export default function PilgrimageTours() {
                   </div>
                   <div className="flex flex-1 flex-col p-4">
                     <h3 className="font-display text-[14px] font-bold leading-snug text-navy">
-                      {route.name}
+                      {route.href ? (
+                        <a href={route.href} className="transition hover:text-blue">
+                          {route.name}
+                        </a>
+                      ) : (
+                        route.name
+                      )}
                     </h3>
                     <p className="mt-1.5 flex-1 text-[12.5px] leading-relaxed text-slate">{route.text}</p>
-                    <a
-                      href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about ${route.name} by cab.`,
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-3 inline-flex items-center gap-1 text-[12px] font-semibold text-blue transition hover:gap-2 hover:text-navy"
-                    >
-                      Enquire on WhatsApp
-                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </a>
+                    {route.href && (
+                      <a
+                        href={route.href}
+                        className="mt-3 inline-flex items-center gap-1 text-[12px] font-semibold text-blue transition hover:gap-2 hover:text-navy"
+                      >
+                        {route.linkLabel}
+                        <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                      </a>
+                    )}
                   </div>
                 </article>
               </Reveal>

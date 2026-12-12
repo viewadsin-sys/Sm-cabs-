@@ -192,6 +192,8 @@ const routeGroups = [
         text: 'Explore Warangal Fort and the Thousand Pillar Temple.',
         image: '/images/warangal-fort-destination.webp',
         alt: 'Ancient stone fort ruins with carved pillars and arches',
+        href: '/hyderabad-to-warangal-cab',
+        linkLabel: 'Hyderabad to Warangal cab service',
       },
       {
         name: 'Hyderabad to Basara',
@@ -230,6 +232,8 @@ const routeGroups = [
         text: 'Hill views and peaceful surroundings at Ananthagiri Hills.',
         image: '/images/ananthagiri-hills-destination.webp',
         alt: 'Green hills and trees with light morning mist near Ananthagiri',
+        href: '/hyderabad-to-vikarabad-cab',
+        linkLabel: 'Hyderabad to Vikarabad cab service',
       },
     ],
   },
@@ -242,30 +246,40 @@ const routeGroups = [
         text: 'Discover ancient temples and stone heritage in Karnataka.',
         image: '/images/hampi-karnataka-travel-destination.webp',
         alt: 'Ancient stone temple ruins with carved pillars and boulders at Hampi',
+        href: '/hyderabad-to-hampi-cab',
+        linkLabel: 'Hyderabad to Hampi cab service',
       },
       {
         name: 'Hyderabad to Gokarna',
         text: 'Beach time and coastal temple visits on the Karnataka coast.',
         image: '/images/gokarna-beach-destination.webp',
         alt: 'Golden sand beach with palm trees and a calm sea at sunset',
+        href: '/hyderabad-to-gokarna-cab',
+        linkLabel: 'Hyderabad to Gokarna cab service',
       },
       {
         name: 'Hyderabad to Udupi',
         text: 'Visit Sri Krishna Matha and nearby temples.',
         image: '/images/udupi-krishna-matha-destination.webp',
         alt: 'Temple courtyard with a sacred tank and white pillared hall',
+        href: '/hyderabad-to-udupi-cab',
+        linkLabel: 'Hyderabad to Udupi cab service',
       },
       {
         name: 'Hyderabad to Madurai',
         text: 'Meenakshi Amman Temple and the heritage of the city.',
         image: '/images/madurai-tamil-nadu-temple.webp',
         alt: 'Tall colourful South Indian temple tower with painted sculptures',
+        href: '/hyderabad-to-madurai-cab',
+        linkLabel: 'Hyderabad to Madurai cab service',
       },
       {
         name: 'Hyderabad to Kanyakumari',
         text: 'Vivekananda Rock Memorial and the southern coastline.',
         image: '/images/kanyakumari-coast-destination.webp',
         alt: 'Rocky southern coastline with a memorial on an island rock at golden hour',
+        href: '/hyderabad-to-kanyakumari-cab',
+        linkLabel: 'Hyderabad to Kanyakumari cab service',
       },
       {
         name: 'Hyderabad to Goa',
@@ -1061,35 +1075,43 @@ export default function OutstationCabs() {
                     <Reveal key={route.name} delay={index * 40}>
                       <article className="zoom-parent group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]">
                         <div className="overflow-hidden">
-                          <img
-                            src={route.image}
-                            alt={route.alt}
-                            width="1184"
-                            height="880"
-                            loading="lazy"
-                            className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
-                          />
+                          {route.href ? (
+                            <a href={route.href} className="block overflow-hidden">
+                              <img
+                                src={route.image}
+                                alt={route.alt}
+                                width="1184"
+                                height="880"
+                                loading="lazy"
+                                className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
+                              />
+                            </a>
+                          ) : (
+                            <img
+                              src={route.image}
+                              alt={route.alt}
+                              width="1184"
+                              height="880"
+                              loading="lazy"
+                              className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
+                            />
+                          )}
                         </div>
                         <div className="flex flex-1 flex-col p-5">
                           <h4 className="font-display text-base font-bold leading-snug text-navy">
-                            {route.name}
+                            {route.href ? (
+                              <a href={route.href} className="transition hover:text-blue">
+                                {route.name}
+                              </a>
+                            ) : (
+                              route.name
+                            )}
                           </h4>
                           <p className="mt-1.5 flex-1 text-[13px] leading-relaxed text-slate">{route.text}</p>
-                          <a
-                            href={waLink(
-                              `Hello SM Cabs and Tours, I would like to enquire about a cab journey from ${route.name}.`,
-                            )}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
-                          >
-                            Enquire Now
-                            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                          </a>
                           {route.href && (
                             <a
                               href={route.href}
-                              className="mt-2.5 inline-flex items-center gap-1.5 self-start text-[13px] font-semibold text-navy underline decoration-navy/25 underline-offset-4 transition hover:text-blue"
+                              className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
                             >
                               {route.linkLabel}
                               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

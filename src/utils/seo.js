@@ -2494,6 +2494,1171 @@ export const pages = {
       },
     ],
   },
+  '/hyderabad-to-karkala-cab': {
+    title: 'Hyderabad to Karkala Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your Hyderabad to Karkala cab journey with SM Cabs & Tours. Explore the famous Gomateshwara statue, Chaturmukha Basadi and historic attractions of Karkala.',
+    keywords: [
+      'Hyderabad to Karkala Cab',
+      'Hyderabad to Karkala taxi',
+      'Hyderabad to Karkala cab booking',
+      'Karkala sightseeing cab service',
+      'Karkala Gomateshwara statue trip',
+      'Hyderabad to Karkala one way cab',
+      'Hyderabad to Karkala round trip taxi',
+      'Karkala Jain heritage tour',
+    ],
+    image: '/images/karkala-cab-hero-gomateshwara-statue.webp',
+    imageAlt: 'Granite Bahubali statue on a rocky hill with palms and green hills at Karkala in Karnataka',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Karkala', path: '/hyderabad-to-karkala-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Karkala?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way cab to Karkala?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I enquire about a round-trip taxi?',
+        a: 'You can enquire about a round trip between Hyderabad and Karkala. Add your return date, and our team will discuss the arrangement and the time needed in the town.',
+      },
+      {
+        q: 'What is Karkala famous for?',
+        a: 'Karkala is a historic town in Udupi district, Karnataka. It is known for its Jain heritage, the Gomateshwara Bahubali statue, the Chaturmukha Basadi and its old temples and basadis.',
+      },
+      {
+        q: 'Where is the Gomateshwara statue located?',
+        a: 'The statue stands on a rocky hill in Karkala town, inside a temple enclosure. It is about 42 feet high and was installed in 1432. The hill is in the town, so it fits easily into a day trip.',
+      },
+      {
+        q: 'What is Chaturmukha Basadi famous for?',
+        a: 'The Chaturmukha Basadi is a Jain temple with four identical faces. Each side has its own entrance and pillared porch, and all four lead to the same central shrine. It was built in 1586 and is one of the best known monuments of Karkala.',
+      },
+      {
+        q: 'Can I include Attur in my Karkala trip?',
+        a: 'Yes. The St. Lawrence Shrine is at Attur, a short drive from Karkala town, and it can be added to the plan. It is outside the temple area of the town, so it needs its own stop. Our team will discuss the route with you.',
+      },
+      {
+        q: 'Can I select my pickup location in Hyderabad?',
+        a: 'Yes. Give your preferred area, address or landmark in the form. Pickup arrangements are subject to confirmation by our team before the journey.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How do I confirm my cab booking?',
+        a: 'Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you. You can also call +91 80082 38450.',
+      },
+    ],
+  },
+  '/hyderabad-to-kotilingeshwara-cab': {
+    title: 'Hyderabad to Kotilingeshwara Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your Hyderabad to Kotilingeshwara cab journey with SM Cabs & Tours. Visit the famous Kotilingeshwara Temple in Kolar, Karnataka, and explore its remarkable Shiva Linga complex.',
+    keywords: [
+      'Hyderabad to Kotilingeshwara Cab',
+      'Hyderabad to Kotilingeshwara taxi',
+      'Hyderabad to Kotilingeshwara cab booking',
+      'Kotilingeshwara Temple trip from Hyderabad',
+      'Hyderabad to Kammasandra cab',
+      'Hyderabad to Kolar temple taxi',
+      'Hyderabad to Kotilingeshwara one way cab',
+      'Hyderabad to Kotilingeshwara round trip taxi',
+    ],
+    image: '/images/kotilingeshwara-cab-hero-linga-nandi.webp',
+    imageAlt:
+      'Giant Shiva linga and Nandi statue surrounded by rows of small lingas at Kotilingeshwara Temple in Karnataka',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Kotilingeshwara', path: '/hyderabad-to-kotilingeshwara-cab' },
+    ],
+    faqs: [
+      {
+        q: 'Where is Kotilingeshwara Temple located?',
+        a: 'The temple is in Kammasandra village in Kolar district, Karnataka. It is a long-distance destination from Hyderabad, so the route and the travel time depend on your pickup point and the stops you plan.',
+      },
+      {
+        q: 'How can I book a cab from Hyderabad to Kotilingeshwara?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'What is Kotilingeshwara Temple famous for?',
+        a: 'The temple is known for its large collection of Shiva Lingas and for the giant Shiva Linga and Nandi statue in the main courtyard. The name comes from the aim of installing one crore lingas, and the grounds today hold lakhs of them.',
+      },
+      {
+        q: 'How tall is the main Shiva Linga?',
+        a: 'Karnataka tourism information describes the main Shiva Linga as about 108 feet (33 metres) tall. It stands on a tiered platform in the main courtyard of the temple complex.',
+      },
+      {
+        q: 'Is there a large Nandi statue at the temple?',
+        a: 'Yes. A large Nandi statue faces the main Shiva Linga from the same courtyard. Karnataka tourism information describes it as about 35 feet (11 metres) tall, and it rests on a raised stone platform.',
+      },
+      {
+        q: 'Can I book a one-way cab to Kotilingeshwara?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I enquire about a round-trip taxi?',
+        a: 'You can enquire about a round trip between Hyderabad and Kotilingeshwara Temple. Add your return date, and our team will discuss the arrangement and the time needed at the temple.',
+      },
+      {
+        q: 'Can I include Kolar sightseeing in my trip?',
+        a: 'You can ask about it. The Kolaramma Temple, the Someshwara Temple, Antaragange and Kolar Gold Fields are separate places in Kolar district, not part of the temple complex. Tell our team which places you want, and the plan and the time needed can be discussed.',
+      },
+      {
+        q: 'Can I select my pickup location in Hyderabad?',
+        a: 'Yes. Give your preferred area, address or landmark in the form. Pickup arrangements are subject to confirmation by our team before the journey.',
+      },
+      {
+        q: 'How do I confirm my cab booking?',
+        a: 'Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you. You can also call +91 80082 38450.',
+      },
+    ],
+  },
+  '/hyderabad-to-hampi-cab': {
+    title: 'Hyderabad to Hampi Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your Hyderabad to Hampi cab journey with SM Cabs & Tours. Explore Virupaksha Temple, Vittala Temple, the Stone Chariot and the magnificent heritage sites of Hampi.',
+    keywords: [
+      'Hyderabad to Hampi Cab',
+      'Hyderabad to Hampi taxi',
+      'Hyderabad to Hampi cab booking',
+      'Hampi sightseeing cab service',
+      'Hyderabad to Virupaksha Temple cab',
+      'Hyderabad to Hampi one way cab',
+      'Hyderabad to Hampi round trip taxi',
+      'Hampi heritage tour from Hyderabad',
+    ],
+    image: '/images/hampi-cab-hero-stone-chariot.webp',
+    imageAlt:
+      'Granite Stone Chariot with carved wheels in front of the pillared hall at Vittala Temple in Hampi',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Hampi', path: '/hyderabad-to-hampi-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Hampi?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way cab to Hampi?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I enquire about a round-trip taxi?',
+        a: 'You can enquire about a round trip between Hyderabad and Hampi. Add your return date, and our team will discuss the arrangement and the time needed at the monuments.',
+      },
+      {
+        q: 'What is Hampi famous for?',
+        a: 'Hampi is famous as the capital of the Vijayanagara Empire and for the ruins of that city. The area holds temples, royal buildings, bazaars and other monuments, set among granite boulders on the bank of the Tungabhadra river.',
+      },
+      {
+        q: 'Is Hampi a UNESCO World Heritage Site?',
+        a: 'Yes. The Group of Monuments at Hampi was inscribed on the UNESCO World Heritage List in 1986. The protected area covers the temples and the royal structures of the former Vijayanagara capital.',
+      },
+      {
+        q: 'What are the main attractions in Hampi?',
+        a: 'The well-known places include Virupaksha Temple, Vittala Temple with the Stone Chariot, Hampi Bazaar, Hemakuta Hill, Lotus Mahal, the Elephant Stables, Queen’s Bath, Matanga Hill and Achyutaraya Temple. They are separate monuments spread across the heritage area, not one temple complex.',
+      },
+      {
+        q: 'Can I visit Vittala Temple and Virupaksha Temple in one trip?',
+        a: 'Yes. Both temples are inside the Hampi heritage area, so one trip can cover both. They are at different ends of the site, so tell our team your plan and the time needed can be discussed.',
+      },
+      {
+        q: 'Can I select my pickup location in Hyderabad?',
+        a: 'Yes. Give your preferred area, address or landmark in the form. Pickup arrangements are subject to confirmation by our team before the journey.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How do I confirm my cab booking?',
+        a: 'Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you. You can also call +91 80082 38450.',
+      },
+    ],
+  },
+  '/hyderabad-to-madurai-cab': {
+    title: 'Hyderabad to Madurai Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your Hyderabad to Madurai cab journey with SM Cabs & Tours. Visit Meenakshi Amman Temple, Thirumalai Nayakkar Mahal, Gandhi Memorial Museum and Koodal Azhagar Temple.',
+    keywords: [
+      'Hyderabad to Madurai Cab',
+      'Hyderabad to Madurai taxi',
+      'Hyderabad to Madurai cab booking',
+      'Madurai temple tour from Hyderabad',
+      'Hyderabad to Meenakshi Amman Temple cab',
+      'Hyderabad to Madurai one way cab',
+      'Hyderabad to Madurai round trip taxi',
+      'Madurai sightseeing cab service',
+    ],
+    image: '/images/madurai-cab-hero-meenakshi-gopurams.webp',
+    imageAlt:
+      'Colourful gopuram of Meenakshi Amman Temple with the golden lotus tank in front at Madurai',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Madurai', path: '/hyderabad-to-madurai-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Madurai?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way cab to Madurai?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I enquire about a round-trip taxi?',
+        a: 'You can enquire about a round trip between Hyderabad and Madurai. Add your return date, and our team will discuss the arrangement and the time needed in the city.',
+      },
+      {
+        q: 'What is Madurai famous for?',
+        a: 'Madurai is famous for the Meenakshi Amman Temple and for its long history as a temple city. It is one of the oldest continuously settled cities in Tamil Nadu, and the old city is built in rings around the temple.',
+      },
+      {
+        q: 'What are the main attractions in Madurai?',
+        a: 'The places on this page are the Meenakshi Amman Temple, Thirumalai Nayakkar Mahal, the Gandhi Memorial Museum and Koodal Azhagar Temple. They are separate places in the city, so each one needs its own time.',
+      },
+      {
+        q: 'Can I visit Meenakshi Amman Temple and Thirumalai Nayakkar Mahal in one trip?',
+        a: 'Yes. Both are in the city, so one trip can cover both. Tell our team your plan, and the order and the time needed can be discussed.',
+      },
+      {
+        q: 'Can I include Koodal Azhagar Temple in my sightseeing plan?',
+        a: 'Yes. The Koodal Azhagar Temple is in central Madurai and can be added to the plan. It is an active temple, so please check its timings with the temple authorities.',
+      },
+      {
+        q: 'Can I select my pickup location in Hyderabad?',
+        a: 'Yes. Give your preferred area, address or landmark in the form. Pickup arrangements are subject to confirmation by our team before the journey.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How do I confirm my cab booking?',
+        a: 'Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you. You can also call +91 80082 38450.',
+      },
+    ],
+  },
+  '/hyderabad-to-kanyakumari-cab': {
+    title: 'Hyderabad to Kanyakumari Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your Hyderabad to Kanyakumari cab journey with SM Cabs & Tours. Visit Vivekananda Rock Memorial, Thiruvalluvar Statue, Kanyakumari Amman Temple and famous coastal attractions.',
+    keywords: [
+      'Hyderabad to Kanyakumari Cab',
+      'Hyderabad to Kanyakumari taxi',
+      'Hyderabad to Kanyakumari cab booking',
+      'Kanyakumari sightseeing cab service',
+      'Hyderabad to Vivekananda Rock Memorial cab',
+      'Hyderabad to Kanyakumari one way cab',
+      'Hyderabad to Kanyakumari round trip taxi',
+      'Kanyakumari tour from Hyderabad',
+    ],
+    image: '/images/kanyakumari-cab-hero-rock-memorial-statue.webp',
+    imageAlt:
+      'Vivekananda Rock Memorial and the Thiruvalluvar Statue on two rocky islands surrounded by the sea at Kanyakumari',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Kanyakumari', path: '/hyderabad-to-kanyakumari-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Kanyakumari?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way cab to Kanyakumari?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I enquire about a round-trip taxi?',
+        a: 'You can enquire about a round trip between Hyderabad and Kanyakumari. Add your return date, and our team will discuss the arrangement and the time needed in the town.',
+      },
+      {
+        q: 'What is Kanyakumari famous for?',
+        a: 'Kanyakumari is the southern tip of mainland India, where the Arabian Sea, the Bay of Bengal and the Indian Ocean meet. It is known for the Vivekananda Rock Memorial, the Thiruvalluvar Statue, the Kanyakumari Amman Temple, its sunrise and sunset views and its coastal setting.',
+      },
+      {
+        q: 'How can I visit Vivekananda Rock Memorial?',
+        a: 'The memorial is on a rocky island near the shore, so visitors reach it by boat. Boat operations depend on the weather, the sea conditions and the local arrangements. Our team arranges the cab travel only, so please check the boat service on the day.',
+      },
+      {
+        q: 'Is a boat service required to visit the Thiruvalluvar Statue?',
+        a: 'Yes. The statue stands on its own rock next to the Vivekananda Rock Memorial, so a boat crossing is needed. We do not arrange or promise boats, and the service depends on the sea conditions and the local operators.',
+      },
+      {
+        q: 'Can I visit Kanyakumari Amman Temple during my trip?',
+        a: 'Yes. The Amman Temple is in the town, close to the shore, so it fits easily into the plan. It is an active temple, so please check the darshan timings and the dress customs with the temple authorities.',
+      },
+      {
+        q: 'Can I select my pickup location in Hyderabad?',
+        a: 'Yes. Give your preferred area, address or landmark in the form. Pickup arrangements are subject to confirmation by our team before the journey.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How do I confirm my cab booking?',
+        a: 'Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you. You can also call +91 80082 38450.',
+      },
+    ],
+  },
+  '/hyderabad-to-kanchipuram-cab': {
+    title: 'Hyderabad to Kanchipuram Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your Hyderabad to Kanchipuram cab journey with SM Cabs & Tours. Visit Kamakshi Amman Temple, Ekambaranathar Temple, Varadaraja Perumal Temple, Kailasanathar Temple and Kanchi Kudil.',
+    keywords: [
+      'Hyderabad to Kanchipuram Cab',
+      'Hyderabad to Kanchipuram taxi',
+      'Hyderabad to Kanchipuram cab booking',
+      'Kanchipuram temple tour from Hyderabad',
+      'Hyderabad to Kamakshi Amman Temple cab',
+      'Hyderabad to Kanchipuram one way cab',
+      'Hyderabad to Kanchipuram round trip taxi',
+      'Kanchipuram sightseeing cab service',
+    ],
+    image: '/images/kanchipuram-cab-hero-kamakshi-temple.webp',
+    imageAlt:
+      'Colourful gopuram and stone courtyard of Sri Kanchi Kamakshi Amman Temple in Kanchipuram',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Kanchipuram', path: '/hyderabad-to-kanchipuram-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Kanchipuram?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way cab to Kanchipuram?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I enquire about a round-trip taxi?',
+        a: 'You can enquire about a round trip between Hyderabad and Kanchipuram. Add your return date, and our team will discuss the arrangement and the time needed in the town.',
+      },
+      {
+        q: 'What is Kanchipuram famous for?',
+        a: 'Kanchipuram is a historic temple city in Tamil Nadu, and it is one of India’s seven sacred cities. It is known for its Shiva and Vishnu temples, its Pallava and later architecture, and its traditional silk weaving.',
+      },
+      {
+        q: 'What are the major temples in Kanchipuram?',
+        a: 'The main temples in this plan are Sri Kanchi Kamakshi Amman Temple, Ekambaranathar Temple, Varadaraja Perumal Temple and Kailasanathar Temple. The town also has other well known temples, and the four here are separate places, so each one needs its own time.',
+      },
+      {
+        q: 'Can I visit Kamakshi Amman Temple and Ekambaranathar Temple in one trip?',
+        a: 'Yes. Both temples are in the town, so one trip can cover both. Tell our team your plan, and the order and the time needed can be discussed.',
+      },
+      {
+        q: 'What can visitors explore at Kanchi Kudil?',
+        a: 'Kanchi Kudil is a heritage house museum in an old Tamil home. Visitors can see the courtyard, the verandah, the rooms, the worship room and the old furniture, utensils, costumes and photographs that show how a family lived in the town.',
+      },
+      {
+        q: 'Can I select my pickup location in Hyderabad?',
+        a: 'Yes. Give your preferred area, address or landmark in the form. Pickup arrangements are subject to confirmation by our team before the journey.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How do I confirm my cab booking?',
+        a: 'Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you. You can also call +91 80082 38450.',
+      },
+    ],
+  },
+  '/hyderabad-to-tiruvannamalai-cab': {
+    title: 'Hyderabad to Tiruvannamalai Cab Service | SM Cabs & Tours',
+    description:
+      'Book a cab from Hyderabad to Tiruvannamalai with SM Cabs & Tours. Plan a comfortable journey for temple visits and sightseeing. Call or WhatsApp +91 80082 38450.',
+    keywords: [
+      'Hyderabad to Tiruvannamalai cab',
+      'Hyderabad to Tiruvannamalai taxi',
+      'Hyderabad to Tiruvannamalai car rental',
+      'Tiruvannamalai cab service',
+      'Tiruvannamalai temple tour from Hyderabad',
+      'Hyderabad to Arunachaleswarar Temple cab',
+      'Tiruvannamalai sightseeing cab',
+      'Hyderabad outstation taxi',
+    ],
+    image: '/images/tiruvannamalai-cab-hero-arunachala-hill.webp',
+    imageAlt:
+      'Arunachaleswarar Temple gopuram beside the bare rocky Arunachala hill at Tiruvannamalai at golden hour',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Tiruvannamalai', path: '/hyderabad-to-tiruvannamalai-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Tiruvannamalai?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way taxi to Tiruvannamalai?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip cab?',
+        a: 'You can enquire about a round trip between Hyderabad and Tiruvannamalai. Add your return date, and our team will discuss the arrangement and the time needed in the town.',
+      },
+      {
+        q: 'Can I visit Arunachaleswarar Temple by cab?',
+        a: 'Yes. The cab can drop you near the temple, and our team will agree the drop point with you. Darshan timings, dress rules and entry to the inner shrines are managed by the temple authorities, so please confirm those details with them.',
+      },
+      {
+        q: 'Can I enquire about local sightseeing in Tiruvannamalai?',
+        a: 'Yes. Choose Local Sightseeing as the journey type. Tell our team which places you want, such as the temple and the ashrams, and the local plan can be discussed.',
+      },
+      {
+        q: 'Can I choose my preferred vehicle?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How do I contact SM Cabs & Tours?',
+        a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
+      },
+      {
+        q: 'Does submitting the enquiry form confirm my cab booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/hyderabad-to-kumbakonam-cab': {
+    title: 'Hyderabad to Kumbakonam Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your journey from Hyderabad to Kumbakonam with SM Cabs & Tours. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
+    keywords: [
+      'Hyderabad to Kumbakonam cab',
+      'Hyderabad to Kumbakonam taxi',
+      'Hyderabad to Kumbakonam car rental',
+      'Kumbakonam cab service',
+      'Kumbakonam sightseeing cab',
+      'Kumbakonam temple tour',
+      'Hyderabad to Kumbakonam outstation taxi',
+      'Kumbakonam travel packages by cab',
+    ],
+    image: '/images/kumbakonam-cab-hero-temple-town.webp',
+    imageAlt:
+      'Temple gopuram and temple tank in the Kumbakonam temple town at golden hour with palm trees',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Kumbakonam', path: '/hyderabad-to-kumbakonam-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Kumbakonam?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way taxi to Kumbakonam?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip cab?',
+        a: 'You can enquire about a round trip between Hyderabad and Kumbakonam. Add your return date, and our team will discuss the arrangement and the time needed in the town.',
+      },
+      {
+        q: 'Can I enquire about Kumbakonam temple sightseeing?',
+        a: 'Yes. Tell our team which temples you want, such as Adi Kumbeswarar Temple, Sarangapani Temple and Ramaswamy Temple. The route inside the town and the time needed can be discussed with you.',
+      },
+      {
+        q: 'Can I choose my preferred vehicle?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'Can I arrange local sightseeing by cab?',
+        a: 'Yes. Choose Local Sightseeing as the journey type. Tell our team the places you want in and around the town, and the local plan can be discussed.',
+      },
+      {
+        q: 'How do I contact SM Cabs & Tours?',
+        a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
+      },
+      {
+        q: 'Does submitting the enquiry form confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/hyderabad-to-kottayam-cab': {
+    title: 'Hyderabad to Kottayam Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your journey from Hyderabad to Kottayam with SM Cabs & Tours. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
+    keywords: [
+      'Hyderabad to Kottayam cab',
+      'Hyderabad to Kottayam taxi',
+      'Hyderabad to Kottayam car rental',
+      'Kottayam cab service',
+      'Kottayam sightseeing cab',
+      'Kumarakom cab service',
+      'Malarikkal tourism cab',
+      'Hyderabad to Kottayam outstation taxi',
+    ],
+    image: '/images/kottayam-cab-hero-kumarakom-backwaters.webp',
+    imageAlt:
+      'Country boat on the Kumarakom backwaters at sunrise with coconut palms and paddy fields in Kerala',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Kottayam', path: '/hyderabad-to-kottayam-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Kottayam?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way taxi to Kottayam?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip cab?',
+        a: 'You can enquire about a round trip between Hyderabad and Kottayam. Add your return date, and our team will discuss the arrangement and the time needed in the area.',
+      },
+      {
+        q: 'Can I visit Kumarakom from Kottayam by cab?',
+        a: 'Yes. Kumarakom is near Kottayam town, so it can be part of a local sightseeing plan. Tell our team the places you want there, and the plan and the time needed can be discussed.',
+      },
+      {
+        q: 'Can I enquire about Malarikkal sightseeing?',
+        a: 'Yes. Malarikkal can be added to a local sightseeing enquiry. The water lilies are seasonal, so please ask about the bloom and the boat arrangements before you plan the stop.',
+      },
+      {
+        q: 'Can I visit the temples and heritage attractions around Kottayam?',
+        a: 'You can ask for the Thirunakkara Shree Mahadeva Temple, the Juma Masjid at Thazhathangady, the Bay Island Driftwood Museum and Poonjar Palace in the plan. Each place is separate, and the order and the time needed can be discussed with our team.',
+      },
+      {
+        q: 'Can I choose my preferred vehicle?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'Does submitting the enquiry form confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/hyderabad-to-thrissur-cab': {
+    title: 'Hyderabad to Thrissur Cab Service | SM Cabs & Tours',
+    description:
+      'Travel from Hyderabad to Thrissur with SM Cabs & Tours. Enquire about one-way, round-trip and sightseeing cab services. Call +91 80082 38450.',
+    keywords: [
+      'Hyderabad to Thrissur cab',
+      'Hyderabad to Thrissur taxi',
+      'Hyderabad to Thrissur car rental',
+      'Thrissur cab service',
+      'Thrissur sightseeing cab',
+      'Vadakkumnathan Temple cab',
+      'Guruvayur Temple taxi',
+      'Athirappilly Waterfalls cab',
+      'Hyderabad to Thrissur outstation taxi',
+    ],
+    image: '/images/thrissur-cab-hero-vadakkumnathan-temple.webp',
+    imageAlt:
+      'Ancient Kerala style Shiva temple in Thrissur with copper tiled roofs and a stone lamp tower at golden hour',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Thrissur', path: '/hyderabad-to-thrissur-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Thrissur?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way taxi to Thrissur?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip cab?',
+        a: 'You can enquire about a round trip between Hyderabad and Thrissur. Add your return date, and our team will discuss the arrangement and the time needed in the area.',
+      },
+      {
+        q: 'Can I visit Vadakkumnathan Temple by cab?',
+        a: 'Yes. Vadakkumnathan Temple is in the centre of Thrissur, so the cab can drop you near the temple. The temple timings and the entry rules are set by the temple authorities.',
+      },
+      {
+        q: 'Can I travel from Thrissur to Guruvayur Temple?',
+        a: 'Yes. Guruvayur is a separate town in Thrissur district, and the drive can be added to your plan. Tell our team the date and the time you want, and the arrangement can be discussed.',
+      },
+      {
+        q: 'Can I enquire about a cab to Athirappilly Waterfalls?',
+        a: 'Yes. Athirappilly is outside Thrissur city, so it needs its own time in the plan. Please ask about the forest entry and the current conditions before you plan the stop.',
+      },
+      {
+        q: 'Can I choose my preferred vehicle?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'Does submitting the enquiry form confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/hyderabad-to-sabarimala-cab': {
+    title: 'Hyderabad to Sabarimala Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your Hyderabad to Sabarimala pilgrimage journey with SM Cabs & Tours. Enquire about outstation cab and travel arrangements. Call +91 80082 38450.',
+    keywords: [
+      'Hyderabad to Sabarimala cab',
+      'Hyderabad to Sabarimala taxi',
+      'Hyderabad to Sabarimala car rental',
+      'Sabarimala cab service',
+      'Sabarimala pilgrimage cab',
+      'Hyderabad to Pamba cab',
+      'Sabarimala Ayyappa Temple travel',
+      'Hyderabad to Sabarimala outstation taxi',
+    ],
+    image: '/images/sabarimala-cab-hero-temple-forest.webp',
+    imageAlt:
+      'Hilltop Kerala temple surrounded by forest and misty hills near Sabarimala at sunrise',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Sabarimala', path: '/hyderabad-to-sabarimala-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I enquire about a cab from Hyderabad to Sabarimala?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel dates, the number of pilgrims and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way cab to Sabarimala?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip cab?',
+        a: 'You can enquire about a round trip between Hyderabad and the Sabarimala region. Add your return date, and our team will discuss the arrangement with you.',
+      },
+      {
+        q: 'Can a private cab travel directly to Sabarimala Temple?',
+        a: 'No. The road journey ends at the permitted drop-off point, and the last part of the pilgrimage is on foot. Access rules change with the season and the official instructions, so please check them before you travel.',
+      },
+      {
+        q: 'Where can a cab drop passengers for the Sabarimala pilgrimage?',
+        a: 'The drop-off point depends on the access rules of the season and the instructions of the authorities. Pamba and the Nilakkal base area are common points. Our team confirms the drop-off point with you during the enquiry.',
+      },
+      {
+        q: 'Can I enquire about a vehicle for group travel?',
+        a: 'Yes. Tell our team the number of pilgrims and the luggage, and we can discuss the vehicle categories for a group journey.',
+      },
+      {
+        q: 'How do I contact SM Cabs & Tours?',
+        a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
+      },
+      {
+        q: 'Does submitting the enquiry form confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/hyderabad-to-ananthapadmanabha-cab': {
+    title: 'Hyderabad to Ananthapadmanabha Cab Service | SM Cabs & Tours',
+    description:
+      'Plan your journey from Hyderabad to Ananthapadmanabha with SM Cabs & Tours. Enquire about one-way, round-trip and sightseeing cab arrangements. Call +91 80082 38450.',
+    keywords: [
+      'Hyderabad to Ananthapadmanabha cab',
+      'Hyderabad to Ananthapadmanabha taxi',
+      'Hyderabad to Ananthapadmanabha car rental',
+      'Ananthapadmanabha cab service',
+      'Ananthapadmanabha sightseeing cab',
+      'Hyderabad outstation cab service',
+      'Hyderabad pilgrimage taxi',
+    ],
+    image: '/images/ananthapura-lake-temple-cab-hero.webp',
+    imageAlt:
+      'Ananthapura Lake Temple in Kasaragod on a small island in a still lake with coconut palms on the bank',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Ananthapadmanabha', path: '/hyderabad-to-ananthapadmanabha-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I enquire about a cab from Hyderabad to Ananthapadmanabha?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way cab?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip cab?',
+        a: 'You can enquire about a round trip between Hyderabad and Kasaragod. Add your return date, and our team will discuss the arrangement and the time needed in the area.',
+      },
+      {
+        q: 'Can I choose my preferred vehicle?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'Can I enquire about local sightseeing?',
+        a: 'Yes. Bekal Fort, Chandragiri Fort and Madhur Temple are in the district and can be part of the plan. Tell our team the places you want, and the order and the time needed can be discussed.',
+      },
+      {
+        q: 'Can I request a pickup from my preferred Hyderabad location?',
+        a: 'Yes. Give your area, your street or a nearby landmark, and our team will confirm the pickup point with you.',
+      },
+      {
+        q: 'How do I contact SM Cabs & Tours?',
+        a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
+      },
+      {
+        q: 'Does submitting the enquiry form confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/hyderabad-to-thanjavur-cab': {
+    title: 'Hyderabad to Thanjavur Cab Service | SM Cabs & Tours',
+    description:
+      'Book a cab from Hyderabad to Thanjavur with SM Cabs & Tours. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
+    keywords: [
+      'Hyderabad to Thanjavur cab',
+      'Hyderabad to Thanjavur taxi',
+      'Hyderabad to Thanjavur car rental',
+      'Thanjavur cab service',
+      'Thanjavur sightseeing cab',
+      'Brihadeeswara Temple cab service',
+      'Thanjavur Palace taxi',
+      'Hyderabad to Thanjavur outstation cab',
+      'Thanjavur temple tour',
+    ],
+    image: '/images/thanjavur-cab-hero-brihadeeswara-temple.webp',
+    imageAlt: 'Brihadeeswara Temple in Thanjavur, Tamil Nadu.',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Hyderabad to Thanjavur', path: '/hyderabad-to-thanjavur-cab' },
+    ],
+    faqs: [
+      {
+        q: 'How can I book a cab from Hyderabad to Thanjavur?',
+        a: 'Fill the enquiry form on this page or send a WhatsApp message. Add your pickup area, your travel date, the passenger count and the vehicle category you prefer. Our team replies with the available options.',
+      },
+      {
+        q: 'Can I book a one-way taxi to Thanjavur?',
+        a: 'Yes. Choose One Way as the journey type. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip cab?',
+        a: 'You can enquire about a round trip between Hyderabad and Thanjavur. Add your return date, and our team will discuss the arrangement and the time needed in the area.',
+      },
+      {
+        q: 'Can I visit Brihadeeswara Temple by cab?',
+        a: 'Yes. The temple is in the city, so the cab can take you to the temple area. Timings, entry and the rules for photography are set by the temple authorities.',
+      },
+      {
+        q: 'Can I enquire about Thanjavur Palace sightseeing?',
+        a: 'Yes. The palace is close to the temple, and it can be added to the plan. The palace and its museums are managed by the state departments, so please ask them about entry and opening days.',
+      },
+      {
+        q: 'Can I arrange local sightseeing in Thanjavur?',
+        a: 'Yes. Choose Local Sightseeing as the journey type. Tell our team the places you want in the city, and the order and the time needed can be discussed.',
+      },
+      {
+        q: 'Can I choose my preferred vehicle?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How do I contact SM Cabs & Tours?',
+        a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
+      },
+      {
+        q: 'Does submitting the enquiry form confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/destinations/telangana': {
+    title: 'Telangana Tour Packages & Cab Services from Hyderabad | SM Cabs & Tours',
+    description:
+      'Explore Telangana with SM Cabs & Tours. Discover popular destinations and enquire about Hyderabad cab services to temples, heritage sites and scenic locations.',
+    keywords: [
+      'Telangana tour packages from Hyderabad',
+      'Telangana tourist places',
+      'Telangana cab services',
+      'Hyderabad to Telangana tourist places',
+      'Telangana sightseeing cab',
+      'Hyderabad outstation cab service',
+      'Telangana temple tour',
+      'Telangana travel destinations',
+    ],
+    image: '/images/telangana-destinations-cab-hero.webp',
+    imageAlt:
+      'Kakatiya stone gateway and fort wall on a rocky hill above green fields in Telangana at golden hour',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Telangana', path: '/destinations/telangana' },
+    ],
+    faqs: [
+      {
+        q: 'What are the popular destinations to visit in Telangana?',
+        a: 'Travellers often ask about Basara, Bhadrachalam, Jogulamba at Alampur, Vemulawada, Medaram, Warangal, Khammam, Vikarabad and Hyderabad city. Our team can discuss the route and the time needed for each one.',
+      },
+      {
+        q: 'Can I book a cab from Hyderabad to Basara?',
+        a: 'You can send an enquiry for a Hyderabad to Basara cab. Add your pickup area, your travel date and the number of passengers, and our team will reply with the options.',
+      },
+      {
+        q: 'Can I arrange a cab to Bhadrachalam?',
+        a: 'Yes. Bhadrachalam is one of the destinations listed on this page. Send an enquiry with your date and pickup point to start the discussion.',
+      },
+      {
+        q: 'Do you accept one-way cab enquiries?',
+        a: 'Yes. Choose One Way as the journey type in the enquiry form. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip journey?',
+        a: 'You can enquire about a round trip from Hyderabad. Tell our team the places you want to cover and the time you need, and the arrangement can be discussed.',
+      },
+      {
+        q: 'Can I book local sightseeing in Hyderabad?',
+        a: 'Yes. Local sightseeing enquiries for Hyderabad can be sent through this page or the Hyderabad sightseeing page. Our team will discuss the places and the time needed.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How can I book a Telangana cab through WhatsApp?',
+        a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. The form opens WhatsApp with your details filled in.',
+      },
+      {
+        q: 'Does submitting an enquiry confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/destinations/goa': {
+    title: 'Goa Tour Destinations & Tourist Places from Hyderabad | SM Cabs & Tours',
+    description:
+      "Explore Goa's popular beaches, forts, churches, scenic viewpoints and cultural attractions with SM Cabs & Tours. Enquire about cab services from Hyderabad.",
+    keywords: [
+      'Goa tour packages from Hyderabad',
+      'Goa tourist places',
+      'Hyderabad to Goa cab',
+      'Goa cab service',
+      'Goa sightseeing places',
+      'Goa beach destinations',
+      'Places to visit in North Goa',
+      'Places to visit in South Goa',
+      'Goa sightseeing cab',
+      'Hyderabad outstation taxi',
+    ],
+    image: '/images/goa-destinations-cab-hero.webp',
+    imageAlt:
+      'Goa coastline at golden hour with a long beach, red cliffs, palm trees and the Arabian Sea',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Goa', path: '/destinations/goa' },
+    ],
+    faqs: [
+      {
+        q: 'Can I book a cab from Hyderabad to Goa?',
+        a: 'You can send an enquiry for a Hyderabad to Goa cab. Add your pickup area, your travel date and the number of travellers, and our team will reply with the options.',
+      },
+      {
+        q: 'Which are the popular tourist places in North Goa?',
+        a: 'Travellers often ask about Baga, Calangute, Candolim, Anjuna, Vagator, Arambol and Morjim beaches, and about Chapora Fort, Fort Aguada and Sinquerim Beach.',
+      },
+      {
+        q: 'Which are the best places to visit in South Goa?',
+        a: 'Colva, Benaulim, Palolem and Agonda beaches are common choices, along with Cabo de Rama Fort, Dudhsagar Waterfalls, the Old Goa churches and Miramar Beach.',
+      },
+      {
+        q: 'What are the famous beaches in Goa?',
+        a: 'Baga, Calangute, Candolim, Anjuna, Vagator, Arambol and Morjim are well known in the north. Colva, Benaulim, Palolem, Agonda and Miramar are well known in the south.',
+      },
+      {
+        q: 'Can I include multiple Goa sightseeing places in my travel plan?',
+        a: 'Yes. Tell our team the places you want to cover and the days you have. The places you can cover depend on your available time, the route, local access conditions and your travel preferences.',
+      },
+      {
+        q: 'Can I enquire about a family trip to Goa?',
+        a: 'Yes. Add the number of travellers and any luggage details in the enquiry, and our team will discuss a suitable vehicle category with you.',
+      },
+      {
+        q: 'How can I book a Hyderabad to Goa cab?',
+        a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. You can also open the Hyderabad to Goa cab service page and send your details from there.',
+      },
+      {
+        q: 'How do I contact SM Cabs & Tours?',
+        a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. Our team replies with the available options for your journey.',
+      },
+    ],
+  },
+  '/destinations/kerala': {
+    title: 'Kerala Tour Destinations & Cab Services from Hyderabad | SM Cabs & Tours',
+    description:
+      'Explore Kerala with SM Cabs & Tours. Discover scenic hill stations, backwaters, cultural attractions and pilgrimage destinations. Enquire about cab services from Hyderabad.',
+    keywords: [
+      'Kerala tour packages from Hyderabad',
+      'Kerala tourist places',
+      'Kerala cab services',
+      'Hyderabad to Kerala tourist places',
+      'Kerala sightseeing cab',
+      'Kerala hill station tour',
+      'Kerala pilgrimage tour',
+      'Hyderabad outstation cab service',
+      'Kerala travel destinations',
+    ],
+    image: '/images/kerala-destinations-cab-hero.webp',
+    imageAlt:
+      'Traditional houseboat on the Kerala backwaters at sunrise with coconut palms along the bank',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Kerala', path: '/destinations/kerala' },
+    ],
+    faqs: [
+      {
+        q: 'What are the popular tourist destinations in Kerala?',
+        a: 'Travellers often ask about Kottayam and the Kumarakom backwaters, Thrissur, Sabarimala and Munnar. Our team can discuss the route and the time needed for each one.',
+      },
+      {
+        q: 'Can I book a cab from Hyderabad to Kottayam?',
+        a: 'You can send an enquiry for a Hyderabad to Kottayam cab. Add your pickup area, your travel date and the number of passengers, and our team will reply with the options.',
+      },
+      {
+        q: 'Can I arrange a cab to Thrissur?',
+        a: 'Yes. Thrissur is one of the destinations listed on this page. Send an enquiry with your date and pickup point to start the discussion.',
+      },
+      {
+        q: 'Can I plan a Sabarimala pilgrimage journey by cab?',
+        a: 'You can enquire about cab travel for the Sabarimala journey. The drop-off point and the last part of the route depend on the current official pilgrimage and local transport rules, and a private cab cannot go directly to the temple. Check the current Devaswom and government instructions before you travel, and our team will explain the arrangement for your date.',
+      },
+      {
+        q: 'Can I book a cab to Munnar?',
+        a: 'Yes. Munnar is on this page. Tell our team your travel date and the places you want to see in the hills, and the plan can be discussed.',
+      },
+      {
+        q: 'Do you accept one-way cab enquiries?',
+        a: 'Yes. Choose One Way as the journey type in the enquiry form. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip journey?',
+        a: 'You can enquire about a round trip from Hyderabad. Tell our team the places you want to cover and the time you need, and the arrangement can be discussed.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How can I book a Kerala cab through WhatsApp?',
+        a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. The form opens WhatsApp with your details filled in.',
+      },
+      {
+        q: 'Does submitting an enquiry confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/destinations/tamil-nadu': {
+    title: 'Tamil Nadu Tour Destinations & Cab Services from Hyderabad | SM Cabs & Tours',
+    description:
+      'Explore Tamil Nadu with SM Cabs & Tours. Discover famous temples, heritage cities, hill stations and scenic destinations. Enquire about cab services from Hyderabad.',
+    keywords: [
+      'Tamil Nadu tour packages from Hyderabad',
+      'Tamil Nadu tourist places',
+      'Tamil Nadu cab services',
+      'Hyderabad to Tamil Nadu tourist places',
+      'Tamil Nadu sightseeing cab',
+      'Tamil Nadu temple tour',
+      'Tamil Nadu hill stations',
+      'Hyderabad outstation cab service',
+      'Tamil Nadu travel destinations',
+    ],
+    image: '/images/tamil-nadu-destinations-cab-hero.webp',
+    imageAlt: 'Colourful Dravidian temple gopuram in Madurai, Tamil Nadu, at golden hour',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Tamil Nadu', path: '/destinations/tamil-nadu' },
+    ],
+    faqs: [
+      {
+        q: 'What are the popular tourist destinations in Tamil Nadu?',
+        a: 'Travellers often ask about Madurai, Kanyakumari, Kanchipuram, Tiruvannamalai, Kumbakonam, Ooty and Kodaikanal. Our team can discuss the route and the time needed for each one.',
+      },
+      {
+        q: 'Can I book a cab from Hyderabad to Madurai?',
+        a: 'You can send an enquiry for a Hyderabad to Madurai cab. Add your pickup area, your travel date and the number of passengers, and our team will reply with the options.',
+      },
+      {
+        q: 'Can I arrange a cab to Kanyakumari?',
+        a: 'Yes. Kanyakumari is one of the destinations listed on this page. Send an enquiry with your date and pickup point to start the discussion.',
+      },
+      {
+        q: 'Can I plan a temple tour to Kanchipuram or Tiruvannamalai?',
+        a: 'Yes. Both places are on this page. Tell our team the temples you want to visit and the days you have, and the plan can be discussed.',
+      },
+      {
+        q: 'Can I book a cab to Ooty or Kodaikanal?',
+        a: 'You can enquire about a cab to either hill station. Add your travel date and pickup area, and our team will discuss the route and the vehicle with you.',
+      },
+      {
+        q: 'Do you accept one-way cab enquiries?',
+        a: 'Yes. Choose One Way as the journey type in the enquiry form. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip journey?',
+        a: 'You can enquire about a round trip from Hyderabad. Tell our team the places you want to cover and the time you need, and the arrangement can be discussed.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How can I book a Tamil Nadu cab through WhatsApp?',
+        a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. The form opens WhatsApp with your details filled in.',
+      },
+      {
+        q: 'Does submitting an enquiry confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/destinations/karnataka': {
+    title: 'Karnataka Tour Destinations & Cab Services from Hyderabad | SM Cabs & Tours',
+    description:
+      'Explore Karnataka with SM Cabs & Tours. Discover temples, beaches, heritage destinations and scenic hill stations. Enquire about cab services from Hyderabad.',
+    keywords: [
+      'Karnataka tour packages from Hyderabad',
+      'Karnataka tourist places',
+      'Karnataka cab services',
+      'Hyderabad to Karnataka tourist places',
+      'Karnataka sightseeing cab',
+      'Karnataka temple tour',
+      'Karnataka beach destinations',
+      'Hyderabad outstation cab service',
+      'Karnataka travel destinations',
+    ],
+    image: '/images/karnataka-destinations-cab-hero.webp',
+    imageAlt: 'Ancient stone temple ruins at Hampi in Karnataka at sunrise',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Karnataka', path: '/destinations/karnataka' },
+    ],
+    faqs: [
+      {
+        q: 'What are the popular tourist destinations in Karnataka?',
+        a: 'Travellers often ask about Udupi, Murudeshwara, Gokarna, Karkala, Kotilingeshwara, Hampi, Mantralayam, Bengaluru and Coorg. Our team can discuss the route and the time needed for each one.',
+      },
+      {
+        q: 'Can I book a cab from Hyderabad to Udupi?',
+        a: 'You can send an enquiry for a Hyderabad to Udupi cab. Add your pickup area, your travel date and the number of passengers, and our team will reply with the options.',
+      },
+      {
+        q: 'Can I arrange a cab to Murudeshwara?',
+        a: 'Yes. Murudeshwara is one of the destinations listed on this page. Send an enquiry with your date and pickup point to start the discussion.',
+      },
+      {
+        q: 'Can I plan a Gokarna beach trip by cab?',
+        a: 'Yes. Gokarna is on this page. Tell our team the beaches and temples you want to see, and the plan and the time needed can be discussed.',
+      },
+      {
+        q: 'Do you accept one-way cab enquiries?',
+        a: 'Yes. Choose One Way as the journey type in the enquiry form. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip journey?',
+        a: 'You can enquire about a round trip from Hyderabad. Tell our team the places you want to cover and the time you need, and the arrangement can be discussed.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How can I book a Karnataka cab through WhatsApp?',
+        a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. The form opens WhatsApp with your details filled in.',
+      },
+      {
+        q: 'Does submitting an enquiry confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
+  '/destinations/andhra-pradesh': {
+    title: 'Andhra Pradesh Tour Destinations & Cab Services | SM Cabs & Tours',
+    description:
+      'Explore Andhra Pradesh with SM Cabs & Tours. Discover popular temples, beaches, hill stations and tourist destinations. Enquire about cab services from Hyderabad.',
+    keywords: [
+      'Andhra Pradesh tour packages from Hyderabad',
+      'Andhra Pradesh tourist places',
+      'Andhra Pradesh cab services',
+      'Hyderabad to Andhra Pradesh tourist places',
+      'Andhra Pradesh sightseeing cab',
+      'Andhra Pradesh temple tour',
+      'Hyderabad outstation taxi',
+      'Andhra Pradesh travel destinations',
+    ],
+    image: '/images/andhra-pradesh-destinations-cab-hero.webp',
+    imageAlt:
+      'Long beach on the Andhra Pradesh coast with fishing boats, palm trees and green hills at golden hour',
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Destinations', path: '/destinations' },
+      { name: 'Andhra Pradesh', path: '/destinations/andhra-pradesh' },
+    ],
+    faqs: [
+      {
+        q: 'What are the popular tourist destinations in Andhra Pradesh?',
+        a: 'Travellers often ask about Tirupati and Tirumala, Srikalahasti, Annavaram, Vijayawada, Visakhapatnam, Araku Valley, Srisailam, Rajahmundry and Kurnool. Our team can discuss the route and the time needed for each one.',
+      },
+      {
+        q: 'Can I book a cab from Hyderabad to Tirupati?',
+        a: 'You can send an enquiry for a Hyderabad to Tirupati cab. Add your pickup area, your travel date and the number of passengers, and our team will reply with the options.',
+      },
+      {
+        q: 'Can I arrange a cab to Srikalahasti?',
+        a: 'Yes. Srikalahasti is one of the destinations listed on this page. Send an enquiry with your date and pickup point to start the discussion.',
+      },
+      {
+        q: 'Can I enquire about a trip to Araku Valley?',
+        a: 'Yes. Araku Valley is on this page. Tell our team the places you want to see there, and the plan and the time needed can be discussed.',
+      },
+      {
+        q: 'Do you accept one-way cab enquiries?',
+        a: 'Yes. Choose One Way as the journey type in the enquiry form. Our team will discuss the fare and the availability for your date with you.',
+      },
+      {
+        q: 'Can I arrange a round-trip journey?',
+        a: 'You can enquire about a round trip from Hyderabad. Tell our team the places you want to cover and the time you need, and the arrangement can be discussed.',
+      },
+      {
+        q: 'Which vehicle categories can I enquire about?',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+      },
+      {
+        q: 'How can I book an Andhra Pradesh cab through WhatsApp?',
+        a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. The form opens WhatsApp with your details filled in.',
+      },
+      {
+        q: 'Does submitting an enquiry confirm my booking?',
+        a: 'No. Sending the enquiry does not confirm a booking. Our team will contact you to discuss the fare, the vehicle and the timing. The journey is confirmed only after our team confirms the details with you.',
+      },
+    ],
+  },
   '/hyderabad-to-vijayawada-cab': {
     title: 'Hyderabad to Vijayawada Cab Service | One Way & Round Trip – SM Cabs & Tours',
     description:

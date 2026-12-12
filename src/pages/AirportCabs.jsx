@@ -970,17 +970,7 @@ export default function AirportCabs() {
                           <ArrowRight className="h-4 w-4" aria-hidden="true" />
                         </a>
                       )}
-                      <a
-                        href={waLink(
-                          `Hello SM Cabs and Tours, I would like to enquire about ${route.name} by cab.`,
-                        )}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-slate transition hover:text-navy"
-                      >
-                        <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                        Enquire on WhatsApp
-                      </a>
+
                     </div>
                   </div>
                 </article>

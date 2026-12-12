@@ -95,6 +95,101 @@ const routes = [
     priority: '0.8',
   },
   {
+    path: '/hyderabad-to-karkala-cab',
+    out: 'hyderabad-to-karkala-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-kotilingeshwara-cab',
+    out: 'hyderabad-to-kotilingeshwara-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-hampi-cab',
+    out: 'hyderabad-to-hampi-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-madurai-cab',
+    out: 'hyderabad-to-madurai-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-kanyakumari-cab',
+    out: 'hyderabad-to-kanyakumari-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-kanchipuram-cab',
+    out: 'hyderabad-to-kanchipuram-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-tiruvannamalai-cab',
+    out: 'hyderabad-to-tiruvannamalai-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-kumbakonam-cab',
+    out: 'hyderabad-to-kumbakonam-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-kottayam-cab',
+    out: 'hyderabad-to-kottayam-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-thrissur-cab',
+    out: 'hyderabad-to-thrissur-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-sabarimala-cab',
+    out: 'hyderabad-to-sabarimala-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-ananthapadmanabha-cab',
+    out: 'hyderabad-to-ananthapadmanabha-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/hyderabad-to-thanjavur-cab',
+    out: 'hyderabad-to-thanjavur-cab/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/destinations/telangana',
+    out: 'destinations/telangana/index.html',
+    priority: '0.9',
+  },
+  {
+    path: '/destinations/goa',
+    out: 'destinations/goa/index.html',
+    priority: '0.9',
+  },
+  {
+    path: '/destinations/kerala',
+    out: 'destinations/kerala/index.html',
+    priority: '0.9',
+  },
+  {
+    path: '/destinations/tamil-nadu',
+    out: 'destinations/tamil-nadu/index.html',
+    priority: '0.9',
+  },
+  {
+    path: '/destinations/karnataka',
+    out: 'destinations/karnataka/index.html',
+    priority: '0.9',
+  },
+  {
+    path: '/destinations/andhra-pradesh',
+    out: 'destinations/andhra-pradesh/index.html',
+    priority: '0.9',
+  },
+  {
     path: '/hyderabad-to-vijayawada-cab',
     out: 'hyderabad-to-vijayawada-cab/index.html',
     priority: '0.8',

@@ -142,7 +142,9 @@ const states = [
         text: 'Explore Warangal Fort, Thousand Pillar Temple and Bhadrakali Temple.',
         image: '/images/warangal-fort-destination.webp',
         alt: 'Ancient stone fort ruins with carved pillars and arches',
-      },
+              href: '/hyderabad-to-warangal-cab',
+        linkLabel: 'Hyderabad to Warangal cab service',
+},
       {
         id: 'basara',
         href: '/hyderabad-to-basara-cab',
@@ -176,7 +178,9 @@ const states = [
         text: 'Enjoy scenic hill views, nature and peaceful surroundings.',
         image: '/images/ananthagiri-hills-destination.webp',
         alt: 'Green hills and trees with light morning mist near Ananthagiri',
-      },
+              href: '/hyderabad-to-vikarabad-cab',
+        linkLabel: 'Hyderabad to Vikarabad cab service',
+},
       {
         id: 'medaram',
         name: 'Medaram',
@@ -199,28 +203,36 @@ const states = [
         text: 'Discover ancient temples, historical monuments and architectural heritage.',
         image: '/images/hampi-karnataka-travel-destination.webp',
         alt: 'Ancient stone temple ruins with carved pillars and boulders at Hampi',
-      },
+              href: '/hyderabad-to-hampi-cab',
+        linkLabel: 'Hyderabad to Hampi cab service',
+},
       {
         id: 'gokarna',
         name: 'Gokarna',
         text: 'Explore beautiful beaches and peaceful coastal surroundings.',
         image: '/images/gokarna-beach-destination.webp',
         alt: 'Golden sand beach with palm trees and a calm sea at sunset',
-      },
+              href: '/hyderabad-to-gokarna-cab',
+        linkLabel: 'Hyderabad to Gokarna cab service',
+},
       {
         id: 'murudeshwar',
         name: 'Murudeshwar',
         text: 'Visit the famous Shiva temple and enjoy coastal views.',
         image: '/images/murudeshwar-temple-coast-destination.webp',
         alt: 'Tall Shiva statue beside a coastal temple and the blue Arabian Sea',
-      },
+              href: '/hyderabad-to-murudeshwara-cab',
+        linkLabel: 'Hyderabad to Murudeshwar cab service',
+},
       {
         id: 'udupi',
         name: 'Udupi',
         text: 'Experience the spiritual atmosphere of Sri Krishna Matha.',
         image: '/images/udupi-krishna-matha-destination.webp',
         alt: 'Temple courtyard with a sacred tank and white pillared hall',
-      },
+              href: '/hyderabad-to-udupi-cab',
+        linkLabel: 'Hyderabad to Udupi cab service',
+},
     ],
   },
   {
@@ -234,28 +246,36 @@ const states = [
         text: "Visit Meenakshi Amman Temple and explore the city's heritage.",
         image: '/images/madurai-tamil-nadu-temple.webp',
         alt: 'Tall colourful South Indian temple tower with painted sculptures',
-      },
+              href: '/hyderabad-to-madurai-cab',
+        linkLabel: 'Hyderabad to Madurai cab service',
+},
       {
         id: 'kanyakumari',
         name: 'Kanyakumari',
         text: 'Discover Vivekananda Rock Memorial and the southern coastline.',
         image: '/images/kanyakumari-coast-destination.webp',
         alt: 'Rocky southern coastline with a memorial on an island rock at golden hour',
-      },
+              href: '/hyderabad-to-kanyakumari-cab',
+        linkLabel: 'Hyderabad to Kanyakumari cab service',
+},
       {
         id: 'kanchipuram',
         name: 'Kanchipuram',
         text: 'Explore the famous temples and traditional heritage.',
         image: '/images/kanchipuram-temple-destination.webp',
         alt: 'Ancient temple with a tall carved gopuram and stone corridor',
-      },
+              href: '/hyderabad-to-kanchipuram-cab',
+        linkLabel: 'Hyderabad to Kanchipuram cab service',
+},
       {
         id: 'thanjavur',
         name: 'Thanjavur',
         text: 'Discover Brihadeeswara Temple and historic landmarks.',
         image: '/images/thanjavur-brihadeeswara-destination.webp',
         alt: 'Great stone temple tower with tiered architecture and green lawns',
-      },
+              href: '/hyderabad-to-thanjavur-cab',
+        linkLabel: 'Hyderabad to Thanjavur cab service',
+},
     ],
   },
   {
@@ -269,20 +289,42 @@ const states = [
         text: 'Explore Kumarakom and beautiful backwater surroundings.',
         image: '/images/kerala-backwaters-travel-destination.webp',
         alt: 'Traditional wooden houseboat on calm backwaters lined with palm trees',
-      },
+              href: '/hyderabad-to-kottayam-cab',
+        linkLabel: 'Hyderabad to Kottayam cab service',
+},
       {
         id: 'thrissur',
         name: 'Thrissur',
         text: 'Visit Vadakkumnathan Temple and nearby attractions.',
         image: '/images/thrissur-temple-destination.webp',
         alt: 'Kerala style temple with a wooden roof and stone lamps among coconut palms',
-      },
+              href: '/hyderabad-to-thrissur-cab',
+        linkLabel: 'Hyderabad to Thrissur cab service',
+},
       {
         id: 'sabarimala',
         name: 'Sabarimala',
         text: 'Plan your pilgrimage journey to the sacred Ayyappa Temple.',
         image: '/images/sabarimala-pilgrimage-destination.webp',
         alt: 'Pilgrimage hill temple surrounded by forested hills at sunrise',
+              href: '/hyderabad-to-sabarimala-cab',
+        linkLabel: 'Hyderabad to Sabarimala cab service',
+},
+    ],
+  },
+  {
+    id: 'goa',
+    name: 'Goa',
+    intro: 'Beaches, forts, churches and coastal drives in Goa.',
+    destinations: [
+      {
+        id: 'goa',
+        name: 'Goa',
+        text: 'Explore beaches, heritage churches, forts and coastal attractions.',
+        image: '/images/goa-destinations-cab-hero.webp',
+        alt: 'Palm lined beach and calm sea in Goa at sunset',
+        href: '/destinations/goa',
+        linkLabel: 'Explore Goa destinations',
       },
     ],
   },
@@ -334,6 +376,8 @@ const routes = [
     text: 'Plan a heritage trip to Warangal Fort, Thousand Pillar Temple and Bhadrakali Temple.',
     image: '/images/warangal-fort-destination.webp',
     alt: 'Ancient stone fort ruins with carved pillars and arches',
+    href: '/hyderabad-to-warangal-cab',
+    linkLabel: 'Hyderabad to Warangal cab service',
   },
   {
     name: 'Hyderabad to Bhadrachalam Cab',
@@ -358,31 +402,37 @@ const stateCards = [
     name: 'Andhra Pradesh',
     image: '/images/hyderabad-to-tirupati-cab-service.webp',
     alt: 'South Indian temple gopuram against a blue sky',
-    href: '#andhra-pradesh',
+    href: '/destinations/andhra-pradesh',
   },
   {
     name: 'Telangana',
     image: '/images/hyderabad-sightseeing-tour.webp',
     alt: 'Historic monument with four tall minarets and large arches in Hyderabad',
-    href: '#telangana',
+    href: '/destinations/telangana',
   },
   {
     name: 'Karnataka',
     image: '/images/hampi-karnataka-travel-destination.webp',
     alt: 'Ancient stone temple ruins with carved pillars and boulders at Hampi',
-    href: '#karnataka',
+    href: '/destinations/karnataka',
   },
   {
     name: 'Tamil Nadu',
     image: '/images/madurai-tamil-nadu-temple.webp',
     alt: 'Tall colourful South Indian temple tower with painted sculptures',
-    href: '#tamil-nadu',
+    href: '/destinations/tamil-nadu',
   },
   {
     name: 'Kerala',
     image: '/images/kerala-backwaters-travel-destination.webp',
     alt: 'Traditional wooden houseboat on calm backwaters lined with palm trees',
-    href: '#kerala',
+    href: '/destinations/kerala',
+  },
+  {
+    name: 'Goa',
+    image: '/images/goa-destinations-cab-hero.webp',
+    alt: 'Palm lined beach and calm sea in Goa at sunset',
+    href: '/destinations/goa',
   },
 ]
 
@@ -462,37 +512,48 @@ function DestinationCard({ destination }) {
       id={destination.id}
       className="zoom-parent group flex h-full scroll-mt-28 flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]"
     >
-      <div className="overflow-hidden">
-        <img
-          src={destination.image}
-          alt={destination.alt}
-          width="1184"
-          height="880"
-          loading="lazy"
-          className="h-44 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-48"
-        />
-      </div>
-      <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-display text-lg font-bold text-navy">{destination.name}</h3>
-        <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{destination.text}</p>
-        <a
-          href={waLink(
-            `Hello SM Cabs and Tours, I would like to enquire about a cab to ${destination.name}.`,
-          )}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
-        >
-          Enquire on WhatsApp
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+      {destination.href ? (
+        <a href={destination.href} className="block overflow-hidden">
+          <img
+            src={destination.image}
+            alt={destination.alt}
+            width="1184"
+            height="880"
+            loading="lazy"
+            className="h-44 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-48"
+          />
         </a>
+      ) : (
+        <div className="overflow-hidden">
+          <img
+            src={destination.image}
+            alt={destination.alt}
+            width="1184"
+            height="880"
+            loading="lazy"
+            className="h-44 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-48"
+          />
+        </div>
+      )}
+      <div className="flex flex-1 flex-col p-5">
+        {destination.href ? (
+          <a
+            href={destination.href}
+            className="font-display text-lg font-bold text-navy transition hover:text-blue"
+          >
+            {destination.name}
+          </a>
+        ) : (
+          <h3 className="font-display text-lg font-bold text-navy">{destination.name}</h3>
+        )}
+        <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{destination.text}</p>
         {destination.href && (
           <a
             href={destination.href}
-            className="mt-2.5 inline-flex items-center gap-1.5 self-start text-[13px] font-semibold text-navy underline decoration-navy/25 underline-offset-4 transition hover:text-blue"
+            className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
           >
             {destination.linkLabel}
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
         )}
       </div>
@@ -882,42 +943,50 @@ export default function Destinations() {
             {routes.map((route, index) => (
               <Reveal key={route.name} delay={index * 40}>
                 <article className="zoom-parent group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_22px_46px_-30px_rgba(2,34,90,0.45)]">
-                  <div className="overflow-hidden">
-                    <img
-                      src={route.image}
-                      alt={route.alt}
-                      width="1184"
-                      height="880"
-                      loading="lazy"
-                      className="h-36 w-full object-cover transition duration-700 ease-out group-hover:scale-105"
-                    />
-                  </div>
-                  <div className="flex flex-1 flex-col p-5">
-                    <h3 className="font-display text-[15px] font-bold leading-snug text-navy">
-                      {route.name}
-                    </h3>
-                    <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{route.text}</p>
-                    <a
-                      href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about ${route.name.replace(
-                          ' Cab',
-                          '',
-                        )}.`,
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
-                    >
-                      Enquire on WhatsApp
-                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  {route.href ? (
+                    <a href={route.href} className="block overflow-hidden">
+                      <img
+                        src={route.image}
+                        alt={route.alt}
+                        width="1184"
+                        height="880"
+                        loading="lazy"
+                        className="h-36 w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+                      />
                     </a>
+                  ) : (
+                    <div className="overflow-hidden">
+                      <img
+                        src={route.image}
+                        alt={route.alt}
+                        width="1184"
+                        height="880"
+                        loading="lazy"
+                        className="h-36 w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+                      />
+                    </div>
+                  )}
+                  <div className="flex flex-1 flex-col p-5">
+                    {route.href ? (
+                      <a
+                        href={route.href}
+                        className="font-display text-[15px] font-bold leading-snug text-navy transition hover:text-blue"
+                      >
+                        {route.name}
+                      </a>
+                    ) : (
+                      <h3 className="font-display text-[15px] font-bold leading-snug text-navy">
+                        {route.name}
+                      </h3>
+                    )}
+                    <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{route.text}</p>
                     {route.href && (
                       <a
                         href={route.href}
-                        className="mt-2.5 inline-flex items-center gap-1.5 self-start text-[13px] font-semibold text-navy underline decoration-navy/25 underline-offset-4 transition hover:text-blue"
+                        className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
                       >
                         {route.linkLabel}
-                        <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </a>
                     )}
                   </div>
@@ -935,11 +1004,11 @@ export default function Destinations() {
             <SectionHeading
               label="Explore by State"
               title="Choose a State to Plan Your Journey"
-              intro="Five states, many kinds of journeys. Open a state to see the places you can enquire about."
+              intro="Six states, many kinds of journeys. Open a state to see the places you can enquire about."
             />
           </Reveal>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
             {stateCards.map((state, index) => (
               <Reveal key={state.name} delay={index * 50}>
                 <a

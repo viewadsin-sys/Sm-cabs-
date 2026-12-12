@@ -60,42 +60,48 @@ const destinations = [
     image: '/images/hyderabad-to-tirupati-cab-service.webp',
     alt: 'South Indian temple gopuram against a blue sky, a pilgrimage destination near Tirupati',
     text: 'Plan a spiritual journey to Tirumala, Tirupati, Kanipakam, Kapila Theertham, Chandragiri and nearby attractions.',
-    cta: 'Enquire for Tirupati Cab Booking',
+    href: '/hyderabad-to-tirupati-cab',
+    linkLabel: 'Hyderabad to Tirupati cab service',
   },
   {
     name: 'Srisailam',
     image: '/images/srisailam-pilgrimage-tour.webp',
     alt: 'A dam across a wide river with forested hills, the setting of Srisailam',
     text: 'Explore the spiritual and natural attractions of Srisailam, including Mallikarjuna Swamy Temple, Bhramaramba Temple, Pathala Ganga and Srisailam Dam.',
-    cta: 'Enquire for Srisailam Cab Booking',
+    href: '/hyderabad-to-srisailam-cab',
+    linkLabel: 'Hyderabad to Srisailam cab service',
   },
   {
     name: 'Araku Valley',
     image: '/images/araku-valley-tour-destination.webp',
     alt: 'Green coffee plantation hills with light mist in a valley near Araku',
     text: 'Discover the scenic beauty of Araku Valley, Borra Caves, Katiki Waterfalls, Ananthagiri and coffee plantations.',
-    cta: 'Plan Your Araku Trip',
+    href: '/hyderabad-to-araku-cab',
+    linkLabel: 'Hyderabad to Araku Valley cab service',
   },
   {
     name: 'Vijayawada',
     image: '/images/vijayawada-tour-destination.webp',
     alt: 'A river barrage with water flowing over the gates and hills behind, near Vijayawada',
     text: 'Visit Kanaka Durga Temple, Prakasam Barrage, Mangalagiri and nearby destinations around Vijayawada.',
-    cta: 'Enquire for Vijayawada Travel',
+    href: '/hyderabad-to-vijayawada-cab',
+    linkLabel: 'Hyderabad to Vijayawada cab service',
   },
   {
     name: 'Hyderabad',
     image: '/images/hyderabad-sightseeing-tour.webp',
     alt: 'A historic Indian monument with four tall minarets and large arches in Hyderabad',
     text: 'Explore Charminar, Golconda Fort, Chowmahalla Palace, Ramoji Film City, Statue of Equality and other popular attractions.',
-    cta: 'Explore Hyderabad Sightseeing',
+    href: '/hyderabad-sightseeing-cab',
+    linkLabel: 'Hyderabad sightseeing cab service',
   },
   {
     name: 'Srikalahasti',
     image: '/images/srikalahasti-temple-tour.webp',
     alt: 'An ancient South Indian temple entrance with a tall white gopuram and lamp pillars',
     text: 'Plan a spiritual visit to Srikalahasteeswara Temple and nearby attractions.',
-    cta: 'Enquire for Srikalahasti',
+    href: '/hyderabad-to-srikalahasti-cab',
+    linkLabel: 'Hyderabad to Srikalahasti cab service',
   },
 ]
 
@@ -604,29 +610,32 @@ export default function Home() {
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {destinations.map((place) => (
               <article key={place.name} className="card card-hover flex flex-col overflow-hidden p-0">
-                <img
-                  src={place.image}
-                  alt={place.alt}
-                  width="1184"
-                  height="880"
-                  loading="lazy"
-                  className="h-48 w-full object-cover"
-                />
+                <a href={place.href} className="block overflow-hidden">
+                  <img
+                    src={place.image}
+                    alt={place.alt}
+                    width="1184"
+                    height="880"
+                    loading="lazy"
+                    className="h-48 w-full object-cover"
+                  />
+                </a>
                 <div className="flex flex-1 flex-col p-5">
                   <h3 className="flex items-center gap-2 text-lg font-bold text-ink">
-                    <MapPin className="h-4 w-4 text-orange" aria-hidden="true" />
-                    {place.name}
+                    <a
+                      href={place.href}
+                      className="flex items-center gap-2 transition hover:text-blue"
+                    >
+                      <MapPin className="h-4 w-4 text-orange" aria-hidden="true" />
+                      {place.name}
+                    </a>
                   </h3>
                   <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{place.text}</p>
                   <a
-                    href={waLink(
-                      `Hello SM Cabs and Tours, I would like to enquire about a cab journey to ${place.name}.`,
-                    )}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-blue transition hover:text-navy"
+                    href={place.href}
+                    className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
                   >
-                    {place.cta}
+                    {place.linkLabel}
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                 </div>
