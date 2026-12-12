@@ -43,6 +43,7 @@ from `src/utils/seo.js`, which reads the same data.
 | File | Drives |
 | --- | --- |
 | `src/data/vehiclePages.js` | The six vehicle pages: Hatchback, Sedan, SUV, Innova, Tempo Traveller, Bus |
+| `src/data/vehicleLocationPages.js` | One vehicle page per local area, built from the two files above |
 | `src/data/localCabAreas.js` | Local cab area pages |
 | `src/data/airportAreas.js` | Airport cab area pages |
 | `src/data/corporateAreas.js` | Corporate area pages |
@@ -54,7 +55,9 @@ from `src/utils/seo.js`, which reads the same data.
 To add an area page, add one entry to `localCabAreas.js` or `airportAreas.js`. The route, the page,
 the sitemap entry and the SEO tags are all generated from that entry.
 
-To add a vehicle page, add one entry to `vehiclePages.js`.
+To add a vehicle page, add one entry to `vehiclePages.js`. Every vehicle then gets one page per local
+area, at `/vehicle-page/area`, with its own title, description, keywords, FAQs and service schema.
+Add an entry to `localCabAreas.js` and all six vehicles get a page for that area.
 
 ## SEO rules used on every page
 

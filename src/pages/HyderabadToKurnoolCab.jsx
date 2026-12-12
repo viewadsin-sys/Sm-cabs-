@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 const purposeOptions = ['Personal', 'Family', 'Business', 'Pilgrimage', 'Sightseeing', 'Other']
 const passengerOptions = [
   '1 passenger',
@@ -196,6 +196,13 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    use: 'Good for a large group that travels together.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -207,7 +214,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Category Enquiries',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller for your group.',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for your group.',
   },
   {
     icon: RouteIcon,
@@ -277,7 +284,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle available for your dates is confirmed by our team.',
+    a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
   },
   {
     q: 'Can I visit Belum Caves during my Kurnool trip?',

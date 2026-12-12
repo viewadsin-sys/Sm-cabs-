@@ -234,7 +234,7 @@ export const statePages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Telangana cab through WhatsApp?',
@@ -413,7 +413,7 @@ export const statePages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book an Andhra Pradesh cab through WhatsApp?',
@@ -579,7 +579,7 @@ export const statePages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Karnataka cab through WhatsApp?',
@@ -739,7 +739,7 @@ export const statePages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Tamil Nadu cab through WhatsApp?',
@@ -870,7 +870,7 @@ export const statePages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Kerala cab through WhatsApp?',

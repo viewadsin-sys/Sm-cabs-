@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const tripTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -162,6 +162,12 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -178,7 +184,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Categories',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller.',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus.',
   },
   {
     icon: Users,
@@ -243,7 +249,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. Availability for your travel date is confirmed by our team.',
+    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your travel date is confirmed by our team.',
   },
   {
     q: 'Can families and groups enquire about Srisailam trips?',
@@ -912,7 +918,7 @@ export default function SrisailamCab() {
               <p>
                 Families and groups often travel together for darshan. Send your passenger count, luggage
                 needs and preferred vehicle category, and the team will discuss suitable options. For a
-                larger group, ask about the Innova and Tempo Traveller categories.
+                larger group, ask about the Innova, Tempo Traveller and Bus categories.
               </p>
               <p>
                 Multi-day travel enquiries are also accepted. Share the temple visit, the sightseeing

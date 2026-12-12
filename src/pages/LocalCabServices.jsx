@@ -137,6 +137,12 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const benefits = [
@@ -218,7 +224,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle options are available?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. Availability is subject to confirmation.',
+    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability is subject to confirmation.',
   },
   {
     q: 'Do you provide cab services outside Hyderabad?',
@@ -246,7 +252,7 @@ const bookingTypes = [
   'Other Requirements',
 ]
 
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 
 function SectionHeading({ label, title, intro }) {
   return (

@@ -2,6 +2,7 @@ import { corporateAreaBySlug } from './data/corporateAreas.js'
 import { localCabAreaBySlug } from './data/localCabAreas.js'
 import { airportAreaBySlug } from './data/airportAreas.js'
 import { vehiclePageByPath } from './data/vehiclePages.js'
+import { vehicleLocationByPath } from './data/vehicleLocationPages.js'
 
 // Each page loads only when its route opens, so the first load stays small.
 const pageLoaders = {
@@ -110,6 +111,9 @@ export function resolveRoute(path = '/') {
     const area = airportAreaBySlug[normalized.slice(airportPrefix.length)]
     if (area) return { loader: areaLoaders.airport, props: { area } }
   }
+
+  const vehicleLocation = vehicleLocationByPath[normalized]
+  if (vehicleLocation) return { loader: areaLoaders.vehicle, props: { vehicle: vehicleLocation } }
 
   const vehicle = vehiclePageByPath[normalized]
   if (vehicle) return { loader: areaLoaders.vehicle, props: { vehicle } }

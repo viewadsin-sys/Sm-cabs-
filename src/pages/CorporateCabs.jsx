@@ -160,12 +160,18 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller van parked on a road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const benefits = [
   {
     title: 'Multiple Vehicle Categories',
-    text: 'Hatchback, Sedan, SUV, Innova and Tempo Traveller categories for enquiry.',
+    text: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories for enquiry.',
     icon: Car,
   },
   {
@@ -233,7 +239,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can we enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. Availability for your requirement must be confirmed by our team.',
+    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your requirement must be confirmed by our team.',
   },
   {
     q: 'Do you provide transportation for IT companies?',

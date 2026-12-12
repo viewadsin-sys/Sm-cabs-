@@ -33,7 +33,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip', 'Multi-Day']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'MUV', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'MUV', 'Tempo Traveller', 'Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -215,6 +215,13 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    use: 'Good for a large group that travels together.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -236,7 +243,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Vehicle Options for Different Requirements',
-    text: 'Ask about a Hatchback, Sedan, SUV, MUV or Tempo Traveller for your group.',
+    text: 'Ask about a Hatchback, Sedan, SUV, MUV, Tempo Traveller or Bus for your group.',
   },
   {
     icon: Phone,

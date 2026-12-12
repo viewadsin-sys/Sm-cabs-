@@ -33,7 +33,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip', 'Local Sightseeing', 'Multi-Day']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'MUV', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'MUV', 'Tempo Traveller', 'Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -226,6 +226,13 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    use: 'Good for a large group that travels together.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -247,7 +254,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Vehicle Options for Different Requirements',
-    text: 'Ask about a Hatchback, Sedan, SUV, MUV or Tempo Traveller for your group.',
+    text: 'Ask about a Hatchback, Sedan, SUV, MUV, Tempo Traveller or Bus for your group.',
   },
   {
     icon: Phone,
@@ -306,7 +313,7 @@ const faqs = [
   },
   {
     q: 'Can I choose my preferred vehicle?',
-    a: 'You can ask about Hatchback, Sedan, SUV, MUV and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+    a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
   },
   {
     q: 'Does submitting the enquiry form confirm my booking?',

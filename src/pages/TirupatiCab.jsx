@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -159,13 +159,19 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Category Enquiries',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller for your trip.',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for your trip.',
   },
   {
     icon: RouteIcon,
@@ -240,7 +246,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I enquire about?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories, subject to availability for your travel dates.',
+    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability for your travel dates.',
   },
   {
     q: 'Can I include Srikalahasti in my Tirupati trip?',
@@ -846,8 +852,8 @@ export default function TirupatiCab() {
               <p>
                 Families often carry luggage, prasadam boxes and small children, so the vehicle choice
                 matters. Ask about a Sedan for a small family, an SUV or Innova for a larger group, and a
-                Tempo Traveller when the group is bigger. Vehicle categories depend on your passenger
-                count and availability.
+                Tempo Traveller or a Bus when the group is bigger. Vehicle categories depend on your
+                passenger count and availability.
               </p>
               <p>
                 Tirupati city temples, Tiruchanur and Kapila Theertham are often part of the same trip.

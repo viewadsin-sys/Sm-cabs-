@@ -32,7 +32,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 const travelPurposes = ['Family Holiday', 'Business', 'Sightseeing', 'Temple Visit', 'Other']
 const passengerOptions = [
   '1 passenger',
@@ -218,6 +218,12 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -229,7 +235,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle-Category Choices',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller for the trip.',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for the trip.',
   },
   {
     icon: Users,
@@ -303,7 +309,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I enquire about?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories, subject to availability.',
+    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
   },
   {
     q: 'Can families and groups travel to Vizag?',

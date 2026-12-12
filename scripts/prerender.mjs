@@ -7,6 +7,7 @@ import { corporateAreas } from '../src/data/corporateAreas.js'
 import { localCabAreas } from '../src/data/localCabAreas.js'
 import { airportAreas } from '../src/data/airportAreas.js'
 import { vehiclePages } from '../src/data/vehiclePages.js'
+import { vehicleLocationPages } from '../src/data/vehicleLocationPages.js'
 
 const root = path.dirname(fileURLToPath(new URL('.', import.meta.url)))
 const dist = path.join(root, 'dist')
@@ -463,6 +464,14 @@ for (const vehicle of vehiclePages) {
     path: `/${vehicle.slug}`,
     out: `${vehicle.slug}/index.html`,
     priority: '0.7',
+  })
+}
+
+for (const page of vehicleLocationPages) {
+  routes.push({
+    path: page.path,
+    out: `${page.parentPath.slice(1)}/${page.areaSlug}/index.html`,
+    priority: '0.6',
   })
 }
 

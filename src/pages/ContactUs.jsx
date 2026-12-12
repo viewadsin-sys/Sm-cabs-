@@ -39,7 +39,7 @@ const enquiryTypes = [
   'General Enquiry',
 ]
 
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Not Sure']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Not Sure', 'Bus']
 
 const passengerOptions = [
   '1',
@@ -130,7 +130,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. Availability must be confirmed by our team.',
+    a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability must be confirmed by our team.',
   },
   {
     q: 'What details should I provide for a cab booking?',

@@ -1,6 +1,8 @@
+import { Fragment } from 'react'
 import {
   ArrowRight,
   ChevronRight,
+  MapPin,
   MessageCircle,
   Phone,
   Plus,
@@ -8,10 +10,23 @@ import {
 import Reveal from '../components/Reveal.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
 import { vehiclePages } from '../data/vehiclePages.js'
+import { vehicleLocationPagesByVehicle } from '../data/vehicleLocationPages.js'
 
 export default function VehiclePage({ vehicle }) {
-  const otherVehicles = vehiclePages.filter((item) => item.slug !== vehicle.slug)
-  const enquiry = `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} in Hyderabad.`
+  const related =
+    vehicle.related ||
+    vehiclePages
+      .filter((item) => item.slug !== vehicle.slug)
+      .map((item) => ({
+        name: item.name,
+        href: `/${item.slug}`,
+        text: item.suitedFor[0].text,
+        image: item.image,
+        imageAlt: item.imageAlt,
+      }))
+  const place = vehicle.locality || 'Hyderabad'
+  const areaPages = vehicle.nearby ? [] : vehicleLocationPagesByVehicle[vehicle.slug] || []
+  const enquiry = `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} in ${place}.`
 
   return (
     <>
@@ -39,15 +54,30 @@ export default function VehiclePage({ vehicle }) {
               <li aria-hidden="true">
                 <ChevronRight className="h-3.5 w-3.5" />
               </li>
-              <li>
-                <a href="/services" className="transition hover:text-orange">
-                  Services
-                </a>
-              </li>
+              {vehicle.parentPath ? (
+                <Fragment key="vehicle-parent">
+                  <li aria-hidden="true">
+                    <ChevronRight className="h-3.5 w-3.5" />
+                  </li>
+                  <li>
+                    <a href={vehicle.parentPath} className="transition hover:text-orange">
+                      {vehicle.parentName}
+                    </a>
+                  </li>
+                </Fragment>
+              ) : (
+                <Fragment key="vehicle-services">
+                  <li>
+                    <a href="/services" className="transition hover:text-orange">
+                      Services
+                    </a>
+                  </li>
+                </Fragment>
+              )}
               <li aria-hidden="true">
                 <ChevronRight className="h-3.5 w-3.5" />
               </li>
-              <li className="text-white/85">{vehicle.name}</li>
+              <li className="text-white/85">{place === 'Hyderabad' ? vehicle.name : place}</li>
             </ol>
           </nav>
 
@@ -117,8 +147,38 @@ export default function VehiclePage({ vehicle }) {
             ))}
           </div>
 
+          <Reveal delay={80}>
+            <div className="mt-10 rounded-2xl border border-navy/10 bg-white px-5 py-4">
+              <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-orange">
+                {vehicle.nearby ? 'Nearby areas' : 'Pickup areas'}
+              </p>
+              <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                {(vehicle.nearby || areaPages).map((item) => (
+                  <li key={item.href}>
+                    <a
+                      href={item.href}
+                      className="inline-flex items-center gap-1.5 text-[13px] font-medium text-blue underline decoration-blue/30 underline-offset-4 transition hover:text-navy"
+                    >
+                      <MapPin className="h-3.5 w-3.5 text-orange" aria-hidden="true" />
+                      {item.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              {vehicle.parentPath ? (
+                <a
+                  href={vehicle.parentPath}
+                  className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-navy underline decoration-navy/25 underline-offset-4 transition hover:text-blue"
+                >
+                  All {vehicle.name} pages in Hyderabad
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              ) : null}
+            </div>
+          </Reveal>
+
           <Reveal delay={100}>
-            <div className="mt-10 rounded-2xl border border-navy/10 bg-mist px-5 py-4">
+            <div className="mt-6 rounded-2xl border border-navy/10 bg-mist px-5 py-4">
               <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-orange">
                 Vehicle pages
               </p>
@@ -145,14 +205,16 @@ export default function VehiclePage({ vehicle }) {
         <div className="container-x">
           <Reveal>
             <p className="section-label">Other Categories</p>
-            <h2 className="mt-3 display-title max-w-3xl">Compare the Other Vehicle Categories</h2>
+            <h2 className="mt-3 display-title max-w-3xl">
+              {vehicle.nearby ? `Other Vehicle Categories in ${place}` : 'Compare the Other Vehicle Categories'}
+            </h2>
           </Reveal>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {otherVehicles.map((item, index) => (
-              <Reveal key={item.slug} delay={index * 50}>
+            {related.map((item, index) => (
+              <Reveal key={item.href} delay={index * 50}>
                 <article className="zoom-parent group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_22px_46px_-30px_rgba(2,34,90,0.45)]">
-                  <a href={`/${item.slug}`} className="block overflow-hidden">
+                  <a href={item.href} className="block overflow-hidden">
                     <img
                       src={item.image}
                       alt={item.imageAlt}
@@ -164,16 +226,16 @@ export default function VehiclePage({ vehicle }) {
                   </a>
                   <div className="flex flex-1 flex-col p-5">
                     <h3 className="font-display text-lg font-bold text-navy">
-                      <a href={`/${item.slug}`} className="transition hover:text-blue">
+                      <a href={item.href} className="transition hover:text-blue">
                         {item.name}
                       </a>
                     </h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{item.suitedFor[0].text}</p>
+                    <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{item.text}</p>
                     <a
-                      href={`/${item.slug}`}
+                      href={item.href}
                       className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
                     >
-                      {item.name} cab page
+                      {vehicle.nearby ? `${item.name} in ${place}` : `${item.name} cab page`}
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </a>
                   </div>

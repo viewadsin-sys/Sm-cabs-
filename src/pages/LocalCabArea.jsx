@@ -13,6 +13,7 @@ import {
 import Reveal from '../components/Reveal.jsx'
 import { company, waLink } from '../config/company.js'
 import { localCabAreas } from '../data/localCabAreas.js'
+import { vehicleLocationPagesByArea } from '../data/vehicleLocationPages.js'
 
 const heroImage = '/images/local-cab-hero-hyderabad-city.webp'
 const aboutImage = '/images/local-cab-service-hyderabad-city.webp'
@@ -68,6 +69,7 @@ const steps = [
 
 export default function LocalCabArea({ area }) {
   const otherAreas = localCabAreas.filter((item) => item.slug !== area.slug)
+  const vehiclePagesForArea = vehicleLocationPagesByArea[area.slug] || []
 
   return (
     <>
@@ -340,6 +342,25 @@ export default function LocalCabArea({ area }) {
                 </a>
               </Reveal>
             ))}
+          </div>
+
+          <div className="mt-10 rounded-2xl border border-navy/10 bg-white px-5 py-5">
+            <p className="text-[10.5px] font-semibold uppercase tracking-[0.2em] text-orange">
+              Vehicle pages for {area.name}
+            </p>
+            <ul className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+              {vehiclePagesForArea.map((item) => (
+                <li key={item.path}>
+                  <a
+                    href={item.path}
+                    className="flex items-center justify-between gap-3 rounded-xl border border-navy/10 px-4 py-3 text-[13px] font-semibold text-navy transition hover:border-navy/20 hover:text-blue"
+                  >
+                    {item.eyebrow}
+                    <ArrowRight className="h-3.5 w-3.5 shrink-0 text-orange" aria-hidden="true" />
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm">

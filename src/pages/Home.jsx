@@ -238,6 +238,11 @@ const vehicles = [
     title: 'Tempo Traveller',
     text: 'A vehicle category to consider for larger groups and group tour enquiries.',
   },
+  {
+    icon: Bus,
+    title: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+  },
 ]
 
 const faqs = [
@@ -267,7 +272,7 @@ const faqs = [
   },
   {
     q: 'Which types of vehicles can I enquire about?',
-    a: 'You can specify Hatchback, Sedan, SUV, Innova or Tempo Traveller as your preferred vehicle category. Availability will need to be confirmed.',
+    a: 'You can specify Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus as your preferred vehicle category. Availability will need to be confirmed.',
   },
   {
     q: 'How can I book a cab with SM Cabs and Tours?',
@@ -505,6 +510,7 @@ export default function Home() {
                   <option>SUV</option>
                   <option>Innova</option>
                   <option>Tempo Traveller</option>
+                  <option>Bus</option>
                 </select>
               </div>
 

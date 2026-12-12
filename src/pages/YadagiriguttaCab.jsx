@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -153,6 +153,12 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -164,7 +170,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Categories',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller for the trip.',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for the trip.',
   },
   {
     icon: Users,
@@ -234,7 +240,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I enquire about?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories, subject to availability.',
+    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
   },
   {
     q: 'Can I visit Surendrapuri or Bhongir Fort during the trip?',
@@ -857,7 +863,7 @@ export default function YadagiriguttaCab() {
               <p>
                 Cab enquiry options suit different plans. A solo traveller or a couple may ask for a
                 small vehicle, while a family with children and elders usually needs more room for
-                luggage. Groups travelling together can ask about the Innova or Tempo Traveller
+                luggage. Groups travelling together can ask about the Innova, Tempo Traveller or Bus
                 categories.
               </p>
               <p>

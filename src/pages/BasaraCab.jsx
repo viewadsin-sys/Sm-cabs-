@@ -32,7 +32,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -154,6 +154,13 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    use: 'Good for a large group that travels together.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -175,7 +182,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Vehicle Category Selection',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller for your group.',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for your group.',
   },
   {
     icon: Users,
@@ -231,7 +238,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'You can ask about Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+    a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
   },
   {
     q: 'Can families plan a Basara temple visit?',

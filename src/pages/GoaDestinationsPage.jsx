@@ -294,6 +294,12 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const steps = [
@@ -362,7 +368,7 @@ const allPlaces = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip', 'Local Sightseeing', 'Multi-Day']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'MUV', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'MUV', 'Tempo Traveller', 'Bus']
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null

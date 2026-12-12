@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const tripTypes = ['One Way', 'Round Trip', 'Multi-Day Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller']
+const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
 const travellerOptions = [
   '1 traveller',
   '2 travellers',
@@ -168,6 +168,12 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const reasons = [
@@ -179,7 +185,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Categories',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova or Tempo Traveller.',
+    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus.',
   },
   {
     icon: Users,
@@ -253,7 +259,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. Availability for your travel dates is confirmed by our team.',
+    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your travel dates is confirmed by our team.',
   },
   {
     q: 'Can I plan a multi-day Araku Valley trip?',
@@ -920,7 +926,7 @@ export default function ArakuCab() {
                 that fits your days.
               </p>
               <p>
-                For larger families and groups, ask about the Innova and Tempo Traveller categories.
+                For larger families and groups, ask about the Innova, Tempo Traveller and Bus categories.
                 Vehicle options depend on your traveller count, luggage and the route. Read more about
                 our{' '}
                 <a

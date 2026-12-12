@@ -19,7 +19,7 @@ const areaFaqs = (name) => [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. Availability is subject to confirmation by our team.',
+    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability is subject to confirmation by our team.',
   },
   {
     q: 'How can I check the local cab fare?',
