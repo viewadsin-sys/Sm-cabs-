@@ -2,6 +2,11 @@ import { company } from '../config/company.js'
 import { corporateAreas } from '../data/corporateAreas.js'
 import { localCabAreas } from '../data/localCabAreas.js'
 import { airportAreas } from '../data/airportAreas.js'
+import {
+  oneWayService,
+  roundTripService,
+  multiDayService,
+} from '../data/servicePages.js'
 
 export const pages = {
   '/': {
@@ -633,6 +638,45 @@ export const pages = {
         a: 'Send your company details and requirement on WhatsApp. Discuss availability and fares with our team, then confirm the arrangement after receiving the details.',
       },
     ],
+  },
+  '/one-way-cab-services-hyderabad': {
+    title: oneWayService.seoTitle,
+    description: oneWayService.seoDescription,
+    keywords: oneWayService.keywords,
+    image: oneWayService.heroImage,
+    imageAlt: oneWayService.heroAlt,
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Services', path: '/services' },
+      { name: oneWayService.name, path: oneWayService.path },
+    ],
+    faqs: oneWayService.faqs,
+  },
+  '/round-trip-cab-services-hyderabad': {
+    title: roundTripService.seoTitle,
+    description: roundTripService.seoDescription,
+    keywords: roundTripService.keywords,
+    image: roundTripService.heroImage,
+    imageAlt: roundTripService.heroAlt,
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Services', path: '/services' },
+      { name: roundTripService.name, path: roundTripService.path },
+    ],
+    faqs: roundTripService.faqs,
+  },
+  '/multi-day-tour-packages-hyderabad': {
+    title: multiDayService.seoTitle,
+    description: multiDayService.seoDescription,
+    keywords: multiDayService.keywords,
+    image: multiDayService.heroImage,
+    imageAlt: multiDayService.heroAlt,
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Services', path: '/services' },
+      { name: multiDayService.name, path: multiDayService.path },
+    ],
+    faqs: multiDayService.faqs,
   },
   '/contact-us': {
     title: 'Contact SM Cabs & Tours | Cab Booking & Tour Enquiries',

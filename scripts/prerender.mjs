@@ -344,6 +344,21 @@ const routes = [
     out: 'corporate-cab-services-hyderabad/index.html',
     priority: '0.8',
   },
+  {
+    path: '/one-way-cab-services-hyderabad',
+    out: 'one-way-cab-services-hyderabad/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/round-trip-cab-services-hyderabad',
+    out: 'round-trip-cab-services-hyderabad/index.html',
+    priority: '0.8',
+  },
+  {
+    path: '/multi-day-tour-packages-hyderabad',
+    out: 'multi-day-tour-packages-hyderabad/index.html',
+    priority: '0.8',
+  },
   { path: '/contact-us', out: 'contact-us/index.html', priority: '0.7' },
 ]
 

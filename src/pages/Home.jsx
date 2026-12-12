@@ -26,31 +26,43 @@ const services = [
     icon: Route,
     title: 'Outstation Cab Services',
     text: 'Planning a journey outside Hyderabad? Enquire about outstation cab services for intercity travel, family trips, weekend getaways and long-distance journeys.',
+    href: '/outstation-cabs-hyderabad',
+    linkLabel: 'View outstation cab services',
   },
   {
     icon: Landmark,
     title: 'Pilgrimage Tour Services',
     text: 'Plan spiritual journeys to popular pilgrimage destinations such as Tirupati, Srisailam, Srikalahasti, Yadagirigutta, Mantralayam and other important temples.',
+    href: '/pilgrimage-tour-packages-hyderabad',
+    linkLabel: 'View pilgrimage tour services',
   },
   {
     icon: Compass,
     title: 'Local Sightseeing Services',
     text: 'Explore popular tourist attractions, historical landmarks, temples and sightseeing destinations with a planned local travel itinerary.',
+    href: '/hyderabad-sightseeing-cab',
+    linkLabel: 'View local sightseeing services',
   },
   {
     icon: ArrowRight,
     title: 'One-Way Cab Services',
     text: 'Need a cab for a one-direction journey? Enquire about one-way cab booking for your preferred pickup and drop-off locations.',
+    href: '/one-way-cab-services-hyderabad',
+    linkLabel: 'View one-way cab services',
   },
   {
     icon: Repeat,
     title: 'Round-Trip Cab Services',
     text: 'Planning to return to your starting location? Enquire about round-trip cab services for family visits, pilgrimages and outstation travel.',
+    href: '/round-trip-cab-services-hyderabad',
+    linkLabel: 'View round-trip cab services',
   },
   {
     icon: CalendarDays,
     title: 'Multi-Day Tour Services',
     text: 'Planning a trip across multiple destinations? Discuss your travel schedule and enquire about multi-day cab arrangements.',
+    href: '/multi-day-tour-packages-hyderabad',
+    linkLabel: 'View multi-day tour services',
   },
 ]
 
@@ -572,13 +584,21 @@ export default function Home() {
             {services.map((service) => {
               const Icon = service.icon
               return (
-                <article key={service.title} className="card card-hover">
+                <a
+                  key={service.title}
+                  href={service.href}
+                  className="card card-hover group flex h-full flex-col"
+                >
                   <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-mist text-blue">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <h3 className="mt-4 text-lg font-bold text-ink">{service.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate">{service.text}</p>
-                </article>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{service.text}</p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-blue transition group-hover:gap-2.5 group-hover:text-navy">
+                    {service.linkLabel}
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                </a>
               )
             })}
           </div>

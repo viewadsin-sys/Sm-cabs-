@@ -74,9 +74,19 @@ import HyderabadToMancherialCab from './pages/HyderabadToMancherialCab.jsx'
 import HyderabadToYagantiCab from './pages/HyderabadToYagantiCab.jsx'
 import HyderabadSightseeingCab from './pages/HyderabadSightseeingCab.jsx'
 import HyderabadToVikarabadCab from './pages/HyderabadToVikarabadCab.jsx'
+import ServiceDetailPage from './pages/ServiceDetailPage.jsx'
+import {
+  oneWayService,
+  roundTripService,
+  multiDayService,
+} from './data/servicePages.js'
 import { corporateAreaBySlug } from './data/corporateAreas.js'
 import { localCabAreaBySlug } from './data/localCabAreas.js'
 import { airportAreaBySlug } from './data/airportAreas.js'
+
+const OneWayCabServicesPage = () => <ServiceDetailPage service={oneWayService} />
+const RoundTripCabServicesPage = () => <ServiceDetailPage service={roundTripService} />
+const MultiDayTourPage = () => <ServiceDetailPage service={multiDayService} />
 
 const pageForPath = (path) => {
   if (path === '/about') return About
@@ -148,6 +158,9 @@ const pageForPath = (path) => {
   if (path === '/holiday-packages-from-hyderabad') return HolidayPackages
   if (path === '/corporate-cab-services-hyderabad') return CorporateCabs
   if (path === '/contact-us') return ContactUs
+  if (path === '/one-way-cab-services-hyderabad') return OneWayCabServicesPage
+  if (path === '/round-trip-cab-services-hyderabad') return RoundTripCabServicesPage
+  if (path === '/multi-day-tour-packages-hyderabad') return MultiDayTourPage
   return Home
 }
 
