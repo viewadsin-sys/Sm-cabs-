@@ -10,9 +10,79 @@ import { airportAreas } from '../src/data/airportAreas.js'
 const root = path.dirname(fileURLToPath(new URL('.', import.meta.url)))
 const dist = path.join(root, 'dist')
 
-const { render } = await import(path.join(root, 'dist-ssr', 'entry-server.js'))
+const { render, preload } = await import(path.join(root, 'dist-ssr', 'entry-server.js'))
+
+await preload()
 
 const template = await readFile(path.join(dist, 'index.html'), 'utf8')
+
+// Width of every image, written by scripts/optimize-images.mjs.
+let imageSizes = {}
+try {
+  imageSizes = JSON.parse(await readFile(path.join(root, 'scripts', 'image-sizes.json'), 'utf8'))
+} catch {
+  imageSizes = {}
+}
+
+// How wide the picture is drawn. It follows the grid around the picture.
+const fullWidth = '100vw'
+const halfWidth = '(min-width: 1024px) 50vw, 100vw'
+const gridSizes = [
+  [/(?:lg|xl):grid-cols-4/, '(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw'],
+  [/(?:lg|xl):grid-cols-3/, '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw'],
+]
+
+function widthFor(html, offset, heroOffset) {
+  if (offset === heroOffset) return fullWidth
+  const nearby = html.slice(Math.max(0, offset - 2500), offset)
+  const grid = [...nearby.matchAll(/class="[^"]*grid-cols-[^"]*"/g)].at(-1)?.[0] || ''
+  return gridSizes.find(([pattern]) => pattern.test(grid))?.[1] || halfWidth
+}
+
+const attr = (tag, name) => tag.match(new RegExp(`\\b${name}="([^"]+)"`))?.[1]
+
+// Add the 800 px copy as a second choice, so phones take the smaller file.
+// The hero picture also gets the first download slot.
+function addImageSources(html) {
+  const heroOffset = html.indexOf('<img', html.indexOf('<main'))
+  let hero = ''
+  const output = html.replace(/<img\b[^>]*>/g, (tag, offset) => {
+    const src = attr(tag, 'src')
+    if (!src) return tag
+
+    const small = src.replace(/\.webp$/, '-800.webp')
+    let next = tag
+    if (imageSizes[src] && imageSizes[small]) {
+      const sizes = widthFor(html, offset, heroOffset)
+      next = next.replace(
+        /\bsrc="[^"]+"/,
+        (value) =>
+          `${value} srcset="${small} ${imageSizes[small]}w, ${src} ${imageSizes[src]}w" sizes="${sizes}"`,
+      )
+    }
+
+    if (offset === heroOffset) {
+      next = next.replace(' loading="lazy"', '').replace('<img', '<img fetchpriority="high"')
+      hero = next
+    }
+    return next
+  })
+  return { html: output, hero }
+}
+
+// Ask the browser for the hero picture before it reads the body.
+function heroPreload(html, hero) {
+  const src = attr(hero, 'src')
+  if (!src) return html
+  const srcset = attr(hero, 'srcset')
+  const sizes = attr(hero, 'sizes')
+  const link =
+    `<link rel="preload" as="image" href="${src}"` +
+    (srcset ? ` imagesrcset="${srcset}"` : '') +
+    (sizes ? ` imagesizes="${sizes}"` : '') +
+    ' fetchpriority="high" />'
+  return html.replace('</head>', `${link}</head>`)
+}
 
 const routes = [
   { path: '/', out: 'index.html', priority: '1.0' },
@@ -390,9 +460,11 @@ const today = new Date().toISOString().slice(0, 10)
 const urls = []
 
 for (const route of routes) {
-  const appHtml = render(route.path)
-  let html = template.replace('<!--app-html-->', appHtml)
+  const appHtml = await render(route.path)
+  const images = addImageSources(appHtml)
+  let html = template.replace('<!--app-html-->', images.html)
   html = html.replace('<!--seo-->', buildSeo(route.path))
+  html = heroPreload(html, images.hero)
 
   const outPath = path.join(dist, route.out)
   await mkdir(path.dirname(outPath), { recursive: true })
