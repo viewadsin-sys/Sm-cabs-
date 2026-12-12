@@ -56,9 +56,6 @@ export default function VehiclePage({ vehicle }) {
               </li>
               {vehicle.parentPath ? (
                 <Fragment key="vehicle-parent">
-                  <li aria-hidden="true">
-                    <ChevronRight className="h-3.5 w-3.5" />
-                  </li>
                   <li>
                     <a href={vehicle.parentPath} className="transition hover:text-orange">
                       {vehicle.parentName}
