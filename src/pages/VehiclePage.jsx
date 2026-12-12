@@ -157,7 +157,7 @@ export default function VehiclePage({ vehicle }) {
                       className="inline-flex items-center gap-1.5 text-[13px] font-medium text-blue underline decoration-blue/30 underline-offset-4 transition hover:text-navy"
                     >
                       <MapPin className="h-3.5 w-3.5 text-orange" aria-hidden="true" />
-                      {item.name}
+                      {item.locality || item.name}
                     </a>
                   </li>
                 ))}
