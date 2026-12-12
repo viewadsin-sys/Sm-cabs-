@@ -362,6 +362,12 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller van parked on a road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 const benefits = [
@@ -372,7 +378,7 @@ const benefits = [
   },
   {
     title: 'Multiple Vehicle Categories',
-    text: 'Choose from Hatchback, Sedan, SUV, Innova and Tempo Traveller categories.',
+    text: 'Choose from Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories.',
     icon: Car,
   },
   {
@@ -439,7 +445,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova and Tempo Traveller categories. Availability of a specific category must be confirmed with our team.',
+    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability of a specific category must be confirmed with our team.',
   },
   {
     q: 'Can I book a vehicle for a multi-day holiday?',

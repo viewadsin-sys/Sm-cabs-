@@ -2,6 +2,7 @@ import { company } from '../config/company.js'
 import { corporateAreas } from '../data/corporateAreas.js'
 import { localCabAreas } from '../data/localCabAreas.js'
 import { airportAreas } from '../data/airportAreas.js'
+import { vehiclePages } from '../data/vehiclePages.js'
 import {
   oneWayService,
   roundTripService,
@@ -4555,6 +4556,23 @@ for (const area of localCabAreas) {
       { name: area.name, path: area.path },
     ],
     faqs: area.faqs,
+  }
+}
+
+for (const vehicle of vehiclePages) {
+  pages[`/${vehicle.slug}`] = {
+    title: vehicle.title,
+    description: vehicle.description,
+    keywords: vehicle.keywords,
+    image: vehicle.image,
+    imageAlt: vehicle.imageAlt,
+    service: vehicle.service,
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Services', path: '/services' },
+      { name: vehicle.name, path: `/${vehicle.slug}` },
+    ],
+    faqs: vehicle.faqs,
   }
 }
 

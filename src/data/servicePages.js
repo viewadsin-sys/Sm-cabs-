@@ -34,6 +34,13 @@ const vehicles = [
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
+  {
+    name: 'Bus',
+    text: 'A larger option for group travel, functions and events.',
+    use: 'Good for a large group that travels together.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
 ]
 
 export const oneWayService = {
@@ -194,7 +201,7 @@ export const oneWayService = {
     },
     {
       q: 'Which vehicles can I ask about for a one-way trip?',
-      a: 'You can ask about a Hatchback, Sedan, SUV, MUV or Tempo Traveller. The available categories depend on your travel date and the route.',
+      a: 'You can ask about a Hatchback, Sedan, SUV, MUV, Tempo Traveller or Bus. The available categories depend on your travel date and the route.',
     },
     {
       q: 'Does a one-way enquiry confirm my booking?',
@@ -363,7 +370,7 @@ export const roundTripService = {
     },
     {
       q: 'Which vehicles can I ask about for a round trip?',
-      a: 'You can ask about a Hatchback, Sedan, SUV, MUV or Tempo Traveller. A longer round trip usually needs more luggage space, so share your bag count too.',
+      a: 'You can ask about a Hatchback, Sedan, SUV, MUV, Tempo Traveller or Bus. A longer round trip usually needs more luggage space, so share your bag count too.',
     },
     {
       q: 'Does a round-trip enquiry confirm my booking?',
@@ -532,7 +539,7 @@ export const multiDayService = {
     },
     {
       q: 'Which vehicles suit a multi-day trip?',
-      a: 'A Sedan, SUV, MUV or Tempo Traveller is often asked about for multi-day travel. The choice depends on your group size and the luggage you carry.',
+      a: 'A Sedan, SUV, MUV, Tempo Traveller or Bus is often asked about for multi-day travel. The choice depends on your group size and the luggage you carry.',
     },
     {
       q: 'Does a multi-day enquiry confirm my tour?',

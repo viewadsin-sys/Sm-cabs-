@@ -1,6 +1,7 @@
 import { corporateAreaBySlug } from './data/corporateAreas.js'
 import { localCabAreaBySlug } from './data/localCabAreas.js'
 import { airportAreaBySlug } from './data/airportAreas.js'
+import { vehiclePageByPath } from './data/vehiclePages.js'
 
 // Each page loads only when its route opens, so the first load stays small.
 const pageLoaders = {
@@ -82,6 +83,7 @@ const areaLoaders = {
   corporate: () => import('./pages/CorporateArea.jsx'),
   local: () => import('./pages/LocalCabArea.jsx'),
   airport: () => import('./pages/AirportArea.jsx'),
+  vehicle: () => import('./pages/VehiclePage.jsx'),
 }
 
 // The home page is part of the first load, so it keeps a direct import.
@@ -108,6 +110,9 @@ export function resolveRoute(path = '/') {
     const area = airportAreaBySlug[normalized.slice(airportPrefix.length)]
     if (area) return { loader: areaLoaders.airport, props: { area } }
   }
+
+  const vehicle = vehiclePageByPath[normalized]
+  if (vehicle) return { loader: areaLoaders.vehicle, props: { vehicle } }
 
   const loader = normalized === '/' ? homeLoader : pageLoaders[normalized] || notFoundLoader
   return { loader, props: {} }

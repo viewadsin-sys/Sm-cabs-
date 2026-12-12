@@ -169,7 +169,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Preferred Vehicle Categories',
-    text: 'Ask for a Hatchback, Sedan, SUV, Innova or Tempo Traveller that fits your group and luggage.',
+    text: 'Ask for a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus that fits your group and luggage.',
   },
   {
     icon: MapPin,
@@ -186,33 +186,45 @@ const reasons = [
 const vehicles = [
   {
     name: 'Hatchback',
+    href: '/hatchback-cab-hyderabad',
     text: 'A compact choice for short city trips and small groups.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
   },
   {
     name: 'Sedan',
+    href: '/sedan-cab-hyderabad',
     text: 'Comfortable seating for city travel and airport transfers.',
     image: '/images/sedan-cab-vehicle.webp',
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
     name: 'SUV',
+    href: '/suv-cab-hyderabad',
     text: 'More space for longer journeys and extra luggage.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a mountain road with green hills behind',
   },
   {
     name: 'Innova',
+    href: '/innova-cab-hyderabad',
     text: 'A roomy option for family travel and group outstation trips.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
   },
   {
     name: 'Tempo Traveller',
+    href: '/tempo-traveller-cab-hyderabad',
     text: 'A larger vehicle for group journeys and multi-day tours.',
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
+  },
+  {
+    name: 'Bus',
+    href: '/bus-hire-hyderabad',
+    text: 'A larger option for group travel, functions and events.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
   },
 ]
 
@@ -264,7 +276,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I choose?',
-    a: 'You can specify Hatchback, Sedan, SUV, Innova or Tempo Traveller as your preferred vehicle category, subject to availability.',
+    a: 'You can specify Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus as your preferred vehicle category, subject to availability.',
   },
   {
     q: 'How can I check the fare?',
@@ -666,7 +678,7 @@ export default function Services() {
                 className={index < 2 ? 'lg:col-span-1' : ''}
               >
                 <article className="zoom-parent group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]">
-                  <div className="overflow-hidden">
+                  <a href={vehicle.href} className="block overflow-hidden">
                     <img
                       src={vehicle.image}
                       alt={vehicle.alt}
@@ -675,10 +687,22 @@ export default function Services() {
                       loading="lazy"
                       className="h-44 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-48"
                     />
-                  </div>
+                  </a>
                   <div className="flex flex-1 flex-col p-5">
-                    <h3 className="font-display text-lg font-bold text-navy">{vehicle.name}</h3>
-                    <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
+                    <h3 className="font-display text-lg font-bold text-navy">
+                      <a href={vehicle.href} className="transition hover:text-blue">
+                        {vehicle.name}
+                      </a>
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate">{vehicle.text}</p>
+                    <a
+                      href={vehicle.href}
+                      className="mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
+                    >
+                      View {vehicle.name} cab page
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                    <p className="mt-auto" />
                     <a
                       href={waLink(
                         `Hello SM Cabs and Tours, I would like to check availability for a ${vehicle.name}.`,
