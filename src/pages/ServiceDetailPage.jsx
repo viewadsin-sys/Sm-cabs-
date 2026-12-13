@@ -575,7 +575,12 @@ export default function ServiceDetailPage({ service }) {
                   <div className="flex flex-1 flex-col p-5">
                     <h3 className="font-display text-lg font-bold text-navy">{vehicle.name}</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-slate">{vehicle.text}</p>
-                    <p className="mt-2 flex-1 text-[12.5px] leading-relaxed text-blue">{vehicle.use}</p>
+                    <p className="mt-2 text-[12.5px] leading-relaxed text-blue">{vehicle.use}</p>
+                    {vehicle.rate ? (
+                      <p className="mt-2 text-[13px] font-semibold text-navy">
+                        Starting rate ₹{vehicle.rate} / km
+                      </p>
+                    ) : null}
                   </div>
                 </article>
               </Reveal>

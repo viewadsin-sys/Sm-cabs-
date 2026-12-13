@@ -131,7 +131,7 @@ const bookingModels = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact option for individual staff travel and short office journeys.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback car parked on a road',
@@ -143,16 +143,16 @@ const vehicles = [
     alt: 'White sedan car ready for a journey',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'An option for small groups and business travel with more space.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'White SUV parked on an open road',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     text: 'A popular choice for team travel and longer business journeys.',
     image: '/images/innova-cab-vehicle.webp',
-    alt: 'White Innova car parked near greenery',
+    alt: 'White Innova Crysta car parked near greenery',
   },
   {
     name: 'Tempo Traveller',
@@ -171,7 +171,7 @@ const vehicles = [
 const benefits = [
   {
     title: 'Multiple Vehicle Categories',
-    text: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories for enquiry.',
+    text: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories for enquiry.',
     icon: Car,
   },
   {
@@ -239,7 +239,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can we enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your requirement must be confirmed by our team.',
+    a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability for your requirement must be confirmed by our team.',
   },
   {
     q: 'Do you provide transportation for IT companies?',

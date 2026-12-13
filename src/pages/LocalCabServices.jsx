@@ -108,38 +108,44 @@ const localServices = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
+    rate: 12,
     text: 'A compact option for short city trips and smaller groups.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
   },
   {
     name: 'Sedan',
+    rate: 14,
     text: 'A comfortable choice for city travel and airport journeys.',
     image: '/images/sedan-cab-vehicle.webp',
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
+    rate: 18,
     text: 'More room for luggage and longer days of travel.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a mountain road with green hills behind',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
+    rate: 20,
     text: 'A roomy category for family or group travel.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
   },
   {
     name: 'Tempo Traveller',
+    rate: 28,
     text: 'A larger vehicle for group bookings.',
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
   {
     name: 'Bus',
-    text: 'A larger option for group travel, functions and events.',
+    rate: 38,
+    text: 'A larger option for group travel, functions and events. Ask about 22, 40 and 45-50 seater buses.',
     image: '/images/bus-coach-vehicle.webp',
     alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
   },
@@ -224,7 +230,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle options are available?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability is subject to confirmation.',
+    a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability is subject to confirmation.',
   },
   {
     q: 'Do you provide cab services outside Hyderabad?',
@@ -252,7 +258,7 @@ const bookingTypes = [
   'Other Requirements',
 ]
 
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 
 function SectionHeading({ label, title, intro }) {
   return (
@@ -908,6 +914,9 @@ export default function LocalCabServices() {
                   <div className="flex flex-1 flex-col p-5">
                     <h3 className="font-display text-lg font-bold text-navy">{vehicle.name}</h3>
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
+                    <p className="text-[13px] font-semibold text-blue">
+                      Starting rate ₹{vehicle.rate} / km
+                    </p>
                     <a
                       href={waLink(
                         `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for local cab travel in Hyderabad.`,

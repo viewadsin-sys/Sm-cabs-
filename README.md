@@ -42,7 +42,8 @@ from `src/utils/seo.js`, which reads the same data.
 
 | File | Drives |
 | --- | --- |
-| `src/data/vehiclePages.js` | The six vehicle pages: Hatchback, Sedan, SUV, Innova, Tempo Traveller, Bus |
+| `src/data/vehiclePages.js` | The six vehicle pages: Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller, Bus |
+| `src/data/vehicleRates.js` | The starting rate per km for each vehicle, shown in `VehicleRates.jsx` |
 | `src/data/vehicleLocationPages.js` | One vehicle page per local area, built from the two files above |
 | `src/data/localCabAreas.js` | Local cab area pages |
 | `src/data/airportAreas.js` | Airport cab area pages |

@@ -8,6 +8,7 @@ import {
   Plus,
 } from 'lucide-react'
 import Reveal from '../components/Reveal.jsx'
+import VehicleRates from '../components/VehicleRates.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
 import { vehiclePages } from '../data/vehiclePages.js'
 import { vehicleLocationPagesByVehicle } from '../data/vehicleLocationPages.js'
@@ -192,6 +193,12 @@ export default function VehiclePage({ vehicle }) {
                   </li>
                 ))}
               </ul>
+            </div>
+          </Reveal>
+
+          <Reveal delay={120}>
+            <div className="mt-10">
+              <VehicleRates title="Starting Rate per Kilometre" />
             </div>
           </Reveal>
         </div>

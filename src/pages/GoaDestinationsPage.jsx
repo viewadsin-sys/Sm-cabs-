@@ -265,7 +265,7 @@ const whyUs = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact category for a small group and light luggage.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
@@ -277,13 +277,13 @@ const vehicles = [
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'More room for passengers and luggage on a long highway journey.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a road with green hills behind',
   },
   {
-    name: 'MUV',
+    name: 'Innova Crysta',
     text: 'A roomy category for family and group enquiries.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
@@ -368,7 +368,7 @@ const allPlaces = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip', 'Local Sightseeing', 'Multi-Day']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'MUV', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null

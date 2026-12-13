@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -130,7 +130,7 @@ const attractions = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact category for a small group and light luggage.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
@@ -142,13 +142,13 @@ const vehicles = [
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'More space for bags and a longer journey.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a mountain road with green hills behind',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     text: 'A roomy category for family and group temple travel enquiries.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
@@ -176,7 +176,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle-Category Choices',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for your trip.',
+    text: 'Ask about a Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus for your trip.',
   },
   {
     icon: Users,
@@ -242,7 +242,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I enquire about?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+    a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
   },
   {
     q: 'Can I visit Tirupati along with Srikalahasti?',

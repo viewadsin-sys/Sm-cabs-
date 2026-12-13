@@ -14,7 +14,7 @@ const areaFaqs = (name) => [
   },
   {
     q: 'Which vehicle categories can we enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your requirement must be confirmed by our team.',
+    a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability for your requirement must be confirmed by our team.',
   },
   {
     q: 'Do you accept monthly corporate arrangements?',

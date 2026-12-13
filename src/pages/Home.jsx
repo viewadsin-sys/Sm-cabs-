@@ -215,33 +215,39 @@ const steps = [
 const vehicles = [
   {
     icon: Car,
-    title: 'Hatchback',
+    title: 'Mini',
+    rate: 12,
     text: 'A compact vehicle preference for smaller groups and suitable travel requirements.',
   },
   {
     icon: Car,
     title: 'Sedan',
+    rate: 14,
     text: 'A comfortable vehicle category for individual travellers and small families.',
   },
   {
     icon: Bus,
-    title: 'SUV',
+    title: 'SUV Ertiga',
+    rate: 18,
     text: 'A vehicle preference for families and groups requiring additional passenger space.',
   },
   {
     icon: Car,
-    title: 'Innova',
+    title: 'Innova Crysta',
+    rate: 20,
     text: 'An option to enquire about for family and group travel requirements.',
   },
   {
     icon: Bus,
     title: 'Tempo Traveller',
+    rate: 28,
     text: 'A vehicle category to consider for larger groups and group tour enquiries.',
   },
   {
     icon: Bus,
     title: 'Bus',
-    text: 'A larger option for group travel, functions and events.',
+    rate: 38,
+    text: 'A larger option for group travel, functions and events. Ask about 22, 40 and 45-50 seater buses.',
   },
 ]
 
@@ -272,7 +278,7 @@ const faqs = [
   },
   {
     q: 'Which types of vehicles can I enquire about?',
-    a: 'You can specify Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus as your preferred vehicle category. Availability will need to be confirmed.',
+    a: 'You can specify Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus as your preferred vehicle category. Availability will need to be confirmed.',
   },
   {
     q: 'How can I book a cab with SM Cabs and Tours?',
@@ -505,12 +511,14 @@ export default function Home() {
                   className="field"
                 >
                   <option value="">Select vehicle</option>
-                  <option>Hatchback</option>
+                  <option>Mini</option>
                   <option>Sedan</option>
-                  <option>SUV</option>
-                  <option>Innova</option>
+                  <option>SUV Ertiga</option>
+                  <option>Innova Crysta</option>
                   <option>Tempo Traveller</option>
-                  <option>Bus</option>
+                  <option>22 Seater Bus</option>
+                  <option>40 Seater Bus</option>
+                  <option>45-50 Seater Bus</option>
                 </select>
               </div>
 
@@ -817,7 +825,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Choose Your Preferred Vehicle"
             title="Find a Vehicle That Matches Your Journey"
-            intro="Choose your preferred vehicle category when submitting your travel enquiry. Vehicle availability and suitability can be discussed during booking."
+            intro="Choose your preferred vehicle category when submitting your travel enquiry. The starting rate for each category is shown below. Vehicle availability and suitability can be discussed during booking."
             center
           />
 
@@ -832,6 +840,9 @@ export default function Home() {
                   <div>
                     <h3 className="text-base font-bold text-ink">{vehicle.title}</h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-slate">{vehicle.text}</p>
+                    <p className="mt-2 text-[13px] font-semibold text-blue">
+                      Starting rate ₹{vehicle.rate} / km
+                    </p>
                   </div>
                 </article>
               )

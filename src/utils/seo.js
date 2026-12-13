@@ -61,7 +61,7 @@ export const pages = {
       },
       {
         q: 'Which types of vehicles can I enquire about?',
-        a: 'You can specify Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus as your preferred vehicle category. Availability will need to be confirmed.',
+        a: 'You can specify Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus as your preferred vehicle category. Availability will need to be confirmed.',
       },
       {
         q: 'How can I book a cab with SM Cabs and Tours?',
@@ -187,7 +187,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I choose?',
-        a: 'You can specify Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus as your preferred vehicle category, subject to availability.',
+        a: 'You can specify Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus as your preferred vehicle category, subject to availability.',
       },
       {
         q: 'How can I check the fare?',
@@ -298,7 +298,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle options are available?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability is subject to confirmation.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability is subject to confirmation.',
       },
       {
         q: 'Do you provide cab services outside Hyderabad?',
@@ -367,7 +367,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus options, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus options, subject to availability.',
       },
       {
         q: 'Can families book outstation cabs?',
@@ -445,7 +445,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can families book airport transfers?',
@@ -523,7 +523,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I book a cab for temples outside Telangana and Andhra Pradesh?',
@@ -591,7 +591,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability of a specific category must be confirmed with our team.',
+        a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability of a specific category must be confirmed with our team.',
       },
       {
         q: 'Can I book a vehicle for a multi-day holiday?',
@@ -659,7 +659,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can we enquire about?',
-        a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your requirement must be confirmed by our team.',
+        a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability for your requirement must be confirmed by our team.',
       },
       {
         q: 'Do you provide transportation for IT companies?',
@@ -793,7 +793,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability must be confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability must be confirmed by our team.',
       },
       {
         q: 'What details should I provide for a cab booking?',
@@ -852,7 +852,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I customise my Goa sightseeing itinerary?',
@@ -917,7 +917,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I customise my Ooty sightseeing itinerary?',
@@ -976,7 +976,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can families and groups book outstation cabs?',
@@ -1038,7 +1038,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can families and groups enquire about cabs?',
@@ -1104,7 +1104,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can families and groups enquire about cabs?',
@@ -1168,7 +1168,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your date is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your date is confirmed by our team.',
       },
       {
         q: 'Can I request a specific pickup location in Vijayawada?',
@@ -1240,7 +1240,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your date is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your date is confirmed by our team.',
       },
       {
         q: 'Can I travel directly to Hyderabad Airport?',
@@ -1304,7 +1304,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can families and groups enquire about cabs?',
@@ -1368,7 +1368,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your date is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your date is confirmed by our team.',
       },
       {
         q: 'Can families and groups enquire about cabs?',
@@ -1432,7 +1432,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I travel directly to Hyderabad Airport?',
@@ -1496,7 +1496,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I travel directly to Hyderabad Airport?',
@@ -1565,7 +1565,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can families and groups enquire about cabs?',
@@ -1625,7 +1625,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I travel directly to Hyderabad Airport?',
@@ -1688,7 +1688,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I select my preferred drop location in Hyderabad?',
@@ -1760,7 +1760,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I confirm the cab fare?',
@@ -1815,7 +1815,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I visit Papi Hills during my journey?',
@@ -1880,7 +1880,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I request pickup from different locations in Hyderabad?',
@@ -1944,7 +1944,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I visit Belum Caves during my Kurnool trip?',
@@ -2008,7 +2008,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
       },
       {
         q: 'Can I include Khammam sightseeing in my journey?',
@@ -2071,7 +2071,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
       },
       {
         q: 'Can I request a drop at Bellampalli or Mandamarri?',
@@ -2143,7 +2143,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I confirm the cab fare?',
@@ -2207,7 +2207,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your date are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your date are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I confirm the cab fare?',
@@ -2271,7 +2271,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Models, seating and the vehicle available for your dates are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I confirm the cab fare?',
@@ -2339,7 +2339,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2400,7 +2400,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can families and groups travel to Vizag?',
@@ -2464,7 +2464,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2528,7 +2528,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2592,7 +2592,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2656,7 +2656,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2786,7 +2786,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2851,7 +2851,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2916,7 +2916,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -2981,7 +2981,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -3034,7 +3034,7 @@ export const pages = {
       },
       {
         q: 'Can I choose my preferred vehicle?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I contact SM Cabs & Tours?',
@@ -3087,7 +3087,7 @@ export const pages = {
       },
       {
         q: 'Can I choose my preferred vehicle?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'Can I arrange local sightseeing by cab?',
@@ -3152,7 +3152,7 @@ export const pages = {
       },
       {
         q: 'Can I choose my preferred vehicle?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'Does submitting the enquiry form confirm my booking?',
@@ -3210,7 +3210,7 @@ export const pages = {
       },
       {
         q: 'Can I choose my preferred vehicle?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'Does submitting the enquiry form confirm my booking?',
@@ -3311,7 +3311,7 @@ export const pages = {
       },
       {
         q: 'Can I choose my preferred vehicle?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'Can I enquire about local sightseeing?',
@@ -3380,7 +3380,7 @@ export const pages = {
       },
       {
         q: 'Can I choose my preferred vehicle?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I contact SM Cabs & Tours?',
@@ -3441,7 +3441,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Telangana cab through WhatsApp?',
@@ -3566,7 +3566,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Kerala cab through WhatsApp?',
@@ -3631,7 +3631,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Tamil Nadu cab through WhatsApp?',
@@ -3692,7 +3692,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book a Karnataka cab through WhatsApp?',
@@ -3753,7 +3753,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, MUV, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How can I book an Andhra Pradesh cab through WhatsApp?',
@@ -3812,7 +3812,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I book a cab for business travel?',
@@ -3884,7 +3884,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -3941,7 +3941,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'How do I confirm my cab booking?',
@@ -3996,7 +3996,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I visit Panchamukhi Anjaneya Temple during my trip?',
@@ -4059,7 +4059,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I include Pithapuram in my Annavaram trip?',
@@ -4115,7 +4115,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'What are the main attractions in Bhadrachalam?',
@@ -4171,7 +4171,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
         q: 'Can families plan a Basara temple visit?',
@@ -4234,7 +4234,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I visit Surendrapuri or Bhongir Fort during the trip?',
@@ -4293,7 +4293,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability.',
       },
       {
         q: 'Can I visit Tirupati along with Srikalahasti?',
@@ -4360,7 +4360,7 @@ export const pages = {
       },
       {
         q: 'Which vehicles can I enquire about?',
-        a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability for your travel dates.',
+        a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability for your travel dates.',
       },
       {
         q: 'Can I include Srikalahasti in my Tirupati trip?',
@@ -4427,7 +4427,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your travel dates is confirmed by our team.',
+        a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability for your travel dates is confirmed by our team.',
       },
       {
         q: 'Can I plan a multi-day Araku Valley trip?',
@@ -4490,7 +4490,7 @@ export const pages = {
       },
       {
         q: 'Which vehicle categories can I enquire about?',
-        a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your travel date is confirmed by our team.',
+        a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability for your travel date is confirmed by our team.',
       },
       {
         q: 'Can families and groups enquire about Srisailam trips?',

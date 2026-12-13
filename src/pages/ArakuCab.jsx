@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const tripTypes = ['One Way', 'Round Trip', 'Multi-Day Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 const travellerOptions = [
   '1 traveller',
   '2 travellers',
@@ -139,7 +139,7 @@ const attractions = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact category for a small group and light luggage.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
@@ -151,13 +151,13 @@ const vehicles = [
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'More room for bags and a longer journey.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a mountain road with green hills behind',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     text: 'A roomy category for family and group travel enquiries.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
@@ -185,7 +185,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Categories',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus.',
+    text: 'Ask about a Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus.',
   },
   {
     icon: Users,
@@ -259,7 +259,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability for your travel dates is confirmed by our team.',
+    a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability for your travel dates is confirmed by our team.',
   },
   {
     q: 'Can I plan a multi-day Araku Valley trip?',
@@ -926,7 +926,7 @@ export default function ArakuCab() {
                 that fits your days.
               </p>
               <p>
-                For larger families and groups, ask about the Innova, Tempo Traveller and Bus categories.
+                For larger families and groups, ask about the Innova Crysta, Tempo Traveller and Bus categories.
                 Vehicle options depend on your traveller count, luggage and the route. Read more about
                 our{' '}
                 <a

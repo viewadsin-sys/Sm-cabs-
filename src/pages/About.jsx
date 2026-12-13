@@ -77,7 +77,7 @@ const whyUs = [
   {
     icon: Car,
     title: 'Vehicle Preferences',
-    text: 'Specify Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus as your preferred category, subject to availability.',
+    text: 'Specify Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus as your preferred category, subject to availability.',
   },
   {
     icon: MapPin,

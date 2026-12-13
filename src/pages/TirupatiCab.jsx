@@ -31,7 +31,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 const passengerOptions = [
   '1 passenger',
   '2 passengers',
@@ -130,7 +130,7 @@ const attractions = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact category for a small group with light luggage.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
@@ -142,13 +142,13 @@ const vehicles = [
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'More room for bags and a longer journey with the family.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a mountain road with green hills behind',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     text: 'A roomy category for family and group pilgrimage travel enquiries.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
@@ -171,7 +171,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Category Enquiries',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for your trip.',
+    text: 'Ask about a Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus for your trip.',
   },
   {
     icon: RouteIcon,
@@ -246,7 +246,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I enquire about?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories, subject to availability for your travel dates.',
+    a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories, subject to availability for your travel dates.',
   },
   {
     q: 'Can I include Srikalahasti in my Tirupati trip?',
@@ -851,7 +851,7 @@ export default function TirupatiCab() {
               </p>
               <p>
                 Families often carry luggage, prasadam boxes and small children, so the vehicle choice
-                matters. Ask about a Sedan for a small family, an SUV or Innova for a larger group, and a
+                matters. Ask about a Sedan for a small family, an SUV Ertiga or Innova Crysta for a larger group, and a
                 Tempo Traveller or a Bus when the group is bigger. Vehicle categories depend on your
                 passenger count and availability.
               </p>

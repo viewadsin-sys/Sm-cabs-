@@ -295,7 +295,7 @@ const routeGroups = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact category for smaller groups with light luggage.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
@@ -307,13 +307,13 @@ const vehicles = [
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'More room for luggage on longer journeys.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a mountain road with green hills behind',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     text: 'A roomy category for family outstation trips.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
@@ -435,7 +435,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I enquire about?',
-    a: 'You can enquire about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus options, subject to availability.',
+    a: 'You can enquire about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus options, subject to availability.',
   },
   {
     q: 'Can families book outstation cabs?',
@@ -460,7 +460,7 @@ const faqs = [
 ]
 
 const tripTypes = ['One-Way Trip', 'Round Trip', 'Multi-City Journey', 'Custom Travel Requirement']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 
 function SectionHeading({ label, title, intro }) {
   return (

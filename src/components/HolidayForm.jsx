@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { MessageCircle } from 'lucide-react'
 import { waLink } from '../config/company.js'
 
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 
 const holidayCategories = [
   'Family Holiday',

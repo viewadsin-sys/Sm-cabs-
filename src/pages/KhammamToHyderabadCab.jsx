@@ -34,7 +34,7 @@ const heroHighlights = [
 ]
 
 const journeyTypes = ['One Way', 'Round Trip']
-const vehicleOptions = ['Hatchback', 'Sedan', 'SUV', 'Innova', 'Tempo Traveller', 'Bus']
+const vehicleOptions = ['Mini', 'Sedan', 'SUV Ertiga', 'Innova Crysta', 'Tempo Traveller', '22 Seater Bus', '40 Seater Bus', '45-50 Seater Bus']
 const transferOptions = ['No airport or station drop', 'Airport drop', 'Railway station drop']
 const passengerOptions = [
   '1 passenger',
@@ -116,7 +116,7 @@ const dropAreas = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact category for a small group and light luggage.',
     use: 'Good for a single traveller or a couple.',
     image: '/images/hatchback-cab-vehicle.webp',
@@ -130,14 +130,14 @@ const vehicles = [
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'More room for passengers and luggage on a long highway journey.',
     use: 'Good for families with extra bags.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a road with green hills behind',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     text: 'A roomy category for family and group enquiries.',
     use: 'Good for a family visit or a small group trip.',
     image: '/images/innova-cab-vehicle.webp',
@@ -168,7 +168,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Multiple Vehicle Category Enquiries',
-    text: 'Ask about a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus for your group.',
+    text: 'Ask about a Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus for your group.',
   },
   {
     icon: RouteIcon,
@@ -238,7 +238,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'You can ask about Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
+    a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle available for your dates is confirmed by our team.',
   },
   {
     q: 'Can I select my preferred drop location in Hyderabad?',

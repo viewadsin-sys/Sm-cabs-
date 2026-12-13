@@ -333,7 +333,7 @@ const travelOptions = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     text: 'A compact option for small groups and short holiday trips.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback car parked on a road',
@@ -345,16 +345,16 @@ const vehicles = [
     alt: 'White sedan car ready for a journey',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     text: 'An option for families who prefer more space on the road.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'White SUV parked on an open road',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     text: 'A popular choice for family holidays and longer drives.',
     image: '/images/innova-cab-vehicle.webp',
-    alt: 'White Innova car parked near greenery',
+    alt: 'White Innova Crysta car parked near greenery',
   },
   {
     name: 'Tempo Traveller',
@@ -378,7 +378,7 @@ const benefits = [
   },
   {
     title: 'Multiple Vehicle Categories',
-    text: 'Choose from Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories.',
+    text: 'Choose from Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories.',
     icon: Car,
   },
   {
@@ -445,7 +445,7 @@ const faqs = [
   },
   {
     q: 'Which vehicle categories can I enquire about?',
-    a: 'Hatchback, Sedan, SUV, Innova, Tempo Traveller and Bus categories. Availability of a specific category must be confirmed with our team.',
+    a: 'Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. Availability of a specific category must be confirmed with our team.',
   },
   {
     q: 'Can I book a vehicle for a multi-day holiday?',

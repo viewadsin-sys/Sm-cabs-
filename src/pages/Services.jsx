@@ -169,7 +169,7 @@ const reasons = [
   {
     icon: Car,
     title: 'Preferred Vehicle Categories',
-    text: 'Ask for a Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus that fits your group and luggage.',
+    text: 'Ask for a Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus that fits your group and luggage.',
   },
   {
     icon: MapPin,
@@ -185,8 +185,9 @@ const reasons = [
 
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
     href: '/hatchback-cab-hyderabad',
+    rate: 12,
     text: 'A compact choice for short city trips and small groups.',
     image: '/images/hatchback-cab-vehicle.webp',
     alt: 'White hatchback cab on a city street with shops and trees behind',
@@ -194,20 +195,23 @@ const vehicles = [
   {
     name: 'Sedan',
     href: '/sedan-cab-hyderabad',
+    rate: 14,
     text: 'Comfortable seating for city travel and airport transfers.',
     image: '/images/sedan-cab-vehicle.webp',
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
     href: '/suv-cab-hyderabad',
+    rate: 18,
     text: 'More space for longer journeys and extra luggage.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a mountain road with green hills behind',
   },
   {
-    name: 'Innova',
+    name: 'Innova Crysta',
     href: '/innova-cab-hyderabad',
+    rate: 20,
     text: 'A roomy option for family travel and group outstation trips.',
     image: '/images/innova-cab-vehicle.webp',
     alt: 'White MPV people carrier parked outside a modern building with palm trees',
@@ -215,6 +219,7 @@ const vehicles = [
   {
     name: 'Tempo Traveller',
     href: '/tempo-traveller-cab-hyderabad',
+    rate: 28,
     text: 'A larger vehicle for group journeys and multi-day tours.',
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
@@ -222,7 +227,8 @@ const vehicles = [
   {
     name: 'Bus',
     href: '/bus-hire-hyderabad',
-    text: 'A larger option for group travel, functions and events.',
+    rate: 38,
+    text: 'A larger option for group travel, functions and events. Ask about 22, 40 and 45-50 seater buses.',
     image: '/images/bus-coach-vehicle.webp',
     alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
   },
@@ -276,7 +282,7 @@ const faqs = [
   },
   {
     q: 'Which vehicles can I choose?',
-    a: 'You can specify Hatchback, Sedan, SUV, Innova, Tempo Traveller or Bus as your preferred vehicle category, subject to availability.',
+    a: 'You can specify Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus as your preferred vehicle category, subject to availability.',
   },
   {
     q: 'How can I check the fare?',
@@ -695,6 +701,9 @@ export default function Services() {
                       </a>
                     </h3>
                     <p className="mt-1.5 text-sm leading-relaxed text-slate">{vehicle.text}</p>
+                    <p className="mt-2 text-[13px] font-semibold text-blue">
+                      Starting rate ₹{vehicle.rate} / km
+                    </p>
                     <a
                       href={vehicle.href}
                       className="mt-3 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"

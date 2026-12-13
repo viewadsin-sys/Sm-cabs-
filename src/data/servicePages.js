@@ -1,6 +1,7 @@
 const vehicles = [
   {
-    name: 'Hatchback',
+    name: 'Mini',
+    rate: 12,
     text: 'A compact category for one or two travellers with light luggage.',
     use: 'Good for a short one-way journey.',
     image: '/images/hatchback-cab-vehicle.webp',
@@ -8,20 +9,23 @@ const vehicles = [
   },
   {
     name: 'Sedan',
+    rate: 14,
     text: 'A comfortable category for a couple or a small family.',
     use: 'Good for a city-to-city journey with light luggage.',
     image: '/images/sedan-cab-vehicle.webp',
     alt: 'Silver sedan cab on a tree-lined road outside a glass office building',
   },
   {
-    name: 'SUV',
+    name: 'SUV Ertiga',
+    rate: 18,
     text: 'More room for passengers and bags on a long highway journey.',
     use: 'Good for families with extra luggage.',
     image: '/images/suv-cab-vehicle.webp',
     alt: 'Black SUV on a road with green hills behind',
   },
   {
-    name: 'MUV',
+    name: 'Innova Crysta',
+    rate: 20,
     text: 'A roomy category for a family or a small group.',
     use: 'Good for a temple visit or a family trip.',
     image: '/images/innova-cab-vehicle.webp',
@@ -29,15 +33,33 @@ const vehicles = [
   },
   {
     name: 'Tempo Traveller',
+    rate: 28,
     text: 'A larger vehicle option for group travel enquiries.',
     use: 'Good for a group journey with many bags.',
     image: '/images/tempo-traveller-cab-vehicle.webp',
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
   },
   {
-    name: 'Bus',
-    text: 'A larger option for group travel, functions and events.',
-    use: 'Good for a large group that travels together.',
+    name: '22 Seater Bus',
+    rate: 38,
+    text: 'A bus for a small group that travels together.',
+    use: 'Good for a family function or a short group trip.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
+  {
+    name: '40 Seater Bus',
+    rate: 60,
+    text: 'A larger bus for a big group or an event.',
+    use: 'Good for a company outing or a wedding group.',
+    image: '/images/bus-coach-vehicle.webp',
+    alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
+  },
+  {
+    name: '45-50 Seater Bus',
+    rate: 65,
+    text: 'The largest bus option for a full group.',
+    use: 'Good for a large event or a long group tour.',
     image: '/images/bus-coach-vehicle.webp',
     alt: 'White tourist bus parked on a tree-lined highway with green fields behind',
   },
@@ -201,7 +223,7 @@ export const oneWayService = {
     },
     {
       q: 'Which vehicles can I ask about for a one-way trip?',
-      a: 'You can ask about a Hatchback, Sedan, SUV, MUV, Tempo Traveller or Bus. The available categories depend on your travel date and the route.',
+      a: 'You can ask about a Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus. The available categories depend on your travel date and the route.',
     },
     {
       q: 'Does a one-way enquiry confirm my booking?',
@@ -370,7 +392,7 @@ export const roundTripService = {
     },
     {
       q: 'Which vehicles can I ask about for a round trip?',
-      a: 'You can ask about a Hatchback, Sedan, SUV, MUV, Tempo Traveller or Bus. A longer round trip usually needs more luggage space, so share your bag count too.',
+      a: 'You can ask about a Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus. A longer round trip usually needs more luggage space, so share your bag count too.',
     },
     {
       q: 'Does a round-trip enquiry confirm my booking?',
@@ -539,7 +561,7 @@ export const multiDayService = {
     },
     {
       q: 'Which vehicles suit a multi-day trip?',
-      a: 'A Sedan, SUV, MUV, Tempo Traveller or Bus is often asked about for multi-day travel. The choice depends on your group size and the luggage you carry.',
+      a: 'A Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus is often asked about for multi-day travel. The choice depends on your group size and the luggage you carry.',
     },
     {
       q: 'Does a multi-day enquiry confirm my tour?',
