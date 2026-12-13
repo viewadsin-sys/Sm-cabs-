@@ -1,6 +1,7 @@
 // One flat list of every outstation destination page, built from the state pages.
 // The list has no state headings, so the outstation page can show all places together.
 import { statePages } from './statePages.js'
+import { routeFares } from './routeFares.js'
 
 const seen = new Set()
 
@@ -35,5 +36,6 @@ export const outstationDestinations = [
     alt: item.alt,
     href: item.href,
     linkLabel: `Hyderabad to ${item.name} cab service`,
+    price: routeFares[item.href],
   }))
   .sort((a, b) => a.name.localeCompare(b.name))

@@ -3,6 +3,7 @@ import { ArrowRight, ChevronRight, MapPin, MessageCircle, Phone, Plus } from 'lu
 import Reveal from '../components/Reveal.jsx'
 import ReturnRouteGroup from '../components/ReturnRouteGroup.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
+import { inr, startingFareNote, routeFares } from '../data/routeFares.js'
 
 const heroImage = '/images/destinations-hero-south-india.webp'
 const ctaImage = '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp'
@@ -565,6 +566,14 @@ function DestinationCard({ destination }) {
           <h3 className="font-display text-lg font-bold text-navy">{destination.name}</h3>
         )}
         <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{destination.text}</p>
+        {routeFares[destination.href] && (
+          <p className="mt-3 text-[13px] font-semibold text-navy">
+            Starting fare{' '}
+            <span className="font-display text-[16px] font-extrabold text-navy">
+              {inr(routeFares[destination.href])}
+            </span>
+          </p>
+        )}
         {destination.href && (
           <a
             href={destination.href}
@@ -940,7 +949,7 @@ export default function Destinations() {
           <Reveal delay={80}>
             <p className="mt-10 text-[13px] leading-relaxed text-slate">
               Destinations are shown as places you can enquire about. Travel arrangements are confirmed at
-              the time of booking.
+              the time of booking. {startingFareNote}
             </p>
           </Reveal>
         </div>

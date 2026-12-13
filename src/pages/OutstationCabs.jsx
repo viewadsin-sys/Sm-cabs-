@@ -15,6 +15,7 @@ import {
 import Reveal from '../components/Reveal.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
 import { outstationDestinations } from '../data/outstationDestinations.js'
+import { inr, startingFareNote } from '../data/routeFares.js'
 
 const heroImage = '/images/outstation-hero-indian-highway.webp'
 const ctaImage = '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp'
@@ -872,6 +873,14 @@ export default function OutstationCabs() {
                       </a>
                     </h3>
                     <p className="mt-1.5 flex-1 text-[13px] leading-relaxed text-slate">{destination.text}</p>
+                    {destination.price && (
+                      <p className="mt-3 text-[13px] font-semibold text-navy">
+                        Starting fare{' '}
+                        <span className="font-display text-[16px] font-extrabold text-navy">
+                          {inr(destination.price)}
+                        </span>
+                      </p>
+                    )}
                     <a
                       href={destination.href}
                       className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
@@ -888,7 +897,7 @@ export default function OutstationCabs() {
           <Reveal delay={60}>
             <p className="mt-8 text-[13px] leading-relaxed text-slate">
               Routes are shown as journey enquiries. Availability for your destination and dates is
-              confirmed by our team at the time of booking.
+              confirmed by our team at the time of booking. {startingFareNote}
             </p>
           </Reveal>
         </div>
