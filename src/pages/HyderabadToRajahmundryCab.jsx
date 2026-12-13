@@ -1385,7 +1385,7 @@ export default function HyderabadToRajahmundryCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Rajahmundry trip.`,
+                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Rajahmundry trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

@@ -1080,7 +1080,7 @@ export default function YadagiriguttaCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Yadagirigutta trip.`,
+                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Yadagirigutta trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

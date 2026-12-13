@@ -1329,7 +1329,7 @@ export default function AnanthapadmanabhaCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Ananthapadmanabha trip.`,
+                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Ananthapadmanabha trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

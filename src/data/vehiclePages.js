@@ -19,11 +19,11 @@ export const vehiclePages = [
       'Mini Car Rental Hyderabad',
       'Mini for Local Travel',
     ],
-    image: '/images/hatchback-cab-vehicle.webp',
-    imageAlt: 'White hatchback cab on a city street with shops and trees behind',
+    image: '/images/Mini-cab-vehicle.webp',
+    imageAlt: 'White Mini cab on a city street with shops and trees behind',
     intro: [
-      'A hatchback is the compact choice for travel inside Hyderabad. It suits a short city ride, a shopping trip, an appointment or a single traveller with light luggage.',
-      'SM Cabs & Tours accepts hatchback enquiries for local travel, airport drops and short outstation journeys. Send your pickup point, drop point and travel date, and the team will discuss the arrangement with you.',
+      'A Mini is the compact choice for travel inside Hyderabad. It suits a short city ride, a shopping trip, an appointment or a single traveller with light luggage.',
+      'SM Cabs & Tours accepts Mini enquiries for local travel, airport drops and short outstation journeys. Send your pickup point, drop point and travel date, and the team will discuss the arrangement with you.',
     ],
     suitedFor: [
       {
@@ -47,23 +47,23 @@ export const vehiclePages = [
     ],
     faqs: [
       {
-        q: 'Where can I use a hatchback cab in Hyderabad?',
-        a: 'A hatchback is usually asked about for city rides, short errands and airport drops with light luggage. Share your pickup point and drop point so the team can discuss the journey with you.',
+        q: 'Where can I use a Mini cab in Hyderabad?',
+        a: 'A Mini is usually asked about for city rides, short errands and airport drops with light luggage. Share your pickup point and drop point so the team can discuss the journey with you.',
       },
       {
-        q: 'Can I book a hatchback for an airport drop?',
-        a: 'Yes. Send your pickup address in Hyderabad, your flight time and the number of bags. The team will confirm whether a hatchback suits the journey.',
+        q: 'Can I book a Mini for an airport drop?',
+        a: 'Yes. Send your pickup address in Hyderabad, your flight time and the number of bags. The team will confirm whether a Mini suits the journey.',
       },
       {
-        q: 'Is a hatchback suitable for outstation travel?',
-        a: 'A hatchback can be discussed for a short outstation journey. For a long route or extra luggage, the team may suggest a larger category.',
+        q: 'Is a Mini suitable for outstation travel?',
+        a: 'A Mini can be discussed for a short outstation journey. For a long route or extra luggage, the team may suggest a larger category.',
       },
       {
-        q: 'How do I check the hatchback fare?',
+        q: 'How do I check the Mini fare?',
         a: 'Send your pickup point, drop point, travel date and trip type on WhatsApp. The team will reply with the fare for the journey you describe.',
       },
       {
-        q: 'Does a hatchback enquiry confirm my booking?',
+        q: 'Does a Mini enquiry confirm my booking?',
         a: 'No. An enquiry is not a confirmed booking. The team confirms the vehicle, the pickup time and the fare with you before the journey is booked.',
       },
     ],
@@ -96,7 +96,7 @@ export const vehiclePages = [
     image: '/images/sedan-cab-vehicle.webp',
     imageAlt: 'Silver sedan cab on a tree-lined road outside a glass office building',
     intro: [
-      'A sedan gives more seating room than a hatchback and a separate luggage space. It fits city travel, airport transfers and outstation journeys for a couple or a small family.',
+      'A sedan gives more seating room than a Mini and a separate luggage space. It fits city travel, airport transfers and outstation journeys for a couple or a small family.',
       'SM Cabs & Tours accepts sedan enquiries for local rides, airport pickups and drops, one-way trips and round trips. Share your journey details and the team will discuss the suitable arrangement.',
     ],
     suitedFor: [
@@ -172,8 +172,8 @@ export const vehiclePages = [
     image: '/images/suv-cab-vehicle.webp',
     imageAlt: 'Black SUV on a mountain road with green hills behind',
     intro: [
-      'An SUV gives more room for passengers and bags. It suits a family journey, a hill route or a trip where the luggage is more than a sedan can take.',
-      'SM Cabs & Tours accepts SUV enquiries for outstation journeys, airport transfers and local travel. Share the route, the travel date and your bag count, and the team will discuss the arrangement.',
+      'The SUV Ertiga gives more room for passengers and bags. It suits a family journey, a hill route or a trip where the luggage is more than a sedan can take.',
+      'SM Cabs & Tours accepts SUV Ertiga enquiries for outstation journeys, airport transfers and local travel. Share the route, the travel date and your bag count, and the team will discuss the arrangement.',
     ],
     suitedFor: [
       {
@@ -197,31 +197,31 @@ export const vehiclePages = [
     ],
     faqs: [
       {
-        q: 'When should I ask for an SUV in Hyderabad?',
-        a: 'An SUV is often asked about for a family journey, a hill route or a trip with extra luggage. Share your route and bag count so the team can discuss it.',
+        q: 'When should I ask for an SUV Ertiga in Hyderabad?',
+        a: 'The SUV Ertiga is often asked about for a family journey, a hill route or a trip with extra luggage. Share your route and bag count so the team can discuss it.',
       },
       {
-        q: 'Can an SUV be booked for a hill station trip?',
-        a: 'An SUV can be discussed for a hill route. The team will confirm the vehicle and the route after hearing your plan.',
+        q: 'Can the SUV Ertiga be booked for a hill station trip?',
+        a: 'The SUV Ertiga can be discussed for a hill route. The team will confirm the vehicle and the route after hearing your plan.',
       },
       {
-        q: 'Do you take SUV enquiries for airport transfers?',
+        q: 'Do you take SUV Ertiga enquiries for airport transfers?',
         a: 'Yes. Send the pickup address, the flight time and the number of passengers and bags for an airport transfer enquiry.',
       },
       {
-        q: 'How do I check the SUV fare?',
+        q: 'How do I check the SUV Ertiga fare?',
         a: 'Send your route, travel date, passenger count and bag count on WhatsApp. The team replies with the fare for the journey.',
       },
       {
-        q: 'Does an SUV enquiry confirm my booking?',
+        q: 'Does my SUV Ertiga enquiry confirm my booking?',
         a: 'No. An enquiry is not a confirmed booking. The team confirms the vehicle, the pickup arrangement and the fare before the journey.',
       },
     ],
     service: {
-      name: 'SUV Cab Service in Hyderabad',
-      type: 'SUV cab booking and travel enquiries',
+      name: 'SUV Ertiga Cab Service in Hyderabad',
+      type: 'SUV Ertiga cab booking and travel enquiries',
       description:
-        'SUV cab enquiries in Hyderabad for family journeys, hill routes, airport transfers and trips with extra luggage.',
+        'SUV Ertiga cab enquiries in Hyderabad for family journeys, hill routes, airport transfers and trips with extra luggage.',
     },
   },
   {

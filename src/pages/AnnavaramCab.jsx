@@ -895,9 +895,9 @@ export default function AnnavaramCab() {
                 team can discuss the arrangement.
               </p>
               <p>
-                The vehicle category depends on the passenger count and luggage. A Mini or Sedan
-                can suit a couple, an SUV Ertiga or Innova Crysta suits a family, and a larger group can ask about a
-                Tempo Traveller. Availability is confirmed for your date.
+                The vehicle category depends on the passenger count and luggage. A Mini or a Sedan
+                can suit a couple, an SUV Ertiga or an Innova Crysta suits a family, and a larger group can ask
+                about a Tempo Traveller. Availability is confirmed for your date.
               </p>
               <p>
                 The temple visit can be planned around your schedule. Tell us the time you want to reach
@@ -1108,7 +1108,7 @@ export default function AnnavaramCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Annavaram trip.`,
+                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Annavaram trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

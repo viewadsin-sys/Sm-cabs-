@@ -37,7 +37,7 @@ const buildPage = (vehicle, area, areaIndex) => {
       a: `Yes. SM Cabs & Tours accepts ${lowerLabel} enquiries for pickups in ${area.name} and nearby areas. Share your pickup point and travel date to confirm the arrangement with the team.`,
     },
     {
-      q: `Can I get a ${vehicle.name} pickup at my address in ${area.name}?`,
+      q: `Can I get the ${vehicle.name} pickup at my address in ${area.name}?`,
       a: `Share your full address in ${area.name}, the drop point and the pickup time. The team will confirm whether the pickup can be arranged at that address.`,
     },
     vehicle.faqs[0],
@@ -47,7 +47,7 @@ const buildPage = (vehicle, area, areaIndex) => {
       a: `Send your pickup point in ${area.name}, the drop point, the travel date and the trip type on WhatsApp. The team replies with the fare for that journey.`,
     },
     {
-      q: `Does a ${vehicle.name} enquiry in ${area.name} confirm my booking?`,
+      q: `Does the ${vehicle.name} enquiry in ${area.name} confirm my booking?`,
       a: 'No. An enquiry is not a confirmed booking. The team confirms the vehicle, the pickup time and the fare with you before the journey is booked.',
     },
   ]

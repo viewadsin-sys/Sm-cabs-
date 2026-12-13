@@ -897,8 +897,8 @@ export default function MantralayamCab() {
               </p>
               <p>
                 The vehicle category depends on the passenger count and luggage. A couple can ask about
-                a Mini or Sedan, a family about an SUV Ertiga or Innova Crysta, and a larger group about a Tempo
-                Traveller. Availability is confirmed for your date.
+                a Mini or a Sedan, a family about an SUV Ertiga or an Innova Crysta, and a larger group about a
+                Tempo Traveller. Availability is confirmed for your date.
               </p>
               <p>
                 The mutt visit can be planned around your schedule. Tell us the time you want to reach
@@ -1109,7 +1109,7 @@ export default function MantralayamCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Mantralayam trip.`,
+                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Mantralayam trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

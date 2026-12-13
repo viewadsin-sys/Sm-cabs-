@@ -27,7 +27,7 @@ export default function VehiclePage({ vehicle }) {
       }))
   const place = vehicle.locality || 'Hyderabad'
   const areaPages = vehicle.nearby ? [] : vehicleLocationPagesByVehicle[vehicle.slug] || []
-  const enquiry = `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} in ${place}.`
+  const enquiry = `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} in ${place}.`
 
   return (
     <>
@@ -112,7 +112,7 @@ export default function VehiclePage({ vehicle }) {
             >
               <a href={waLink(enquiry)} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                Enquire About a {vehicle.name}
+                Enquire About the {vehicle.name}
               </a>
               <a href={company.phoneHref} className="btn-light">
                 <Phone className="h-4 w-4" aria-hidden="true" />
@@ -128,7 +128,7 @@ export default function VehiclePage({ vehicle }) {
         <div className="container-x">
           <Reveal>
             <p className="section-label">Where It Fits</p>
-            <h2 className="mt-3 display-title max-w-3xl">Journeys That Suit a {vehicle.name}</h2>
+            <h2 className="mt-3 display-title max-w-3xl">Journeys That Suit the {vehicle.name}</h2>
             <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-slate sm:text-base">
               {vehicle.intro[1]}
             </p>

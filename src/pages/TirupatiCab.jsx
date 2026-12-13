@@ -851,9 +851,9 @@ export default function TirupatiCab() {
               </p>
               <p>
                 Families often carry luggage, prasadam boxes and small children, so the vehicle choice
-                matters. Ask about a Sedan for a small family, an SUV Ertiga or Innova Crysta for a larger group, and a
-                Tempo Traveller or a Bus when the group is bigger. Vehicle categories depend on your
-                passenger count and availability.
+                matters. Ask about a Sedan for a small family, an SUV Ertiga or an Innova Crysta for a larger
+                group, and a Tempo Traveller or a Bus when the group is bigger. Vehicle categories depend on
+                your passenger count and availability.
               </p>
               <p>
                 Tirupati city temples, Tiruchanur and Kapila Theertham are often part of the same trip.
@@ -1065,7 +1065,7 @@ export default function TirupatiCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for a Hyderabad to Tirupati trip.`,
+                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Tirupati trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

@@ -13,13 +13,3 @@ export const vehicleRates = [
 
 export const rateNote =
   'These are starting rates for each kilometre. The final fare depends on the route, the dates and the trip type. Ask our team on WhatsApp for the fare of your journey.'
-
-// One starting rate for the vehicle cards, which show one card per category.
-export const rateByName = {
-  Mini: 12,
-  Sedan: 14,
-  'SUV Ertiga': 18,
-  'Innova Crysta': 20,
-  'Tempo Traveller': 28,
-  Bus: 38,
-}

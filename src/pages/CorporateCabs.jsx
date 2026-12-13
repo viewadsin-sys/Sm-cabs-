@@ -768,7 +768,7 @@ export default function CorporateCabs() {
                     <p className="mt-2 flex-1 text-[13.5px] leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for our corporate transportation requirement in Hyderabad.`,
+                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for our corporate transportation requirement in Hyderabad.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

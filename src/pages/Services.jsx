@@ -714,7 +714,7 @@ export default function Services() {
                     <p className="mt-auto" />
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to check availability for a ${vehicle.name}.`,
+                        `Hello SM Cabs and Tours, I would like to check availability for the ${vehicle.name}.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

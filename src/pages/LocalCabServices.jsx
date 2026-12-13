@@ -919,7 +919,7 @@ export default function LocalCabServices() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about a ${vehicle.name} for local cab travel in Hyderabad.`,
+                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for local cab travel in Hyderabad.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
