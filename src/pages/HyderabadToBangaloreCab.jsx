@@ -1093,6 +1093,11 @@ export default function HyderabadToBangaloreCab() {
               />
             </figure>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              <div className="rounded-2xl border border-orange/40 bg-orange/10 px-4 py-3">
+                <p className="text-[11px] font-semibold uppercase tracking-wide text-orange">Starting Fare</p>
+                <p className="mt-1 font-display text-base font-extrabold text-navy">₹8,800</p>
+                <p className="mt-0.5 text-[11px] leading-snug text-slate">Final fare depends on the vehicle and the date.</p>
+              </div>
               <div className="rounded-2xl border border-navy/10 bg-mist px-4 py-3">
                 <p className="text-[11px] font-semibold uppercase tracking-wide text-blue">Route</p>
                 <p className="mt-1 text-sm font-semibold text-navy">Hyderabad to Bangalore</p>
