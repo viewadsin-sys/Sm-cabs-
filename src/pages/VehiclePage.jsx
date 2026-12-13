@@ -100,8 +100,29 @@ export default function VehiclePage({ vehicle }) {
             />
 
             <p
-              className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
-              style={{ animationDelay: '260ms' }}
+              className="animate-fade-up mt-5 max-w-xl text-[15px] font-semibold leading-relaxed text-white sm:text-base"
+              style={{ animationDelay: '240ms' }}
+            >
+              {vehicle.tagline}
+            </p>
+
+            <div
+              className="animate-fade-up mt-5 flex flex-wrap items-center gap-x-3 gap-y-2"
+              style={{ animationDelay: '280ms' }}
+            >
+              <span className="inline-flex items-baseline gap-1.5 rounded-full bg-white px-4 py-1.5 font-display text-[13px] font-extrabold text-navy sm:text-sm">
+                Starting rate
+                <span className="text-[15px] text-orange sm:text-base">₹{vehicle.ratePerKm}</span>
+                <span className="text-[12px] font-semibold text-slate">/ km</span>
+              </span>
+              {vehicle.rateNote ? (
+                <span className="text-[13px] text-white/75">{vehicle.rateNote}</span>
+              ) : null}
+            </div>
+
+            <p
+              className="animate-fade-up mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
+              style={{ animationDelay: '310ms' }}
             >
               {vehicle.intro[0]}
             </p>

@@ -6,6 +6,7 @@ export const vehiclePages = [
     ratePerKm: 12,
     eyebrow: 'Mini Cab Enquiries',
     h1: 'Mini Cab Service in Hyderabad',
+    tagline: 'A compact option for short city trips and smaller groups.',
     title: 'Mini Cab Service in Hyderabad | SM Cabs & Tours',
     description:
       'Mini cab service in Hyderabad from SM Cabs & Tours. Enquire about city rides, airport drops and short trips with light luggage on WhatsApp.',
@@ -80,6 +81,7 @@ export const vehiclePages = [
     ratePerKm: 14,
     eyebrow: 'Sedan Cab Enquiries',
     h1: 'Sedan Cab Service in Hyderabad',
+    tagline: 'A comfortable choice for city travel and airport journeys.',
     title: 'Sedan Cab Service in Hyderabad | SM Cabs & Tours',
     description:
       'Sedan cab service in Hyderabad from SM Cabs & Tours. Enquire about city travel, airport transfers and outstation journeys for a couple or a small family.',
@@ -153,6 +155,7 @@ export const vehiclePages = [
     name: 'SUV Ertiga',
     eyebrow: 'SUV Ertiga Cab Enquiries',
     h1: 'SUV Ertiga Cab Service in Hyderabad',
+    tagline: 'More room for luggage and longer days of travel.',
     title: 'SUV Ertiga Cab Service in Hyderabad | SM Cabs & Tours',
     description:
       'SUV Ertiga cab service in Hyderabad from SM Cabs & Tours. Enquire about hill routes, family outstation trips and airport transfers with extra luggage.',
@@ -230,6 +233,7 @@ export const vehiclePages = [
     ratePerKm: 20,
     eyebrow: 'Innova Crysta Cab Enquiries',
     h1: 'Innova Crysta Cab Service in Hyderabad',
+    tagline: 'A roomy category for family or group travel.',
     title: 'Innova Crysta Cab Service in Hyderabad | SM Cabs & Tours',
     description:
       'Innova Crysta cab service in Hyderabad from SM Cabs & Tours. Enquire about family outstation trips, temple visits and airport transfers with luggage.',
@@ -304,6 +308,7 @@ export const vehiclePages = [
     ratePerKm: 28,
     eyebrow: 'Tempo Traveller Enquiries',
     h1: 'Tempo Traveller Hire in Hyderabad',
+    tagline: 'A larger vehicle for group bookings.',
     title: 'Tempo Traveller in Hyderabad | SM Cabs & Tours',
     description:
       'Tempo Traveller hire in Hyderabad from SM Cabs & Tours. Enquire about group outstation trips, pilgrimage journeys and multi-day tours on WhatsApp.',
@@ -378,6 +383,8 @@ export const vehiclePages = [
     ratePerKm: 38,
     eyebrow: 'Bus Hire Enquiries',
     h1: 'Bus Hire in Hyderabad for Group Travel',
+    tagline: 'A larger option for group travel, functions and events.',
+    rateNote: 'Ask about 22, 40 and 45-50 seater buses.',
     title: 'Bus Hire in Hyderabad | Group Travel | SM Cabs & Tours',
     description:
       'Bus hire in Hyderabad from SM Cabs & Tours. Enquire about group travel for functions, events and corporate movement, with the details shared on WhatsApp.',
