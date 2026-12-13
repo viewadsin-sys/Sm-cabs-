@@ -7,6 +7,7 @@ const quickLinks = [
   { label: 'About Us', href: '/about' },
   { label: 'Local Cab Services', href: '/local-cab-services-hyderabad' },
   { label: 'Outstation Cab Services', href: '/outstation-cabs-hyderabad' },
+  { label: 'Cabs to Hyderabad', href: '/cabs-to-hyderabad' },
   { label: 'Airport Cab Services', href: '/airport-cab-services-hyderabad' },
   { label: 'Pilgrimage Tour Services', href: '/pilgrimage-tour-packages-hyderabad' },
   { label: 'Holiday Packages', href: '/holiday-packages-from-hyderabad' },

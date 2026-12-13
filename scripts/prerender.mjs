@@ -397,6 +397,11 @@ const routes = [
     priority: '0.8',
   },
   {
+    path: '/cabs-to-hyderabad',
+    out: 'cabs-to-hyderabad/index.html',
+    priority: '0.8',
+  },
+  {
     path: '/airport-cab-services-hyderabad',
     out: 'airport-cab-services-hyderabad/index.html',
     priority: '0.8',

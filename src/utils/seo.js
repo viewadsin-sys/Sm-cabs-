@@ -318,6 +318,60 @@ export const pages = {
       },
     ],
   },
+  '/cabs-to-hyderabad': {
+    title: 'Cabs to Hyderabad from Nearby Cities | SM Cabs & Tours',
+    description:
+      'Cabs to Hyderabad from Tirupati, Bangalore, Vijayawada, Warangal, Kurnool, Khammam, Rajahmundry, Mancherial and Srisailam. Send your enquiry on WhatsApp.',
+    keywords: [
+      'Cabs to Hyderabad',
+      'Cab to Hyderabad from Bangalore',
+      'Tirupati to Hyderabad Cab',
+      'Vijayawada to Hyderabad Cab',
+      'Warangal to Hyderabad Cab',
+      'Kurnool to Hyderabad Cab',
+      'Khammam to Hyderabad Cab',
+      'Rajahmundry to Hyderabad Cab',
+      'Mancherial to Hyderabad Cab',
+      'Srisailam to Hyderabad Cab',
+      'One Way Cab to Hyderabad',
+    ],
+    image: '/images/local-cab-hero-hyderabad-city.webp',
+    imageAlt: 'White city cab on a road with office buildings and trees in Hyderabad',
+    service: {
+      name: 'Cabs to Hyderabad',
+      type: 'Cab enquiries for journeys into Hyderabad',
+      description:
+        'Cab enquiries for journeys that end in Hyderabad, from nearby cities and temple towns.',
+    },
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Services', path: '/services' },
+      { name: 'Cabs to Hyderabad', path: '/cabs-to-hyderabad' },
+    ],
+    faqs: [
+      {
+        q: 'Which cities have a page for a cab to Hyderabad?',
+        a: 'This page lists Tirupati, Srisailam, Vijayawada, Warangal, Bangalore, Kurnool, Khammam, Rajahmundry and Mancherial. Open a city to read the route page.',
+      },
+      {
+        q: 'Can I book a one-way cab into Hyderabad?',
+        a: 'Yes. Send your pickup point, the drop address in Hyderabad, the date and the passenger count on WhatsApp. The team replies with the fare and the vehicle options.',
+      },
+      {
+        q: 'Can I plan a round trip from Hyderabad on these routes?',
+        a: 'These pages cover the journey into Hyderabad. Ask the team about a round trip for the same route if you need the cab to wait and travel back.',
+      },
+      {
+        q: 'How do I check the fare for a journey into Hyderabad?',
+        a: 'Share the pickup point, the drop point, the travel date, the passenger count and the vehicle you prefer. The team replies with the fare for that journey.',
+      },
+      {
+        q: 'Does an enquiry confirm my booking?',
+        a: 'No. An enquiry is not a confirmed booking. The team confirms the vehicle, the pickup time and the fare with you before the journey is booked.',
+      },
+    ],
+  },
+
   '/outstation-cabs-hyderabad': {
     title: 'Outstation Cabs from Hyderabad | One Way & Round Trip Taxi – SM Cabs & Tours',
     description:

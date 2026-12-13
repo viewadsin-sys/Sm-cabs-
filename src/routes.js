@@ -17,6 +17,7 @@ const pageLoaders = {
   '/destinations/goa': () => import('./pages/GoaDestinationsPage.jsx'),
   '/local-cab-services-hyderabad': () => import('./pages/LocalCabServices.jsx'),
   '/outstation-cabs-hyderabad': () => import('./pages/OutstationCabs.jsx'),
+  '/cabs-to-hyderabad': () => import('./pages/CabsToHyderabad.jsx'),
   '/airport-cab-services-hyderabad': () => import('./pages/AirportCabs.jsx'),
   '/pilgrimage-tour-packages-hyderabad': () => import('./pages/PilgrimageTours.jsx'),
   '/holiday-packages-from-hyderabad': () => import('./pages/HolidayPackages.jsx'),

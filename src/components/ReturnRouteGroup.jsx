@@ -49,6 +49,16 @@ export default function ReturnRouteGroup({ intro, label = 'Return to Hyderabad',
             </Reveal>
           ))}
         </div>
+
+        <Reveal delay={80}>
+          <a
+            href="/cabs-to-hyderabad"
+            className="mt-8 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue underline decoration-blue/30 underline-offset-4 transition hover:text-navy"
+          >
+            All cabs to Hyderabad pages
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+        </Reveal>
       </div>
     </section>
   )
