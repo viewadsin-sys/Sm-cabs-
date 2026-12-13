@@ -15,6 +15,11 @@ export const serviceLinks = [
     description: 'One-way, round-trip and multi-city trips',
   },
   {
+    label: 'Cabs to Hyderabad',
+    href: '/cabs-to-hyderabad',
+    description: 'Return journeys from nearby cities into Hyderabad',
+  },
+  {
     label: 'Airport Cabs in Hyderabad',
     href: '/airport-cab-services-hyderabad',
     description: 'Pickup and drop at the airport',
