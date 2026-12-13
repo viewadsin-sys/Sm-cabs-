@@ -14,6 +14,7 @@ import {
 } from 'lucide-react'
 import Reveal from '../components/Reveal.jsx'
 import { company, waLink, defaultEnquiry } from '../config/company.js'
+import { outstationDestinations } from '../data/outstationDestinations.js'
 
 const heroImage = '/images/outstation-hero-indian-highway.webp'
 const ctaImage = '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp'
@@ -101,195 +102,6 @@ const outstationServices = [
     ],
     cta: 'Enquire About Group Travel',
     message: 'Hello SM Cabs and Tours, I would like to enquire about outstation travel for a family or group.',
-  },
-]
-
-const routeGroups = [
-  {
-    id: 'routes-andhra-pradesh',
-    region: 'Andhra Pradesh',
-    routes: [
-      {
-        name: 'Hyderabad to Tirupati',
-        text: 'Travel for darshan at Tirumala and nearby temple visits.',
-        image: '/images/hyderabad-to-tirupati-cab-service.webp',
-        alt: 'South Indian temple gopuram against a blue sky',
-        href: '/hyderabad-to-tirupati-cab',
-        linkLabel: 'Hyderabad to Tirupati cab service',
-      },
-      {
-        name: 'Hyderabad to Srisailam',
-        text: 'Visit Mallikarjuna Swamy Temple and the Srisailam Dam.',
-        image: '/images/srisailam-pilgrimage-tour.webp',
-        alt: 'Temple and river views at Srisailam in Andhra Pradesh',
-        href: '/hyderabad-to-srisailam-cab',
-        linkLabel: 'Hyderabad to Srisailam cab service',
-      },
-      {
-        name: 'Hyderabad to Vijayawada',
-        text: 'Plan a trip to Kanaka Durga Temple and Prakasam Barrage.',
-        image: '/images/vijayawada-tour-destination.webp',
-        alt: 'City and river views at Vijayawada in Andhra Pradesh',
-        href: '/hyderabad-to-vijayawada-cab',
-        linkLabel: 'Hyderabad to Vijayawada cab service',
-      },
-      {
-        name: 'Hyderabad to Araku',
-        text: 'Explore the valley, coffee plantations and Borra Caves.',
-        image: '/images/araku-valley-tour-destination.webp',
-        alt: 'Green coffee plantation hills with light mist in the Araku Valley',
-        href: '/hyderabad-to-araku-cab',
-        linkLabel: 'Hyderabad to Araku Valley cab service',
-      },
-      {
-        name: 'Hyderabad to Srikalahasti',
-        text: 'Visit the Srikalahasteeswara Temple and surrounding attractions.',
-        image: '/images/srikalahasti-temple-tour.webp',
-        alt: 'South Indian temple entrance with a tall white gopuram and lamp pillars',
-        href: '/hyderabad-to-srikalahasti-cab',
-        linkLabel: 'Hyderabad to Srikalahasti cab service',
-      },
-      {
-        name: 'Hyderabad to Annavaram',
-        text: 'Visit Sri Satyanarayana Swamy Temple on the way east.',
-        image: '/images/annavaram-temple-destination.webp',
-        alt: 'Temple with a tall gopuram on a hill surrounded by palm trees',
-        href: '/hyderabad-to-annavaram-cab',
-        linkLabel: 'Hyderabad to Annavaram cab service',
-      },
-      {
-        name: 'Hyderabad to Mantralayam',
-        text: 'Visit Sri Raghavendra Swamy Mutt beside the Tungabhadra river.',
-        image: '/images/raghavendra-swamy-mutt-mantralayam.webp',
-        alt: 'White mutt and temple complex with a carved gopuram at Mantralayam',
-        href: '/hyderabad-to-mantralayam-cab',
-        linkLabel: 'Hyderabad to Mantralayam cab service',
-      },
-      {
-        name: 'Hyderabad to Visakhapatnam',
-        text: 'Beaches, hill viewpoints and the naval museums in Vizag.',
-        image: '/images/visakhapatnam-cab-hero-rk-beach.webp',
-        alt: 'RK Beach and the Bay of Bengal coastline at Visakhapatnam',
-        href: '/hyderabad-to-visakhapatnam-cab',
-        linkLabel: 'Hyderabad to Visakhapatnam cab service',
-      },
-    ],
-  },
-  {
-    id: 'routes-telangana',
-    region: 'Telangana',
-    routes: [
-      {
-        name: 'Hyderabad to Yadagirigutta',
-        text: 'A temple journey to the Lakshmi Narasimha Swamy Temple.',
-        image: '/images/yadagirigutta-temple-destination.webp',
-        alt: 'Hilltop temple complex with a white gopuram and rock hills around it',
-        href: '/hyderabad-to-yadagirigutta-cab',
-        linkLabel: 'Hyderabad to Yadagirigutta cab service',
-      },
-      {
-        name: 'Hyderabad to Warangal',
-        text: 'Explore Warangal Fort and the Thousand Pillar Temple.',
-        image: '/images/warangal-fort-destination.webp',
-        alt: 'Ancient stone fort ruins with carved pillars and arches',
-        href: '/hyderabad-to-warangal-cab',
-        linkLabel: 'Hyderabad to Warangal cab service',
-      },
-      {
-        name: 'Hyderabad to Basara',
-        href: '/hyderabad-to-basara-cab',
-        linkLabel: 'Hyderabad to Basara cab service',
-        text: 'Visit Gnana Saraswati Temple on the banks of the Godavari.',
-        image: '/images/basara-temple-godavari-destination.webp',
-        alt: 'Temple beside a wide river with stone steps and palm trees',
-      },
-      {
-        name: 'Hyderabad to Bhadrachalam',
-        text: 'Visit the Sree Seetharamachandra Swamy Temple.',
-        image: '/images/bhadrachalam-temple-destination.webp',
-        alt: 'Colourful temple tower beside a river with green trees',
-        href: '/hyderabad-to-bhadrachalam-cab',
-        linkLabel: 'Hyderabad to Bhadrachalam cab service',
-      },
-      {
-        name: 'Hyderabad to Vemulawada',
-        text: 'Visit Sri Raja Rajeshwara Swamy Temple in the temple town.',
-        image: '/images/raja-rajeshwara-swamy-temple-vemulawada.webp',
-        alt: 'South Indian Shiva temple with a tall ornate gopuram at Vemulawada',
-        href: '/hyderabad-to-vemulawada-cab',
-        linkLabel: 'Hyderabad to Vemulawada cab service',
-      },
-      {
-        name: 'Hyderabad to Medaram',
-        text: 'The Sammakka Saralamma sacred sites in the forest region.',
-        image: '/images/sammakka-saralamma-sacred-site-medaram.webp',
-        alt: 'Open-air sacred site under forest trees at Medaram',
-        href: '/hyderabad-to-medaram-cab',
-        linkLabel: 'Hyderabad to Medaram cab service',
-      },
-      {
-        name: 'Hyderabad to Vikarabad',
-        text: 'Hill views and peaceful surroundings at Ananthagiri Hills.',
-        image: '/images/ananthagiri-hills-destination.webp',
-        alt: 'Green hills and trees with light morning mist near Ananthagiri',
-        href: '/hyderabad-to-vikarabad-cab',
-        linkLabel: 'Hyderabad to Vikarabad cab service',
-      },
-    ],
-  },
-  {
-    id: 'routes-south-india',
-    region: 'Other South Indian Destinations',
-    routes: [
-      {
-        name: 'Hyderabad to Hampi',
-        text: 'Discover ancient temples and stone heritage in Karnataka.',
-        image: '/images/hampi-karnataka-travel-destination.webp',
-        alt: 'Ancient stone temple ruins with carved pillars and boulders at Hampi',
-        href: '/hyderabad-to-hampi-cab',
-        linkLabel: 'Hyderabad to Hampi cab service',
-      },
-      {
-        name: 'Hyderabad to Gokarna',
-        text: 'Beach time and coastal temple visits on the Karnataka coast.',
-        image: '/images/gokarna-beach-destination.webp',
-        alt: 'Golden sand beach with palm trees and a calm sea at sunset',
-        href: '/hyderabad-to-gokarna-cab',
-        linkLabel: 'Hyderabad to Gokarna cab service',
-      },
-      {
-        name: 'Hyderabad to Udupi',
-        text: 'Visit Sri Krishna Matha and nearby temples.',
-        image: '/images/udupi-krishna-matha-destination.webp',
-        alt: 'Temple courtyard with a sacred tank and white pillared hall',
-        href: '/hyderabad-to-udupi-cab',
-        linkLabel: 'Hyderabad to Udupi cab service',
-      },
-      {
-        name: 'Hyderabad to Madurai',
-        text: 'Meenakshi Amman Temple and the heritage of the city.',
-        image: '/images/madurai-tamil-nadu-temple.webp',
-        alt: 'Tall colourful South Indian temple tower with painted sculptures',
-        href: '/hyderabad-to-madurai-cab',
-        linkLabel: 'Hyderabad to Madurai cab service',
-      },
-      {
-        name: 'Hyderabad to Kanyakumari',
-        text: 'Vivekananda Rock Memorial and the southern coastline.',
-        image: '/images/kanyakumari-coast-destination.webp',
-        alt: 'Rocky southern coastline with a memorial on an island rock at golden hour',
-        href: '/hyderabad-to-kanyakumari-cab',
-        linkLabel: 'Hyderabad to Kanyakumari cab service',
-      },
-      {
-        name: 'Hyderabad to Goa',
-        text: 'Beach holidays, old churches and the coastal sights of Goa.',
-        image: '/images/goa-cab-hero-beach-sunset.webp',
-        alt: 'Palm-lined beach and the Arabian Sea at sunset in Goa',
-        href: '/hyderabad-to-goa-cab',
-        linkLabel: 'Hyderabad to Goa cab service',
-      },
-    ],
   },
 ]
 
@@ -385,34 +197,6 @@ const steps = [
     number: '04',
     title: 'Confirm Your Booking',
     text: 'Discuss vehicle availability and applicable fares with the team through WhatsApp.',
-  },
-]
-
-const coverageStates = [
-  {
-    name: 'Telangana',
-    text: 'Warangal, Yadagirigutta, Basara, Bhadrachalam and the Ananthagiri Hills.',
-    href: '/destinations#telangana',
-  },
-  {
-    name: 'Andhra Pradesh',
-    text: 'Tirupati, Srisailam, Vijayawada, Araku Valley and Annavaram.',
-    href: '/destinations#andhra-pradesh',
-  },
-  {
-    name: 'Karnataka',
-    text: 'Hampi, Gokarna, Murudeshwar and Udupi.',
-    href: '/destinations#karnataka',
-  },
-  {
-    name: 'Tamil Nadu',
-    text: 'Madurai, Kanyakumari, Kanchipuram and Thanjavur.',
-    href: '/destinations#tamil-nadu',
-  },
-  {
-    name: 'Kerala',
-    text: 'Kottayam, Thrissur and Sabarimala.',
-    href: '/destinations#kerala',
   },
 ]
 
@@ -923,7 +707,7 @@ export default function OutstationCabs() {
               </p>
               <p>
                 SM Cabs &amp; Tours accepts enquiries for outstation cab travel from Hyderabad to
-                destinations across Andhra Pradesh, Telangana and other parts of South India.
+                destinations across South India.
               </p>
               <p>
                 From one-way journeys to round-trip and multi-city travel requirements, share your
@@ -1061,74 +845,43 @@ export default function OutstationCabs() {
         <div className="container-x">
           <Reveal>
             <SectionHeading
-              label="Popular Outstation Routes"
-              title="Explore Popular Routes from Hyderabad"
-              intro="Pick a destination and send your enquiry. We will discuss the travel details with you on WhatsApp."
+              label="Outstation Destinations"
+              title="All Outstation Destinations from Hyderabad"
+              intro="Every destination page is listed here. Pick a place to read the details and send your enquiry on WhatsApp."
             />
           </Reveal>
 
-          <div className="mt-10 space-y-12">
-            {routeGroups.map((group) => (
-              <div key={group.id} id={group.id} className="scroll-mt-28">
-                <Reveal>
-                  <h3 className="border-b border-navy/12 pb-3 font-display text-xl font-extrabold text-navy sm:text-2xl">
-                    {group.region}
-                  </h3>
-                </Reveal>
-
-                <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                  {group.routes.map((route, index) => (
-                    <Reveal key={route.name} delay={index * 40}>
-                      <article className="zoom-parent group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]">
-                        <div className="overflow-hidden">
-                          {route.href ? (
-                            <a href={route.href} className="block overflow-hidden">
-                              <img
-                                src={route.image}
-                                alt={route.alt}
-                                width="1184"
-                                height="880"
-                                loading="lazy"
-                                className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
-                              />
-                            </a>
-                          ) : (
-                            <img
-                              src={route.image}
-                              alt={route.alt}
-                              width="1184"
-                              height="880"
-                              loading="lazy"
-                              className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
-                            />
-                          )}
-                        </div>
-                        <div className="flex flex-1 flex-col p-5">
-                          <h4 className="font-display text-base font-bold leading-snug text-navy">
-                            {route.href ? (
-                              <a href={route.href} className="transition hover:text-blue">
-                                {route.name}
-                              </a>
-                            ) : (
-                              route.name
-                            )}
-                          </h4>
-                          <p className="mt-1.5 flex-1 text-[13px] leading-relaxed text-slate">{route.text}</p>
-                          {route.href && (
-                            <a
-                              href={route.href}
-                              className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
-                            >
-                              {route.linkLabel}
-                              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                            </a>
-                          )}
-                        </div>
-                      </article>
-                    </Reveal>
-                  ))}
-                </div>
-              </div>
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {outstationDestinations.map((destination, index) => (
+              <Reveal key={destination.href} delay={(index % 9) * 40}>
+                <article className="zoom-parent group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/10 bg-white transition duration-300 hover:shadow-[0_24px_50px_-30px_rgba(2,34,90,0.45)]">
+                  <a href={destination.href} className="block overflow-hidden">
+                    <img
+                      src={destination.image}
+                      alt={destination.alt}
+                      width="1184"
+                      height="880"
+                      loading="lazy"
+                      className="h-40 w-full object-cover transition duration-700 ease-out group-hover:scale-105 sm:h-44"
+                    />
+                  </a>
+                  <div className="flex flex-1 flex-col p-5">
+                    <h3 className="font-display text-base font-bold leading-snug text-navy">
+                      <a href={destination.href} className="transition hover:text-blue">
+                        {destination.name}
+                      </a>
+                    </h3>
+                    <p className="mt-1.5 flex-1 text-[13px] leading-relaxed text-slate">{destination.text}</p>
+                    <a
+                      href={destination.href}
+                      className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-blue transition hover:gap-2.5 hover:text-navy"
+                    >
+                      {destination.linkLabel}
+                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  </div>
+                </article>
+              </Reveal>
             ))}
           </div>
 
@@ -1287,31 +1040,38 @@ export default function OutstationCabs() {
           <Reveal>
             <SectionHeading
               label="Service Coverage"
-              title="Outstation Cab Enquiries from Hyderabad"
-              intro="SM Cabs & Tours accepts enquiries for outstation journeys from Hyderabad to destinations across Andhra Pradesh, Telangana and other South Indian states."
+              title="Outstation Journeys Across South India"
+              intro="SM Cabs & Tours accepts enquiries for outstation journeys from Hyderabad to places across South India. Every destination page is listed above."
             />
           </Reveal>
 
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-            {coverageStates.map((state, index) => (
-              <Reveal key={state.name} delay={index * 50}>
-                <a
-                  href={state.href}
-                  className="group flex h-full flex-col rounded-2xl border border-navy/10 bg-white p-5 transition hover:border-orange/40 hover:shadow-[0_20px_40px_-32px_rgba(2,34,90,0.5)]"
-                >
-                  <MapPin className="h-5 w-5 text-orange" aria-hidden="true" />
-                  <h3 className="mt-3 font-display text-base font-bold text-navy">{state.name}</h3>
-                  <p className="mt-1.5 flex-1 text-[13px] leading-relaxed text-slate">{state.text}</p>
-                  <span className="mt-3 inline-flex items-center gap-1 text-[12px] font-semibold text-blue group-hover:gap-2">
-                    View destinations
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </span>
-                </a>
-              </Reveal>
-            ))}
-          </div>
-
           <Reveal delay={60}>
+            <div className="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <a
+                href="/destinations"
+                className="inline-flex items-center gap-1.5 font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
+              >
+                All destinations
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              <a
+                href="/round-trip-cab-services-hyderabad"
+                className="inline-flex items-center gap-1.5 font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
+              >
+                Round-trip cabs
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              <a
+                href="/one-way-cab-services-hyderabad"
+                className="inline-flex items-center gap-1.5 font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
+              >
+                One-way cabs
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+            </div>
+          </Reveal>
+
+          <Reveal delay={80}>
             <p className="mt-6 max-w-3xl text-[13px] leading-relaxed text-slate">
               Whether you are planning a short intercity journey or a longer holiday trip, share your
               itinerary and travel requirements with our team. Route and booking availability is confirmed

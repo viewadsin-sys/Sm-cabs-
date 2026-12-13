@@ -830,7 +830,7 @@ export const statePages = {
       {
         name: 'Ananthapadmanabha',
         title: 'Hyderabad to Ananthapadmanabha Temple Cab Service',
-        text: 'Temple travel enquiries to Ananthapadmanabha Temple in Kerala, with the stops you want on the way.',
+        text: 'Temple travel enquiries to Ananthapadmanabha Temple, with the stops you want on the way.',
         image: '/images/ananthapadmanabha-temple-pilgrimage.webp',
         alt: 'Kerala style temple with a tall golden flagstaff and ornate roof',
         href: '/hyderabad-to-ananthapadmanabha-cab',
