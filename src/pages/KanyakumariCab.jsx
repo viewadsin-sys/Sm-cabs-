@@ -24,7 +24,7 @@ const aboutImage = '/images/triveni-sangam-kanyakumari-shore.webp'
 const ctaImage = '/images/kanyakumari-coast-dusk-boats.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Kanyakumari cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Kanyakumari cab trip.',
 )
 
 const heroHighlights = [
@@ -63,7 +63,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Kanyakumari.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Kanyakumari.',
   },
   {
     title: 'Round-Trip Cab',
@@ -72,7 +72,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Kanyakumari.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Kanyakumari.',
   },
   {
     title: 'Kanyakumari Temple Pilgrimage',
@@ -81,7 +81,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Kanyakumari temple pilgrimage trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Kanyakumari temple pilgrimage trip from Hyderabad.',
   },
   {
     title: 'Customised Kanyakumari Coastal Sightseeing Trip',
@@ -90,7 +90,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Kanyakumari coastal sightseeing trip from Hyderabad.',
+      'Hello SM Travels, I would like to discuss a customised Kanyakumari coastal sightseeing trip from Hyderabad.',
   },
 ]
 
@@ -148,7 +148,7 @@ const attractions = [
     note: 'The memorial is on an island, so visitors reach it by boat. Boat operations depend on the weather, the sea conditions and the local arrangements, and our team cannot guarantee a crossing on a given day.',
     cta: 'Ask About the Memorial',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about visiting the Vivekananda Rock Memorial in Kanyakumari.',
+      'Hello SM Travels, I would like to enquire about visiting the Vivekananda Rock Memorial in Kanyakumari.',
   },
   {
     name: 'Thiruvalluvar Statue',
@@ -159,7 +159,7 @@ const attractions = [
     note: 'The statue is on an island and is separate from the Vivekananda Rock Memorial. Boat operations and access to the statue are subject to the current sea conditions and local arrangements, and we cannot promise access on a given day.',
     cta: 'Ask About the Statue',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about seeing the Thiruvalluvar Statue in Kanyakumari.',
+      'Hello SM Travels, I would like to enquire about seeing the Thiruvalluvar Statue in Kanyakumari.',
   },
   {
     name: 'Kanyakumari Amman Temple',
@@ -170,7 +170,7 @@ const attractions = [
     note: 'This is an active temple. Darshan timings, dress customs and entry arrangements are managed by the temple authorities, so please confirm those details with them before the visit.',
     cta: 'Enquire About the Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to the Kanyakumari Amman Temple.',
+      'Hello SM Travels, I would like to enquire about a visit to the Kanyakumari Amman Temple.',
   },
   {
     name: 'Triveni Sangam',
@@ -181,7 +181,7 @@ const attractions = [
     note: 'The shore is open water with rocks and currents. Please keep a safe distance from the waves and follow the local instructions. We do not arrange or supervise bathing.',
     cta: 'Ask About the Shoreline',
     message:
-      'Hello SM Cabs & Tours, I would like to include the Triveni Sangam shoreline in a Kanyakumari trip.',
+      'Hello SM Travels, I would like to include the Triveni Sangam shoreline in a Kanyakumari trip.',
   },
   {
     name: 'Gandhi Memorial Mandapam',
@@ -192,7 +192,7 @@ const attractions = [
     note: 'The memorial is managed by the state authorities. Opening hours and access can change, so please check the current position on the day of your visit.',
     cta: 'Include the Memorial',
     message:
-      'Hello SM Cabs & Tours, I would like to include the Gandhi Memorial Mandapam in a Kanyakumari trip.',
+      'Hello SM Travels, I would like to include the Gandhi Memorial Mandapam in a Kanyakumari trip.',
   },
   {
     name: 'Sunrise and Sunset Viewpoints',
@@ -203,7 +203,7 @@ const attractions = [
     note: 'A clear view depends on the weather, the clouds and the season. We do not guarantee a sunrise or a sunset view, and we do not promise access to a closed viewpoint.',
     cta: 'Plan a Viewpoint Stop',
     message:
-      'Hello SM Cabs & Tours, I would like to plan a sunrise or sunset stop in Kanyakumari.',
+      'Hello SM Travels, I would like to plan a sunrise or sunset stop in Kanyakumari.',
   },
   {
     name: 'Our Lady of Ransom Church',
@@ -214,7 +214,7 @@ const attractions = [
     note: 'This is an active church. Service schedules and visitor access are managed by the parish, so please check with them and keep quiet during a service.',
     cta: 'Add the Church',
     message:
-      'Hello SM Cabs & Tours, I would like to include Our Lady of Ransom Church in a Kanyakumari trip.',
+      'Hello SM Travels, I would like to include Our Lady of Ransom Church in a Kanyakumari trip.',
   },
 ]
 
@@ -394,7 +394,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Kanyakumari cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Kanyakumari cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -643,7 +643,7 @@ function KanyakumariEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -935,7 +935,7 @@ export default function KanyakumariCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Discover the southern coastal beauty of India with SM Cabs &amp; Tours. Plan your
+                Discover the southern coastal beauty of India with SM Travels. Plan your
                 journey from Hyderabad to Kanyakumari and explore its iconic monuments, sacred
                 temples and scenic coastline.
               </p>
@@ -946,7 +946,7 @@ export default function KanyakumariCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Kanyakumari cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Kanyakumari cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1200,7 +1200,7 @@ export default function KanyakumariCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Kanyakumari sightseeing trip.',
+                'Hello SM Travels, I would like to enquire about a Kanyakumari sightseeing trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1244,7 +1244,7 @@ export default function KanyakumariCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Kanyakumari cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Kanyakumari cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1391,7 +1391,7 @@ export default function KanyakumariCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kanyakumari trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kanyakumari trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1438,8 +1438,8 @@ export default function KanyakumariCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1471,8 +1471,7 @@ export default function KanyakumariCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1564,7 +1563,7 @@ export default function KanyakumariCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Kanyakumari cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Kanyakumari cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1603,7 +1602,7 @@ export default function KanyakumariCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1678,7 +1677,7 @@ export default function KanyakumariCab() {
               Planning Your Kanyakumari Trip?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Kanyakumari cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Kanyakumari cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

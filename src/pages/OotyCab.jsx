@@ -23,7 +23,7 @@ const heroImage = '/images/ooty-cab-hero-tea-hills.webp'
 const ctaImage = '/images/ooty-tea-estate-viewpoint.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Ooty cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Ooty cab booking.',
 )
 
 const heroHighlights = [
@@ -53,7 +53,7 @@ const bookingOptions = [
     alt: 'White cab travelling on an open highway towards a hill station',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Ooty.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Ooty.',
   },
   {
     title: 'Round-Trip Cab Service',
@@ -62,7 +62,7 @@ const bookingOptions = [
     alt: 'Cab on a highway with green fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Ooty.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Ooty.',
   },
   {
     title: 'Family Holiday Travel',
@@ -71,7 +71,7 @@ const bookingOptions = [
     alt: 'Family with luggage walking towards a cab before a holiday journey',
     icon: Sun,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family holiday cab from Hyderabad to Ooty.',
+      'Hello SM Travels, I would like to enquire about a family holiday cab from Hyderabad to Ooty.',
   },
   {
     title: 'Honeymoon Travel',
@@ -80,7 +80,7 @@ const bookingOptions = [
     alt: 'Couple at a Nilgiri hill viewpoint above green tea plantations near Ooty',
     icon: Heart,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a honeymoon trip from Hyderabad to Ooty.',
+      'Hello SM Travels, I would like to enquire about a honeymoon trip from Hyderabad to Ooty.',
   },
   {
     title: 'Custom Sightseeing Trip',
@@ -89,7 +89,7 @@ const bookingOptions = [
     alt: 'Cab on a long road passing through green countryside on a multi-stop journey',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to discuss a custom sightseeing trip from Hyderabad to Ooty.',
+      'Hello SM Travels, I would like to discuss a custom sightseeing trip from Hyderabad to Ooty.',
   },
 ]
 
@@ -275,7 +275,7 @@ const steps = [
 const faqs = [
   {
     q: 'How can I book a cab from Hyderabad to Ooty?',
-    a: 'Submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+    a: 'Submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
   },
   {
     q: 'Can I book a one-way cab from Hyderabad to Ooty?',
@@ -413,7 +413,7 @@ const relatedDestinations = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Ooty cab.'
+  'Hello SM Travels, I would like to enquire about a Hyderabad to Ooty cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -899,7 +899,7 @@ export default function OotyCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Outstation Cab Services
+                SM Travels – Outstation Cab Services
               </p>
 
               <h1
@@ -918,7 +918,7 @@ export default function OotyCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a hill station holiday from Hyderabad to Ooty? SM Cabs &amp; Tours helps you
+                Planning a hill station holiday from Hyderabad to Ooty? SM Travels helps you
                 enquire about suitable cab options for family vacations, honeymoon trips, group
                 travel and sightseeing. Share your travel dates, passenger details and journey
                 preferences to discuss one-way or round-trip arrangements with our team.
@@ -930,7 +930,7 @@ export default function OotyCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to plan a Hyderabad to Ooty cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Ooty cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1185,7 +1185,7 @@ export default function OotyCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Ooty cab trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Ooty cab trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1218,7 +1218,7 @@ export default function OotyCab() {
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Travellers planning a longer hill station holiday may wish to explore both Ooty and
-              Coonoor. Share your preferred sightseeing destinations and travel dates with SM Cabs
+              Coonoor. Share your preferred sightseeing destinations and travel dates with SM Travels
               &amp; Tours to discuss a suitable itinerary.
             </p>
           </Reveal>
@@ -1275,7 +1275,7 @@ export default function OotyCab() {
               </p>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to discuss an Ooty and Coonoor trip from Hyderabad.',
+                  'Hello SM Travels, I would like to discuss an Ooty and Coonoor trip from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1320,7 +1320,7 @@ export default function OotyCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Ooty trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Ooty trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1362,9 +1362,9 @@ export default function OotyCab() {
       <section id="why-us" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">
-              Why Enquire with SM Cabs &amp; Tours for Your Ooty Journey?
+              Why Enquire with SM Travels for Your Ooty Journey?
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
@@ -1491,7 +1491,7 @@ export default function OotyCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Ooty cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Ooty cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1530,7 +1530,7 @@ export default function OotyCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1605,7 +1605,7 @@ export default function OotyCab() {
               Planning Your Ooty Holiday from Hyderabad?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Make your hill station holiday travel planning easier with SM Cabs &amp; Tours. Share
+              Make your hill station holiday travel planning easier with SM Travels. Share
               your travel details and enquire about suitable cab options for your Ooty trip.
             </p>
 

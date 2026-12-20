@@ -22,7 +22,7 @@ const heroImage = '/images/warangal-hyderabad-cab-hero-highway.webp'
 const ctaImage = '/images/warangal-hyderabad-highway-journey.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Warangal to Hyderabad cab booking.',
+  'Hello SM Travels, I would like to chat about a Warangal to Hyderabad cab booking.',
 )
 
 const heroHighlights = [
@@ -52,7 +52,7 @@ const bookingOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Warangal to Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Warangal to Hyderabad.',
   },
   {
     title: 'Round-Trip Cab Service',
@@ -61,7 +61,7 @@ const bookingOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab between Warangal and Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Warangal and Hyderabad.',
   },
   {
     title: 'Family Travel Cab',
@@ -70,7 +70,7 @@ const bookingOptions = [
     alt: 'Family with luggage walking to a cab before an outstation trip',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family cab from Warangal to Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a family cab from Warangal to Hyderabad.',
   },
   {
     title: 'Business Travel Cab',
@@ -79,7 +79,7 @@ const bookingOptions = [
     alt: 'Business traveller with a laptop bag beside a sedan outside an office building',
     icon: Briefcase,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a business travel cab from Warangal to Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a business travel cab from Warangal to Hyderabad.',
   },
   {
     title: 'Airport Transfer Enquiry',
@@ -88,7 +88,7 @@ const bookingOptions = [
     alt: 'Premium sedan cab at an airport terminal kerb with luggage',
     icon: Plane,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about an airport transfer between Warangal and Hyderabad Airport.',
+      'Hello SM Travels, I would like to enquire about an airport transfer between Warangal and Hyderabad Airport.',
   },
 ]
 
@@ -208,7 +208,7 @@ const steps = [
   {
     number: '04',
     title: 'Finalize Your Booking',
-    text: 'The enquiry becomes a booking only after SM Cabs & Tours verifies and accepts it.',
+    text: 'The enquiry becomes a booking only after SM Travels verifies and accepts it.',
   },
 ]
 
@@ -294,7 +294,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about a Warangal to Hyderabad cab.'
+  'Hello SM Travels, I would like to enquire about a Warangal to Hyderabad cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -866,7 +866,7 @@ export default function WarangalToHyderabadCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Outstation Cab Services
+                SM Travels – Outstation Cab Services
               </p>
 
               <h1
@@ -885,7 +885,7 @@ export default function WarangalToHyderabadCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a journey from Warangal to Hyderabad? Enquire with SM Cabs &amp; Tours for
+                Planning a journey from Warangal to Hyderabad? Enquire with SM Travels for
                 outstation cab options for family travel, business journeys, personal trips and
                 airport transfers.
               </p>
@@ -896,7 +896,7 @@ export default function WarangalToHyderabadCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to plan a Warangal to Hyderabad cab trip.',
+                    'Hello SM Travels, I would like to plan a Warangal to Hyderabad cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -985,7 +985,7 @@ export default function WarangalToHyderabadCab() {
                 business districts.
               </p>
               <p>
-                SM Cabs &amp; Tours accepts outstation cab enquiries for this route. You can ask
+                SM Travels accepts outstation cab enquiries for this route. You can ask
                 about a one-way journey from Warangal to Hyderabad, or a round trip that brings you
                 back to Warangal on a date you choose.
               </p>
@@ -1147,7 +1147,7 @@ export default function WarangalToHyderabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I would like to enquire about a pickup location in Warangal for a Hyderabad cab.',
+                'Hello SM Travels, I would like to enquire about a pickup location in Warangal for a Hyderabad cab.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1195,7 +1195,7 @@ export default function WarangalToHyderabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I would like to enquire about a drop location in Hyderabad for a Warangal cab.',
+                'Hello SM Travels, I would like to enquire about a drop location in Hyderabad for a Warangal cab.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1355,7 +1355,7 @@ export default function WarangalToHyderabadCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Warangal to Hyderabad trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Warangal to Hyderabad trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1397,8 +1397,8 @@ export default function WarangalToHyderabadCab() {
       <section id="why-us" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours for This Route?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels for This Route?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1430,7 +1430,7 @@ export default function WarangalToHyderabadCab() {
             <p className="section-label">Booking Process</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A booking is confirmed only after SM Cabs &amp; Tours verifies and accepts the
+              A booking is confirmed only after SM Travels verifies and accepts the
               enquiry.
             </p>
           </Reveal>
@@ -1523,7 +1523,7 @@ export default function WarangalToHyderabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Warangal to Hyderabad cab booking.',
+                'Hello SM Travels, I have a question about a Warangal to Hyderabad cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1562,7 +1562,7 @@ export default function WarangalToHyderabadCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1637,7 +1637,7 @@ export default function WarangalToHyderabadCab() {
               Planning Your Journey from Warangal to Hyderabad?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Contact SM Cabs &amp; Tours to enquire about outstation cab options for your next
+              Contact SM Travels to enquire about outstation cab options for your next
               journey.
             </p>
 

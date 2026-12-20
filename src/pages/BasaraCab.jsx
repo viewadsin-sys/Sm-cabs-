@@ -21,7 +21,7 @@ const aboutImage = '/images/basara-temple-godavari-destination.webp'
 const ctaImage = '/images/basara-cab-hero-godavari-temple.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Basara cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Basara cab trip.',
 )
 
 const heroHighlights = [
@@ -50,7 +50,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Basara.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Basara.',
   },
   {
     title: 'Round-Trip Cab',
@@ -59,7 +59,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Basara.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Basara.',
   },
   {
     title: 'Family Pilgrimage Trip',
@@ -68,7 +68,7 @@ const travelOptions = [
     alt: 'Temple and river view at Basara in Telangana',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a family pilgrimage trip to Basara.',
+      'Hello SM Travels, I would like to enquire about a family pilgrimage trip to Basara.',
   },
   {
     title: 'Customised Basara Trip',
@@ -77,7 +77,7 @@ const travelOptions = [
     alt: 'The Godavari river near the Basara temple in Telangana',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Basara temple trip from Hyderabad.',
+      'Hello SM Travels, I would like to discuss a customised Basara temple trip from Hyderabad.',
   },
 ]
 
@@ -114,7 +114,7 @@ const attractions = [
     note: 'Aksharabhyasam, the ceremony in which a child writes the first letters, is a well-known practice at this temple. The ceremony, its schedule and any related arrangements are handled by the temple authorities and the priests. Our team arranges the cab travel only and cannot confirm the ceremony, a priest, a time slot or a ticket.',
     cta: 'Enquire About Basara Temple Trip',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Basara temple trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Basara temple trip from Hyderabad.',
   },
 ]
 
@@ -286,7 +286,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Basara cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Basara cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -529,7 +529,7 @@ function BasaraEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -795,7 +795,7 @@ export default function HyderabadToBasaraCab() {
                 style={{ animationDelay: '260ms' }}
               >
                 Plan a comfortable journey from Hyderabad to Basara and visit the sacred Gnana
-                Saraswati Temple with SM Cabs &amp; Tours.
+                Saraswati Temple with SM Travels.
               </p>
 
               <div
@@ -804,7 +804,7 @@ export default function HyderabadToBasaraCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Basara cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Basara cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1035,7 +1035,7 @@ export default function HyderabadToBasaraCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a drop location in Basara for a Hyderabad cab.',
+                'Hello SM Travels, I would like to enquire about a drop location in Basara for a Hyderabad cab.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1108,7 +1108,7 @@ export default function HyderabadToBasaraCab() {
                     <a
                       href={waLink(
                         place.message ||
-                          `Hello SM Cabs & Tours, I would like to enquire about a visit to ${place.name} on a Basara trip.`,
+                          `Hello SM Travels, I would like to enquire about a visit to ${place.name} on a Basara trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1132,7 +1132,7 @@ export default function HyderabadToBasaraCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Basara trip with sightseeing stops.',
+                'Hello SM Travels, I would like to enquire about a Basara trip with sightseeing stops.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1179,7 +1179,7 @@ export default function HyderabadToBasaraCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Basara trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Basara trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1278,8 +1278,8 @@ export default function HyderabadToBasaraCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1311,8 +1311,7 @@ export default function HyderabadToBasaraCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1404,7 +1403,7 @@ export default function HyderabadToBasaraCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Basara cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Basara cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1443,7 +1442,7 @@ export default function HyderabadToBasaraCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1518,7 +1517,7 @@ export default function HyderabadToBasaraCab() {
               Planning a Visit to Basara?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Basara cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Basara cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

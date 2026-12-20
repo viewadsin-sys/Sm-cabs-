@@ -21,7 +21,7 @@ const aboutImage = '/images/ananthagiri-hills-destination.webp'
 const ctaImage = '/images/hyderabad-vikarabad-cab-hero-hills.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Vikarabad cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Vikarabad cab trip.',
 )
 
 const heroHighlights = [
@@ -56,7 +56,7 @@ const travelOptions = [
     alt: 'Forested hills and a trail at Ananthagiri near Vikarabad',
     icon: Camera,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about an Ananthagiri Hills trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about an Ananthagiri Hills trip from Hyderabad.',
   },
   {
     title: 'Kotepally Reservoir Visit',
@@ -65,7 +65,7 @@ const travelOptions = [
     alt: 'Calm water and low hills at Kotepally Reservoir near Vikarabad',
     icon: MapPin,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Kotepally Reservoir visit from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Kotepally Reservoir visit from Hyderabad.',
   },
   {
     title: 'Padmanabha Swamy Temple Visit',
@@ -74,7 +74,7 @@ const travelOptions = [
     alt: 'Ancient stone temple on a forested hill in the Vikarabad region',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Padmanabha Swamy Temple visit.',
+      'Hello SM Travels, I would like to enquire about a Padmanabha Swamy Temple visit.',
   },
   {
     title: 'Vikarabad One-Way Cab',
@@ -83,7 +83,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Vikarabad.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Vikarabad.',
   },
   {
     title: 'Vikarabad Round-Trip Cab',
@@ -92,7 +92,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Vikarabad.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Vikarabad.',
   },
   {
     title: 'Customised Vikarabad Sightseeing',
@@ -101,7 +101,7 @@ const travelOptions = [
     alt: 'Forest trail through trees on Ananthagiri Hills near Vikarabad',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Vikarabad sightseeing trip.',
+      'Hello SM Travels, I would like to discuss a customised Vikarabad sightseeing trip.',
   },
 ]
 
@@ -298,7 +298,7 @@ const faqs = [
     a: `Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call ${company.phoneDisplay}.`,
   },
   {
-    q: 'How can I contact SM Cabs & Tours?',
+    q: 'How can I contact SM Travels?',
     a: `Call ${company.phoneDisplay} or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.`,
   },
 ]
@@ -335,7 +335,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Vikarabad cab trip.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Vikarabad cab trip.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -590,7 +590,7 @@ function VikarabadEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -894,7 +894,7 @@ export default function HyderabadToVikarabadCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Escape the city and explore Vikarabad’s natural beauty with SM Cabs &amp; Tours.
+                Escape the city and explore Vikarabad’s natural beauty with SM Travels.
                 Enquire about convenient cab arrangements for Ananthagiri Hills, Kotepally Reservoir
                 and nearby attractions.
               </p>
@@ -905,7 +905,7 @@ export default function HyderabadToVikarabadCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Vikarabad cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Vikarabad cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -982,7 +982,7 @@ export default function HyderabadToVikarabadCab() {
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
             <p className="section-label">About Vikarabad</p>
-            <h2 className="mt-3 display-title">Explore Vikarabad with SM Cabs &amp; Tours</h2>
+            <h2 className="mt-3 display-title">Explore Vikarabad with SM Travels</h2>
 
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
@@ -992,7 +992,7 @@ export default function HyderabadToVikarabadCab() {
                 Hyderabad.
               </p>
               <p>
-                SM Cabs &amp; Tours helps customers enquire about one-way journeys, round trips,
+                SM Travels helps customers enquire about one-way journeys, round trips,
                 family outings and customised sightseeing arrangements. Share the places you want to
                 see and the date you have in mind, and the team will discuss a suitable plan.
               </p>
@@ -1135,7 +1135,7 @@ export default function HyderabadToVikarabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a drop location in Vikarabad for a Hyderabad cab.',
+                'Hello SM Travels, I would like to enquire about a drop location in Vikarabad for a Hyderabad cab.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1203,7 +1203,7 @@ export default function HyderabadToVikarabadCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{place.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about a visit to ${place.name} on a Vikarabad trip.`,
+                        `Hello SM Travels, I would like to enquire about a visit to ${place.name} on a Vikarabad trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1227,7 +1227,7 @@ export default function HyderabadToVikarabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Vikarabad trip with sightseeing stops.',
+                'Hello SM Travels, I would like to enquire about a Vikarabad trip with sightseeing stops.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1274,7 +1274,7 @@ export default function HyderabadToVikarabadCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Vikarabad trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Vikarabad trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1373,8 +1373,8 @@ export default function HyderabadToVikarabadCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours for This Route?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels for This Route?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1406,7 +1406,7 @@ export default function HyderabadToVikarabadCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A booking is confirmed only after SM Cabs &amp; Tours verifies and accepts the
+              A booking is confirmed only after SM Travels verifies and accepts the
               enquiry.
             </p>
           </Reveal>
@@ -1499,7 +1499,7 @@ export default function HyderabadToVikarabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Vikarabad cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Vikarabad cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1538,7 +1538,7 @@ export default function HyderabadToVikarabadCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1614,7 +1614,7 @@ export default function HyderabadToVikarabadCab() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Ready to explore Ananthagiri Hills, Kotepally Reservoir and nearby attractions? Share
-              your journey requirements with SM Cabs &amp; Tours and enquire about suitable cab
+              your journey requirements with SM Travels and enquire about suitable cab
               options.
             </p>
 

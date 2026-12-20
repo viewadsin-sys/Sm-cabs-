@@ -44,7 +44,7 @@ const localServices = [
     ],
     cta: 'Book a Point-to-Point Cab',
     message:
-      'Hello SM Cabs and Tours, I would like to book a point-to-point local cab in Hyderabad.',
+      'Hello SM Travels, I would like to book a point-to-point local cab in Hyderabad.',
   },
   {
     id: 'hourly',
@@ -63,7 +63,7 @@ const localServices = [
       'Different vehicle categories.',
     ],
     cta: 'Enquire About Hourly Rentals',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about hourly cab rentals in Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about hourly cab rentals in Hyderabad.',
   },
   {
     id: 'full-day',
@@ -82,7 +82,7 @@ const localServices = [
       'Vehicle selection.',
     ],
     cta: 'Book a Full-Day Cab',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a full-day cab rental in Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a full-day cab rental in Hyderabad.',
   },
   {
     id: 'corporate',
@@ -92,7 +92,7 @@ const localServices = [
     alt: 'Business traveller stepping into a sedan cab outside a modern office building',
     paragraphs: [
       'Businesses and professionals may require convenient transportation for office visits, meetings, client appointments and other work-related journeys.',
-      'SM Cabs & Tours accepts enquiries for corporate transportation requirements across Hyderabad and surrounding areas.',
+      'SM Travels accepts enquiries for corporate transportation requirements across Hyderabad and surrounding areas.',
     ],
     highlights: [
       'Business meeting transportation.',
@@ -102,7 +102,7 @@ const localServices = [
       'Custom transportation enquiries.',
     ],
     cta: 'Enquire About Corporate Cabs',
-    message: 'Hello SM Cabs and Tours, I would like to discuss a corporate cab requirement in Hyderabad.',
+    message: 'Hello SM Travels, I would like to discuss a corporate cab requirement in Hyderabad.',
   },
 ]
 
@@ -210,7 +210,7 @@ const steps = [
 const faqs = [
   {
     q: 'Do you provide local cab services in Hyderabad?',
-    a: 'SM Cabs & Tours accepts enquiries for local cab transportation across Hyderabad and surrounding areas.',
+    a: 'SM Travels accepts enquiries for local cab transportation across Hyderabad and surrounding areas.',
   },
   {
     q: 'Can I book a cab for point-to-point travel?',
@@ -226,7 +226,7 @@ const faqs = [
   },
   {
     q: 'Do you provide corporate cab services?',
-    a: 'You can contact SM Cabs & Tours to discuss corporate and business transportation requirements.',
+    a: 'You can contact SM Travels to discuss corporate and business transportation requirements.',
   },
   {
     q: 'Which vehicle options are available?',
@@ -234,7 +234,7 @@ const faqs = [
   },
   {
     q: 'Do you provide cab services outside Hyderabad?',
-    a: 'SM Cabs & Tours accepts enquiries for Hyderabad and surrounding areas. Share your locations to confirm service coverage.',
+    a: 'SM Travels accepts enquiries for Hyderabad and surrounding areas. Share your locations to confirm service coverage.',
   },
   {
     q: 'How can I check local cab rental prices?',
@@ -321,7 +321,7 @@ function LocalCabForm() {
     }
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about local cab services in Hyderabad.',
+      'Hello SM Travels, I would like to enquire about local cab services in Hyderabad.',
       `Name: ${form.name}`,
       `Mobile number: ${form.mobile}`,
       `Pickup location: ${form.pickup}`,
@@ -606,7 +606,7 @@ export default function LocalCabServices() {
               style={{ animationDelay: '260ms' }}
             >
               Whether you need a cab for a short city ride, an hourly rental, a full-day journey or
-              corporate transportation, SM Cabs &amp; Tours makes it easy to enquire about local cab
+              corporate transportation, SM Travels makes it easy to enquire about local cab
               services across Hyderabad and surrounding areas.
             </p>
 
@@ -616,7 +616,7 @@ export default function LocalCabServices() {
             >
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to book a local cab in Hyderabad.',
+                  'Hello SM Travels, I would like to book a local cab in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -627,7 +627,7 @@ export default function LocalCabServices() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about a local cab booking in Hyderabad.',
+                  'Hello SM Travels, I would like to chat about a local cab booking in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -715,7 +715,7 @@ export default function LocalCabServices() {
                 short-distance city journeys to extended hourly bookings and full-day travel.
               </p>
               <p>
-                SM Cabs &amp; Tours offers local cab booking enquiries for individuals, families and
+                SM Travels offers local cab booking enquiries for individuals, families and
                 businesses across Hyderabad and surrounding areas.
               </p>
               <p>
@@ -860,7 +860,7 @@ export default function LocalCabServices() {
                   </p>
                   <a
                     href={waLink(
-                      'Hello SM Cabs and Tours, I have a different local travel requirement in Hyderabad.',
+                      'Hello SM Travels, I have a different local travel requirement in Hyderabad.',
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -919,7 +919,7 @@ export default function LocalCabServices() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for local cab travel in Hyderabad.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for local cab travel in Hyderabad.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -962,7 +962,7 @@ export default function LocalCabServices() {
         <div className="container-x">
           <Reveal>
             <SectionHeading
-              label="Why Choose SM Cabs & Tours"
+              label="Why Choose SM Travels"
               title="Local Travel Enquiries Made Simple"
               intro="Tell us how your day is planned and we will help you enquire about a booking that fits it."
             />
@@ -1036,7 +1036,7 @@ export default function LocalCabServices() {
             <p className="section-label">Service Coverage</p>
             <h2 className="mt-3 display-title">Local Cab Services Across Hyderabad and Nearby Areas</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              SM Cabs &amp; Tours accepts local travel enquiries across Hyderabad and surrounding areas.
+              SM Travels accepts local travel enquiries across Hyderabad and surrounding areas.
               Share your pickup and drop locations to confirm whether your journey can be accommodated.
             </p>
             <p className="mt-3 text-[13px] leading-relaxed text-slate">
@@ -1083,7 +1083,7 @@ export default function LocalCabServices() {
               Have a different question about a local booking? Send it to us on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about local cab services in Hyderabad.')}
+              href={waLink('Hello SM Travels, I have a question about local cab services in Hyderabad.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -1135,7 +1135,7 @@ export default function LocalCabServices() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               From short city rides to hourly rentals, full-day travel and corporate transportation,
-              connect with SM Cabs &amp; Tours for your local cab enquiries.
+              connect with SM Travels for your local cab enquiries.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -1145,7 +1145,7 @@ export default function LocalCabServices() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about a local cab booking in Hyderabad.',
+                  'Hello SM Travels, I would like to chat about a local cab booking in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

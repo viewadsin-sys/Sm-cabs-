@@ -101,7 +101,7 @@ const serviceCards = [
 
 const faqs = [
   {
-    q: 'How can I contact SM Cabs & Tours?',
+    q: 'How can I contact SM Travels?',
     a: 'You can send an enquiry on WhatsApp or call +91 80082 38450. Both options connect you directly with our team.',
   },
   {
@@ -189,7 +189,7 @@ function ContactForm() {
     }
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to send a travel enquiry.',
+      'Hello SM Travels, I would like to send a travel enquiry.',
       `Full name: ${form.name}`,
       `Mobile number: ${form.mobile}`,
       form.email && `Email address: ${form.email}`,
@@ -428,7 +428,7 @@ export default function ContactUs() {
     {
       title: 'WhatsApp Us',
       icon: MessageCircle,
-      text: 'Chat with SM Cabs & Tours',
+      text: 'Chat with SM Travels',
       sub: 'Connect directly for booking and travel enquiries.',
       action: {
         label: 'Chat on WhatsApp',
@@ -494,7 +494,7 @@ export default function ContactUs() {
               className="animate-fade-up mt-4 font-display text-[34px] font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[52px]"
               style={{ animationDelay: '130ms' }}
             >
-              Contact SM Cabs &amp; Tours
+              Contact SM Travels
             </h1>
 
             <div
@@ -514,7 +514,7 @@ export default function ContactUs() {
               style={{ animationDelay: '280ms' }}
             >
               Whether you need a local cab, an outstation trip, airport transportation, a pilgrimage
-              journey, a holiday package or corporate cab services, SM Cabs &amp; Tours is here to help with
+              journey, a holiday package or corporate cab services, SM Travels is here to help with
               your travel enquiries.
             </p>
 
@@ -524,7 +524,7 @@ export default function ContactUs() {
             >
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to enquire about a cab booking or travel plan.',
+                  'Hello SM Travels, I would like to enquire about a cab booking or travel plan.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -680,7 +680,7 @@ export default function ContactUs() {
             </h2>
             <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-white/80 sm:text-base">
               Need employee transportation, office pickup and drop, staff travel or corporate guest
-              transportation? Contact SM Cabs &amp; Tours to discuss your company&apos;s requirements.
+              transportation? Contact SM Travels to discuss your company&apos;s requirements.
             </p>
 
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
@@ -690,7 +690,7 @@ export default function ContactUs() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to discuss corporate cab services for our company.',
+                  'Hello SM Travels, I would like to discuss corporate cab services for our company.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -806,7 +806,7 @@ export default function ContactUs() {
               Have a different question? Send it to our team on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about a cab booking.')}
+              href={waLink('Hello SM Travels, I have a question about a cab booking.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -876,14 +876,14 @@ export default function ContactUs() {
               Your Journey Starts with a Conversation
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Share your travel plans with SM Cabs &amp; Tours. We are ready to receive your cab booking and
+              Share your travel plans with SM Travels. We are ready to receive your cab booking and
               tour enquiries.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to share my travel plan and start an enquiry.',
+                  'Hello SM Travels, I would like to share my travel plan and start an enquiry.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

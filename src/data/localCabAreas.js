@@ -3,7 +3,7 @@ const base = '/local-cab-services-hyderabad'
 const areaFaqs = (name) => [
   {
     q: `Do you provide local cab services in ${name}?`,
-    a: `SM Cabs & Tours accepts local cab enquiries in ${name} and nearby areas. Share your pickup and drop locations to confirm whether your journey can be accommodated.`,
+    a: `SM Travels accepts local cab enquiries in ${name} and nearby areas. Share your pickup and drop locations to confirm whether your journey can be accommodated.`,
   },
   {
     q: `Can I book a point-to-point cab in ${name}?`,
@@ -183,8 +183,8 @@ export const localCabAreas = areas.map((area) => ({
   path: `${base}/${area.slug}`,
   image: '/images/local-cab-hero-hyderabad-city.webp',
   imageAlt: 'White sedan cab on a Hyderabad city road at dusk with office towers behind',
-  title: `Local Cab Services in ${area.name} | SM Cabs & Tours`,
-  description: `Local cab services in ${area.name}, Hyderabad with SM Cabs & Tours. Enquire about point-to-point rides, hourly rentals and full-day cabs.`,
+  title: `Local Cab Services in ${area.name} | SM Travels`,
+  description: `Local cab services in ${area.name}, Hyderabad with SM Travels. Enquire about point-to-point rides, hourly rentals and full-day cabs.`,
   keywords: [
     `Local Cab Services in ${area.name}`,
     `Cab Service ${area.name}`,
@@ -197,7 +197,7 @@ export const localCabAreas = areas.map((area) => ({
     `Point to Point Cab ${area.name}`,
     `Car Rental ${area.name}`,
   ],
-  intro: `SM Cabs & Tours accepts local cab enquiries in ${area.name}. ${area.sentence}`,
+  intro: `SM Travels accepts local cab enquiries in ${area.name}. ${area.sentence}`,
   second: `Share your pickup location, drop location, travel date and preferred vehicle category. Our team will discuss the booking type, vehicle availability and applicable fare with you.`,
   faqs: areaFaqs(area.name),
 }))

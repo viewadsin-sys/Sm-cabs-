@@ -6,7 +6,7 @@ import { company, waLink, defaultEnquiry } from '../config/company.js'
 import { inr, startingFareNote, routeFares } from '../data/routeFares.js'
 
 const heroImage = '/images/destinations-hero-south-india.webp'
-const ctaImage = '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp'
+const ctaImage = '/images/sm-travels-hyderabad-outstation-cab.webp'
 
 const categories = [
   {
@@ -510,7 +510,7 @@ const faqs = [
     a: 'Yes. Share your preferred destinations, travel dates and itinerary to discuss multi-day travel arrangements.',
   },
   {
-    q: 'How can I book a cab with SM Cabs & Tours?',
+    q: 'How can I book a cab with SM Travels?',
     a: 'Send your pickup location, destination, travel date and passenger details through the enquiry form on this page or message us directly on WhatsApp.',
   },
 ]
@@ -629,7 +629,7 @@ function EnquiryForm() {
     }
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about a destination cab journey.',
+      'Hello SM Travels, I would like to enquire about a destination cab journey.',
       `Name: ${form.name}`,
       `Mobile number: ${form.mobile}`,
       `Starting location: ${form.from}`,
@@ -830,7 +830,7 @@ export default function Destinations() {
               className="animate-fade-up mt-4 font-display text-[34px] font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[58px]"
               style={{ animationDelay: '130ms' }}
             >
-              Discover Amazing Destinations With SM Cabs &amp; Tours
+              Discover Amazing Destinations With SM Travels
             </h1>
 
             <div
@@ -1078,7 +1078,7 @@ export default function Destinations() {
           <Reveal>
             <SectionHeading
               label="Travel With Us"
-              title="Why Travel With SM Cabs & Tours?"
+              title="Why Travel With SM Travels?"
               intro="Every journey starts with a clear conversation about where you want to go and how you want to travel."
             />
           </Reveal>
@@ -1111,7 +1111,7 @@ export default function Destinations() {
                 href="/about"
                 className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy"
               >
-                SM Cabs &amp; Tours
+                SM Travels
               </a>
               .
             </p>
@@ -1126,7 +1126,7 @@ export default function Destinations() {
             <p className="section-label">Destination Enquiry</p>
             <h2 className="mt-3 display-title">Planning Your Next Journey?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Tell us where you want to travel. Contact SM Cabs &amp; Tours to enquire about your
+              Tell us where you want to travel. Contact SM Travels to enquire about your
               destination and cab requirements.
             </p>
 
@@ -1164,7 +1164,7 @@ export default function Destinations() {
               Have a different question about a place? Send it to us on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about a destination.')}
+              href={waLink('Hello SM Travels, I have a question about a destination.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -1214,7 +1214,7 @@ export default function Destinations() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Explore new places, visit your favourite temples and create memorable travel experiences
-              with SM Cabs &amp; Tours.
+              with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

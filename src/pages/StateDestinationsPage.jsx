@@ -185,7 +185,7 @@ function StateEnquiryForm({ state }) {
     }
 
     const lines = [
-      `Hello SM Cabs & Tours,\n\nI would like to enquire about a ${state.name} trip from Hyderabad.`,
+      `Hello SM Travels,\n\nI would like to enquire about a ${state.name} trip from Hyderabad.`,
       '',
       `Name: ${form.name}`,
       `Mobile: ${form.mobile}`,
@@ -203,7 +203,7 @@ function StateEnquiryForm({ state }) {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -371,7 +371,7 @@ function StateEnquiryForm({ state }) {
 
 export default function StateDestinationsPage({ state }) {
   const whatsappNow = waLink(
-    `Hello SM Cabs & Tours, I would like to enquire about a trip to ${state.name} from Hyderabad.`,
+    `Hello SM Travels, I would like to enquire about a trip to ${state.name} from Hyderabad.`,
   )
 
   const relatedStates = stateDirectory.map((item) => ({
@@ -432,7 +432,7 @@ export default function StateDestinationsPage({ state }) {
               className="animate-fade-up mt-4 font-display text-[32px] font-extrabold leading-[1.08] tracking-tight text-white sm:text-[44px] lg:text-[52px]"
               style={{ animationDelay: '130ms' }}
             >
-              Explore {state.name} with SM Cabs &amp; Tours
+              Explore {state.name} with SM Travels
             </h1>
 
             <div
@@ -729,7 +729,7 @@ export default function StateDestinationsPage({ state }) {
                 </p>
                 <a
                   href={waLink(
-                    `Hello SM Cabs & Tours, I would like to enquire about vehicles for a trip to ${state.name} from Hyderabad.`,
+                    `Hello SM Travels, I would like to enquire about vehicles for a trip to ${state.name} from Hyderabad.`,
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -755,8 +755,7 @@ export default function StateDestinationsPage({ state }) {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your {state.name} Cab in Three Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -987,7 +986,7 @@ export default function StateDestinationsPage({ state }) {
               Ready to Explore {state.name}?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Choose your destination and contact SM Cabs &amp; Tours to plan your journey from
+              Choose your destination and contact SM Travels to plan your journey from
               Hyderabad.
             </p>
 

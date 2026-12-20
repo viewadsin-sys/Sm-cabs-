@@ -21,7 +21,7 @@ const aboutImage = '/images/warangal-hyderabad-highway-journey.webp'
 const ctaImage = '/images/warangal-fort-destination.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Warangal cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Warangal cab booking.',
 )
 
 const heroHighlights = [
@@ -56,7 +56,7 @@ const travelOptions = [
     alt: 'Historic stone gateway and fort remains at Warangal in Telangana',
     icon: Camera,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-day Warangal sightseeing trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a one-day Warangal sightseeing trip from Hyderabad.',
   },
   {
     title: 'Warangal Temple Visit',
@@ -65,7 +65,7 @@ const travelOptions = [
     alt: 'Carved stone pillars and temple tower of the Thousand Pillar Temple in Hanamkonda',
     icon: MapPin,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Warangal temple visit from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Warangal temple visit from Hyderabad.',
   },
   {
     title: 'Warangal Heritage Tour',
@@ -74,7 +74,7 @@ const travelOptions = [
     alt: 'Carved Kakatiya stone gateway at Warangal Fort',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Warangal heritage tour from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Warangal heritage tour from Hyderabad.',
   },
   {
     title: 'Hyderabad to Warangal Round Trip',
@@ -83,7 +83,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Warangal.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Warangal.',
   },
   {
     title: 'Family Sightseeing Trip',
@@ -92,7 +92,7 @@ const travelOptions = [
     alt: 'Family with luggage walking to a cab before an outstation trip',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a family sightseeing trip from Hyderabad to Warangal.',
+      'Hello SM Travels, I would like to enquire about a family sightseeing trip from Hyderabad to Warangal.',
   },
   {
     title: 'Customised Warangal Tour',
@@ -101,7 +101,7 @@ const travelOptions = [
     alt: 'Carved stone temple in the Warangal region of Telangana',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Warangal tour with additional stops.',
+      'Hello SM Travels, I would like to discuss a customised Warangal tour with additional stops.',
   },
 ]
 
@@ -313,7 +313,7 @@ const faqs = [
     a: `Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call ${company.phoneDisplay}.`,
   },
   {
-    q: 'How can I contact SM Cabs & Tours?',
+    q: 'How can I contact SM Travels?',
     a: `Call ${company.phoneDisplay} or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.`,
   },
 ]
@@ -350,7 +350,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Warangal cab trip.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Warangal cab trip.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -605,7 +605,7 @@ function WarangalEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -907,7 +907,7 @@ export default function HyderabadToWarangalCab() {
                 style={{ animationDelay: '260ms' }}
               >
                 Planning a trip from Hyderabad to Warangal? Explore the historic landmarks and
-                spiritual attractions of Warangal with SM Cabs &amp; Tours. Enquire about one-way
+                spiritual attractions of Warangal with SM Travels. Enquire about one-way
                 cabs, round trips, family travel and customised sightseeing journeys.
               </p>
 
@@ -917,7 +917,7 @@ export default function HyderabadToWarangalCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Warangal cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Warangal cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -994,7 +994,7 @@ export default function HyderabadToWarangalCab() {
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
             <p className="section-label">About Warangal</p>
-            <h2 className="mt-3 display-title">Explore Warangal with SM Cabs &amp; Tours</h2>
+            <h2 className="mt-3 display-title">Explore Warangal with SM Travels</h2>
 
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
@@ -1004,7 +1004,7 @@ export default function HyderabadToWarangalCab() {
                 darshan and family outings.
               </p>
               <p>
-                SM Cabs &amp; Tours accepts cab enquiries for this route. Share your pickup area, your
+                SM Travels accepts cab enquiries for this route. Share your pickup area, your
                 travel date and the number of passengers, and the team will reply with the travel
                 options. You can ask about a one-way trip, a round trip, or a sightseeing plan for the
                 day.
@@ -1152,7 +1152,7 @@ export default function HyderabadToWarangalCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a drop location in Warangal for a Hyderabad cab.',
+                'Hello SM Travels, I would like to enquire about a drop location in Warangal for a Hyderabad cab.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1220,7 +1220,7 @@ export default function HyderabadToWarangalCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{place.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about a visit to ${place.name} on a Warangal trip.`,
+                        `Hello SM Travels, I would like to enquire about a visit to ${place.name} on a Warangal trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1244,7 +1244,7 @@ export default function HyderabadToWarangalCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Warangal trip with sightseeing stops.',
+                'Hello SM Travels, I would like to enquire about a Warangal trip with sightseeing stops.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1291,7 +1291,7 @@ export default function HyderabadToWarangalCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Warangal trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Warangal trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1390,8 +1390,8 @@ export default function HyderabadToWarangalCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours for This Route?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels for This Route?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1423,7 +1423,7 @@ export default function HyderabadToWarangalCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A booking is confirmed only after SM Cabs &amp; Tours verifies and accepts the
+              A booking is confirmed only after SM Travels verifies and accepts the
               enquiry.
             </p>
           </Reveal>
@@ -1516,7 +1516,7 @@ export default function HyderabadToWarangalCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Warangal cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Warangal cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1555,7 +1555,7 @@ export default function HyderabadToWarangalCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1631,7 +1631,7 @@ export default function HyderabadToWarangalCab() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Discover Warangal's temples and historic landmarks with a journey planned around your
-              requirements. Enquire with SM Cabs &amp; Tours for suitable cab options.
+              requirements. Enquire with SM Travels for suitable cab options.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

@@ -23,7 +23,7 @@ const aboutImage = '/images/murudeshwara-coast-temple-town.webp'
 const ctaImage = '/images/murudeshwara-cab-hero-temple-shiva-statue.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Murudeshwara cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Murudeshwara cab trip.',
 )
 
 const heroHighlights = [
@@ -60,7 +60,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Murudeshwara.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Murudeshwara.',
   },
   {
     title: 'Round-Trip Cab',
@@ -69,7 +69,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Murudeshwara.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Murudeshwara.',
   },
   {
     title: 'Murudeshwara Temple Pilgrimage',
@@ -78,7 +78,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Murudeshwara temple pilgrimage trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Murudeshwara temple pilgrimage trip from Hyderabad.',
   },
   {
     title: 'Customised Coastal Sightseeing Trip',
@@ -87,7 +87,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised coastal sightseeing trip to Murudeshwara.',
+      'Hello SM Travels, I would like to discuss a customised coastal sightseeing trip to Murudeshwara.',
   },
 ]
 
@@ -145,7 +145,7 @@ const attractions = [
     note: 'Darshan timings, queue arrangements, sevas, offerings and festival schedules are managed by the temple authorities. Our team arranges the cab travel only and cannot confirm a darshan slot.',
     cta: 'Enquire About a Temple Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to the Murudeshwara Temple.',
+      'Hello SM Travels, I would like to enquire about a visit to the Murudeshwara Temple.',
   },
   {
     name: 'Giant Shiva Statue',
@@ -156,7 +156,7 @@ const attractions = [
     note: 'The statue stands in the temple area, and the viewing area is managed by the temple authorities. Please follow the notices on the ground.',
     cta: 'Ask About the Shiva Statue',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about seeing the giant Shiva statue at Murudeshwara.',
+      'Hello SM Travels, I would like to enquire about seeing the giant Shiva statue at Murudeshwara.',
   },
   {
     name: 'Raja Gopura',
@@ -167,7 +167,7 @@ const attractions = [
     note: 'The tower is part of the temple complex. Access to the temple structures is managed by the temple authorities, so please ask on the spot.',
     cta: 'Ask About the Raja Gopura',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about the Raja Gopura on a Murudeshwara trip.',
+      'Hello SM Travels, I would like to enquire about the Raja Gopura on a Murudeshwara trip.',
   },
   {
     name: 'Murudeshwara Beach',
@@ -178,7 +178,7 @@ const attractions = [
     note: 'The sea here is open water with rocks, and the waves can be strong. We do not arrange or promise any water activity, and the safety of the shore is the responsibility of the visitor and the local authorities.',
     cta: 'Add the Beach to My Trip',
     message:
-      'Hello SM Cabs & Tours, I would like to add Murudeshwara Beach to a Murudeshwara trip.',
+      'Hello SM Travels, I would like to add Murudeshwara Beach to a Murudeshwara trip.',
   },
 ]
 
@@ -191,7 +191,7 @@ const netrani = {
   note: 'We do not arrange boat transfers, diving, permits or any water activity, and we cannot promise them. Please verify the current operators, the access rules and the sea conditions yourself before you plan the excursion.',
   cta: 'Ask About Netrani Island',
   message:
-    'Hello SM Cabs & Tours, I would like to enquire about a Murudeshwara trip and the Netrani Island excursion separately.',
+    'Hello SM Travels, I would like to enquire about a Murudeshwara trip and the Netrani Island excursion separately.',
 }
 
 const vehicles = [
@@ -370,7 +370,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Murudeshwara cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Murudeshwara cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -619,7 +619,7 @@ function MurudeshwaraEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -910,7 +910,7 @@ export default function MurudeshwaraCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Discover the spiritual and coastal beauty of Murudeshwara with SM Cabs &amp; Tours.
+                Discover the spiritual and coastal beauty of Murudeshwara with SM Travels.
                 Enquire about a private cab for your temple visit and coastal sightseeing journey
                 from Hyderabad.
               </p>
@@ -921,7 +921,7 @@ export default function MurudeshwaraCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Murudeshwara cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Murudeshwara cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1209,7 +1209,7 @@ export default function MurudeshwaraCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Murudeshwara temple and coastal trip.',
+                'Hello SM Travels, I would like to enquire about a Murudeshwara temple and coastal trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1253,7 +1253,7 @@ export default function MurudeshwaraCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Murudeshwara cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Murudeshwara cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1400,7 +1400,7 @@ export default function MurudeshwaraCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Murudeshwara trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Murudeshwara trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1447,8 +1447,8 @@ export default function MurudeshwaraCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1480,8 +1480,7 @@ export default function MurudeshwaraCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1573,7 +1572,7 @@ export default function MurudeshwaraCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Murudeshwara cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Murudeshwara cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1612,7 +1611,7 @@ export default function MurudeshwaraCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1687,7 +1686,7 @@ export default function MurudeshwaraCab() {
               Planning Your Murudeshwara Trip?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Murudeshwara cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Murudeshwara cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

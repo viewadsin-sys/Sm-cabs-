@@ -13,7 +13,7 @@ import { company, waLink, defaultEnquiry } from '../config/company.js'
 import { destinationPaths, statePaths } from '../data/links.js'
 
 const heroImage = '/images/about-hero-indian-highway.webp'
-const ctaImage = '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp'
+const ctaImage = '/images/sm-travels-hyderabad-outstation-cab.webp'
 
 const services = [
   {
@@ -210,7 +210,7 @@ export default function About() {
               className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
               style={{ animationDelay: '60ms' }}
             >
-              About SM Cabs &amp; Tours
+              About SM Travels
             </p>
 
             <h1
@@ -229,7 +229,7 @@ export default function About() {
               className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
               style={{ animationDelay: '260ms' }}
             >
-              At SM Cabs &amp; Tours, we believe every journey begins with a good travel plan. From local cab
+              At SM Travels, we believe every journey begins with a good travel plan. From local cab
               services and outstation trips to airport transfers, pilgrimage tours and holiday packages, we
               help travellers plan journeys that matter.
             </p>
@@ -265,7 +265,7 @@ export default function About() {
 
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
-                SM Cabs &amp; Tours is a travel and cab booking service focused on helping individuals,
+                SM Travels is a travel and cab booking service focused on helping individuals,
                 families and groups plan journeys across Hyderabad, Telangana, Andhra Pradesh and other
                 popular destinations in South India.
               </p>
@@ -318,7 +318,7 @@ export default function About() {
             <SectionHeading
               label="What We Do"
               title="Travel Services Designed Around Your Journey"
-              intro="From everyday transportation to memorable holidays, explore travel options for different journey requirements with SM Cabs & Tours."
+              intro="From everyday transportation to memorable holidays, explore travel options for different journey requirements with SM Travels."
             />
           </Reveal>
 
@@ -348,7 +348,7 @@ export default function About() {
                     <p className="mt-2 flex-1 text-sm leading-relaxed text-slate">{service.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about ${service.title.toLowerCase()}.`,
+                        `Hello SM Travels, I would like to enquire about ${service.title.toLowerCase()}.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -412,7 +412,7 @@ export default function About() {
                   Becoming a Trusted Travel Partner.
                 </h2>
                 <p className="mt-5 text-[15px] leading-relaxed text-slate">
-                  Our vision is to build SM Cabs &amp; Tours into a trusted travel partner for individuals,
+                  Our vision is to build SM Travels into a trusted travel partner for individuals,
                   families and groups exploring destinations across South India.
                 </p>
                 <p className="mt-4 text-[15px] leading-relaxed text-slate">
@@ -430,7 +430,7 @@ export default function About() {
         <div className="container-x">
           <Reveal>
             <SectionHeading
-              label="The SM Cabs & Tours Difference"
+              label="The SM Travels Difference"
               title="Your Travel Plans Deserve the Right Attention"
               intro="Every journey is different. We focus on understanding your travel requirements so you can discuss suitable arrangements for your next trip."
             />
@@ -462,7 +462,7 @@ export default function About() {
             <SectionHeading
               label="Explore With Us"
               title="Discover Beautiful Destinations Across South India"
-              intro="From spiritual destinations and historical landmarks to scenic hill stations and relaxing holiday locations, explore places you can plan to visit with SM Cabs & Tours."
+              intro="From spiritual destinations and historical landmarks to scenic hill stations and relaxing holiday locations, explore places you can plan to visit with SM Travels."
             />
           </Reveal>
 
@@ -584,7 +584,7 @@ export default function About() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Whether it is a local journey, airport transfer, pilgrimage visit, outstation trip or holiday,
-              share your travel requirements with SM Cabs &amp; Tours.
+              share your travel requirements with SM Travels.
             </p>
             <p className="mt-3 text-[15px] leading-relaxed text-white/70 sm:text-base">
               Let&apos;s make your next journey easier to plan.

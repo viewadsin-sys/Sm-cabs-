@@ -1,6 +1,6 @@
-# SM Cabs & Tours website
+# SM Travels website
 
-A marketing site for SM Cabs & Tours, a cab and tour operator in Hyderabad. Every page is
+A marketing site for SM Travels, a cab and tour operator in Hyderabad. Every page is
 prerendered to static HTML, so it works without JavaScript and is easy for search engines to read.
 
 Live site: https://smtravels.org (also reachable at https://sm-tours-and-cabs-26eso7.freebuff.site)

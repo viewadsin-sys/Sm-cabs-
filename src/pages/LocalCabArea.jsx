@@ -142,7 +142,7 @@ export default function LocalCabArea({ area }) {
             >
               <a
                 href={waLink(
-                  `Hello SM Cabs and Tours, I would like to book a local cab in ${area.name}, Hyderabad.`,
+                  `Hello SM Travels, I would like to book a local cab in ${area.name}, Hyderabad.`,
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -204,7 +204,7 @@ export default function LocalCabArea({ area }) {
 
             <a
               href={waLink(
-                `Hello SM Cabs and Tours, I would like to enquire about a local cab in ${area.name}.`,
+                `Hello SM Travels, I would like to enquire about a local cab in ${area.name}.`,
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -262,7 +262,7 @@ export default function LocalCabArea({ area }) {
                   <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{item.text}</p>
                   <a
                     href={waLink(
-                      `Hello SM Cabs and Tours, I would like to enquire about ${item.title.toLowerCase()} in ${area.name}, Hyderabad.`,
+                      `Hello SM Travels, I would like to enquire about ${item.title.toLowerCase()} in ${area.name}, Hyderabad.`,
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -393,7 +393,7 @@ export default function LocalCabArea({ area }) {
             </p>
             <a
               href={waLink(
-                `Hello SM Cabs and Tours, I have a question about local cab services in ${area.name}.`,
+                `Hello SM Travels, I have a question about local cab services in ${area.name}.`,
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -444,7 +444,7 @@ export default function LocalCabArea({ area }) {
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  `Hello SM Cabs and Tours, I would like to book a local cab in ${area.name}, Hyderabad.`,
+                  `Hello SM Travels, I would like to book a local cab in ${area.name}, Hyderabad.`,
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

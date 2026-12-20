@@ -20,7 +20,7 @@ const heroImage = '/images/yadagirigutta-cab-hero-yadadri-temple.webp'
 const ctaImage = '/images/lakshmi-narasimha-swamy-temple-yadadri.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Yadagirigutta cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Yadagirigutta cab booking.',
 )
 
 const heroHighlights = [
@@ -49,7 +49,7 @@ const bookingOptions = [
     alt: 'White cab travelling on an open highway towards a temple town',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Yadagirigutta.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Yadagirigutta.',
   },
   {
     title: 'Round-Trip Cab Service',
@@ -58,7 +58,7 @@ const bookingOptions = [
     alt: 'Cab on a highway with green fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Yadagirigutta.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Yadagirigutta.',
   },
   {
     title: 'Family Pilgrimage Travel',
@@ -67,7 +67,7 @@ const bookingOptions = [
     alt: 'Indian family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family pilgrimage cab from Hyderabad to Yadagirigutta.',
+      'Hello SM Travels, I would like to enquire about a family pilgrimage cab from Hyderabad to Yadagirigutta.',
   },
   {
     title: 'Group Travel',
@@ -76,7 +76,7 @@ const bookingOptions = [
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
     icon: Building2,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about group travel from Hyderabad to Yadagirigutta.',
+      'Hello SM Travels, I would like to enquire about group travel from Hyderabad to Yadagirigutta.',
   },
   {
     title: 'Custom Temple Trip',
@@ -85,7 +85,7 @@ const bookingOptions = [
     alt: 'Cab on a long road passing through green countryside on a multi-stop journey',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to discuss a customised Hyderabad to Yadagirigutta temple trip.',
+      'Hello SM Travels, I would like to discuss a customised Hyderabad to Yadagirigutta temple trip.',
   },
 ]
 
@@ -220,7 +220,7 @@ const steps = [
 const faqs = [
   {
     q: 'How can I book a cab from Hyderabad to Yadagirigutta?',
-    a: 'You can submit your journey details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss cab options.',
+    a: 'You can submit your journey details through the enquiry form or contact SM Travels on WhatsApp to discuss cab options.',
   },
   {
     q: 'Is Yadagirigutta also called Yadadri?',
@@ -281,7 +281,7 @@ const relatedDestinations = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Yadagirigutta cab.'
+  'Hello SM Travels, I would like to enquire about a Hyderabad to Yadagirigutta cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -746,7 +746,7 @@ export default function YadagiriguttaCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Pilgrimage Cab Services
+                SM Travels – Pilgrimage Cab Services
               </p>
 
               <h1
@@ -765,7 +765,7 @@ export default function YadagiriguttaCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a pilgrimage to Yadagirigutta from Hyderabad? SM Cabs &amp; Tours helps you
+                Planning a pilgrimage to Yadagirigutta from Hyderabad? SM Travels helps you
                 enquire about suitable cab options for your Yadadri temple visit. Whether you are
                 travelling with family, friends or a group, share your travel requirements and discuss
                 one-way or round-trip arrangements with our team.
@@ -777,7 +777,7 @@ export default function YadagiriguttaCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to book a Hyderabad to Yadagirigutta cab.',
+                    'Hello SM Travels, I would like to book a Hyderabad to Yadagirigutta cab.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1026,7 +1026,7 @@ export default function YadagiriguttaCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Yadagirigutta cab trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Yadagirigutta cab trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1080,7 +1080,7 @@ export default function YadagiriguttaCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Yadagirigutta trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Yadagirigutta trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1122,9 +1122,9 @@ export default function YadagiriguttaCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">
-              Why Enquire with SM Cabs &amp; Tours for Your Yadadri Journey?
+              Why Enquire with SM Travels for Your Yadadri Journey?
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
@@ -1253,7 +1253,7 @@ export default function YadagiriguttaCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Yadagirigutta cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Yadagirigutta cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1292,7 +1292,7 @@ export default function YadagiriguttaCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Explore More Pilgrimage Cab Services from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more temple journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more temple journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1367,7 +1367,7 @@ export default function YadagiriguttaCab() {
               Planning Your Yadadri Temple Visit from Hyderabad?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Make your pilgrimage travel planning easier with SM Cabs &amp; Tours. Share your journey
+              Make your pilgrimage travel planning easier with SM Travels. Share your journey
               details and enquire about suitable cab options for your Yadagirigutta visit.
             </p>
 

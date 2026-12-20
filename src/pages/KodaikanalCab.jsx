@@ -25,7 +25,7 @@ const heroImage = '/images/kodaikanal-cab-hero-lake-hills.webp'
 const ctaImage = '/images/kodaikanal-lake.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Kodaikanal cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Kodaikanal cab booking.',
 )
 
 const heroHighlights = [
@@ -54,7 +54,7 @@ const bookingOptions = [
     alt: 'White cab travelling on an open highway towards a hill station',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Kodaikanal.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Kodaikanal.',
   },
   {
     title: 'Round-Trip Cab Service',
@@ -63,7 +63,7 @@ const bookingOptions = [
     alt: 'Cab on a highway with green fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Kodaikanal.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Kodaikanal.',
   },
   {
     title: 'Family Holiday Cab',
@@ -72,7 +72,7 @@ const bookingOptions = [
     alt: 'Family with luggage walking towards a cab before a holiday journey',
     icon: Sun,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family holiday cab from Hyderabad to Kodaikanal.',
+      'Hello SM Travels, I would like to enquire about a family holiday cab from Hyderabad to Kodaikanal.',
   },
   {
     title: 'Group Travel Cab',
@@ -81,7 +81,7 @@ const bookingOptions = [
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about group travel from Hyderabad to Kodaikanal.',
+      'Hello SM Travels, I would like to enquire about group travel from Hyderabad to Kodaikanal.',
   },
   {
     title: 'Customized Kodaikanal Sightseeing Trip',
@@ -90,7 +90,7 @@ const bookingOptions = [
     alt: 'Cab on a long road passing through green countryside on a multi-stop journey',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to discuss a customized sightseeing trip from Hyderabad to Kodaikanal.',
+      'Hello SM Travels, I would like to discuss a customized sightseeing trip from Hyderabad to Kodaikanal.',
   },
 ]
 
@@ -419,7 +419,7 @@ const relatedDestinations = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Kodaikanal cab.'
+  'Hello SM Travels, I would like to enquire about a Hyderabad to Kodaikanal cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -879,7 +879,7 @@ export default function KodaikanalCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Outstation Cab Services
+                SM Travels – Outstation Cab Services
               </p>
 
               <h1
@@ -898,7 +898,7 @@ export default function KodaikanalCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Discover the scenic beauty of Kodaikanal with SM Cabs &amp; Tours. Enquire about
+                Discover the scenic beauty of Kodaikanal with SM Travels. Enquire about
                 outstation cab options for family holidays, nature trips, sightseeing and customized
                 travel plans from Hyderabad.
               </p>
@@ -909,7 +909,7 @@ export default function KodaikanalCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to plan a Hyderabad to Kodaikanal cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Kodaikanal cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1163,7 +1163,7 @@ export default function KodaikanalCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Kodaikanal cab trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Kodaikanal cab trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1279,7 +1279,7 @@ export default function KodaikanalCab() {
               </p>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to discuss a Kodaikanal trip plan from Hyderabad.',
+                  'Hello SM Travels, I would like to discuss a Kodaikanal trip plan from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1324,7 +1324,7 @@ export default function KodaikanalCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kodaikanal trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kodaikanal trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1366,9 +1366,9 @@ export default function KodaikanalCab() {
       <section id="why-us" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">
-              Why Choose SM Cabs &amp; Tours for Your Kodaikanal Journey?
+              Why Choose SM Travels for Your Kodaikanal Journey?
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
@@ -1495,7 +1495,7 @@ export default function KodaikanalCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Kodaikanal cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Kodaikanal cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1534,7 +1534,7 @@ export default function KodaikanalCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1609,7 +1609,7 @@ export default function KodaikanalCab() {
               Planning Your Kodaikanal Holiday from Hyderabad?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Contact SM Cabs &amp; Tours to enquire about outstation cab options for your Kodaikanal
+              Contact SM Travels to enquire about outstation cab options for your Kodaikanal
               journey.
             </p>
 

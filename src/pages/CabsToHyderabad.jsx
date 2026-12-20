@@ -87,7 +87,7 @@ const faqs = [
 ]
 
 const enquiry =
-  'Hello SM Cabs and Tours, I would like to enquire about a cab to Hyderabad.'
+  'Hello SM Travels, I would like to enquire about a cab to Hyderabad.'
 
 export default function CabsToHyderabad() {
   return (
@@ -296,7 +296,7 @@ export default function CabsToHyderabad() {
               Have a different question about a return journey? Send it to us on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about a cab to Hyderabad.')}
+              href={waLink('Hello SM Travels, I have a question about a cab to Hyderabad.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"

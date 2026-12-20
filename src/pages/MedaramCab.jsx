@@ -22,7 +22,7 @@ const aboutImage = '/images/medaram-shrine-forest-altar.webp'
 const ctaImage = '/images/medaram-cab-hero-jatara-shrine-ground.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Medaram cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Medaram cab trip.',
 )
 
 const heroHighlights = [
@@ -52,7 +52,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Medaram.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Medaram.',
   },
   {
     title: 'Round-Trip Cab',
@@ -61,7 +61,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Medaram.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Medaram.',
   },
   {
     title: 'Medaram Pilgrimage Trip',
@@ -70,7 +70,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Medaram pilgrimage trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Medaram pilgrimage trip from Hyderabad.',
   },
   {
     title: 'Medaram Jatara Travel Enquiry',
@@ -79,7 +79,7 @@ const travelOptions = [
     alt: 'Red earth track between tall trees near the Medaram pilgrimage ground',
     icon: CalendarDays,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about travel to Medaram during the Jatara period.',
+      'Hello SM Travels, I would like to enquire about travel to Medaram during the Jatara period.',
   },
 ]
 
@@ -137,7 +137,7 @@ const attractions = [
     note: 'Rituals, offerings, darshan arrangements and event facilities are managed by the temple and district authorities. Our team arranges the cab travel only.',
     cta: 'Enquire About a Shrine Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to the Sammakka Saralamma shrine at Medaram.',
+      'Hello SM Travels, I would like to enquire about a visit to the Sammakka Saralamma shrine at Medaram.',
   },
   {
     name: 'Jampanna Vagu',
@@ -148,7 +148,7 @@ const attractions = [
     note: 'The water level and the access to the stream change with the season and with the crowd. Please follow local advice and the barriers on the ground.',
     cta: 'Ask About Jampanna Vagu',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about Jampanna Vagu on a Medaram trip.',
+      'Hello SM Travels, I would like to enquire about Jampanna Vagu on a Medaram trip.',
   },
   {
     name: 'Medaram Jatara Grounds',
@@ -159,7 +159,7 @@ const attractions = [
     note: 'The grounds, the temporary facilities and the vehicle access are set up for the Jatara period only. Do not expect festival facilities on a regular day.',
     cta: 'Ask About Jatara Travel',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about travel to the Medaram Jatara grounds.',
+      'Hello SM Travels, I would like to enquire about travel to the Medaram Jatara grounds.',
   },
 ]
 
@@ -339,7 +339,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Medaram cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Medaram cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -579,7 +579,7 @@ function MedaramEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -869,7 +869,7 @@ export default function MedaramCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Plan your journey from Hyderabad to Medaram with SM Cabs &amp; Tours. Enquire about a
+                Plan your journey from Hyderabad to Medaram with SM Travels. Enquire about a
                 private cab for your pilgrimage to the sacred Sammakka Saralamma shrine.
               </p>
 
@@ -879,7 +879,7 @@ export default function MedaramCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Medaram cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Medaram cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1136,7 +1136,7 @@ export default function MedaramCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Medaram trip with a stop at Jampanna Vagu.',
+                'Hello SM Travels, I would like to enquire about a Medaram trip with a stop at Jampanna Vagu.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1182,7 +1182,7 @@ export default function MedaramCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Medaram cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Medaram cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1329,7 +1329,7 @@ export default function MedaramCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Medaram trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Medaram trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1376,8 +1376,8 @@ export default function MedaramCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1409,8 +1409,7 @@ export default function MedaramCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1506,7 +1505,7 @@ export default function MedaramCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Medaram cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Medaram cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1545,7 +1544,7 @@ export default function MedaramCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1620,7 +1619,7 @@ export default function MedaramCab() {
               Planning Your Medaram Pilgrimage?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Medaram cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Medaram cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

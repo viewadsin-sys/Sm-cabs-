@@ -46,7 +46,7 @@ const services = [
     image: '/images/employee-pickup-drop-office.webp',
     alt: 'Employees with laptops walking towards a cab outside an office',
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about employee pickup and drop transportation for our company.',
+      'Hello SM Travels, I would like to enquire about employee pickup and drop transportation for our company.',
     icon: Users,
   },
   {
@@ -55,7 +55,7 @@ const services = [
     image: '/images/point-to-point-city-cab.webp',
     alt: 'Cab on a city road during a daily office commute',
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about daily office transportation for our company.',
+      'Hello SM Travels, I would like to enquire about daily office transportation for our company.',
     icon: CalendarClock,
   },
   {
@@ -64,7 +64,7 @@ const services = [
     image: '/images/corporate-office-campus-cab.webp',
     alt: 'White cab waiting in front of a modern glass office campus',
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about transportation for our IT company in Hyderabad.',
+      'Hello SM Travels, I would like to enquire about transportation for our IT company in Hyderabad.',
     icon: Building2,
   },
   {
@@ -73,7 +73,7 @@ const services = [
     image: '/images/corporate-guest-travel.webp',
     alt: 'Business traveller walking towards an office entrance with a cab nearby',
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about transportation for corporate guests visiting Hyderabad.',
+      'Hello SM Travels, I would like to enquire about transportation for corporate guests visiting Hyderabad.',
     icon: Sparkles,
   },
   {
@@ -82,7 +82,7 @@ const services = [
     image: '/images/business-meeting-travel-cab.webp',
     alt: 'Two professionals with laptops beside a white SUV outside an office',
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about cab arrangements for business meeting travel.',
+      'Hello SM Travels, I would like to enquire about cab arrangements for business meeting travel.',
     icon: ClipboardList,
   },
   {
@@ -91,7 +91,7 @@ const services = [
     image: '/images/corporate-cab-business-travel.webp',
     alt: 'Business traveller with a laptop bag near a premium cab',
     message:
-      'Hello SM Cabs and Tours, I would like to discuss a customized corporate transportation requirement.',
+      'Hello SM Travels, I would like to discuss a customized corporate transportation requirement.',
     icon: ShieldCheck,
   },
 ]
@@ -216,7 +216,7 @@ const steps = [
   },
   {
     title: 'Confirm the Details',
-    text: 'Finalize the arrangement directly with SM Cabs & Tours.',
+    text: 'Finalize the arrangement directly with SM Travels.',
   },
 ]
 
@@ -227,7 +227,7 @@ const faqs = [
   },
   {
     q: 'Do you provide employee pickup and drop transportation?',
-    a: 'SM Cabs & Tours accepts enquiries for employee pickup and drop travel. Share your office location, staff locations and timings so our team can discuss the requirement.',
+    a: 'SM Travels accepts enquiries for employee pickup and drop travel. Share your office location, staff locations and timings so our team can discuss the requirement.',
   },
   {
     q: 'Can I enquire about monthly corporate cab arrangements?',
@@ -258,7 +258,7 @@ const faqs = [
     a: 'Fares depend on the route, duration, vehicle category and travel pattern. Share your details on WhatsApp to receive the applicable fare for your requirement.',
   },
   {
-    q: 'How do we book corporate cab services with SM Cabs & Tours?',
+    q: 'How do we book corporate cab services with SM Travels?',
     a: 'Send your company details and requirement on WhatsApp. Discuss availability and fares with our team, then confirm the arrangement after receiving the details.',
   },
 ]
@@ -305,7 +305,7 @@ function CorporateForm() {
     }
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about corporate cab services in Hyderabad.',
+      'Hello SM Travels, I would like to enquire about corporate cab services in Hyderabad.',
       `Company name: ${form.company}`,
       `Contact person: ${form.contact}`,
       `Mobile number: ${form.mobile}`,
@@ -509,7 +509,7 @@ export default function CorporateCabs() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Simplify your company&apos;s transportation requirements with SM Cabs &amp; Tours. Enquire
+                Simplify your company&apos;s transportation requirements with SM Travels. Enquire
                 about employee pickup and drop, office transportation, staff travel and corporate cab
                 arrangements in Hyderabad.
               </p>
@@ -520,7 +520,7 @@ export default function CorporateCabs() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to request a corporate cab enquiry for our company in Hyderabad.',
+                    'Hello SM Travels, I would like to request a corporate cab enquiry for our company in Hyderabad.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -531,7 +531,7 @@ export default function CorporateCabs() {
                 </a>
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to discuss corporate cab services in Hyderabad.',
+                    'Hello SM Travels, I would like to discuss corporate cab services in Hyderabad.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -590,7 +590,7 @@ export default function CorporateCabs() {
             <p className="section-label">About Our Corporate Services</p>
             <h2 className="mt-3 display-title">Reliable Transportation for Your Company</h2>
             <p className="mt-5 text-[15px] leading-relaxed text-slate sm:text-base">
-              SM Cabs &amp; Tours accepts transportation enquiries from companies, IT firms, startups and
+              SM Travels accepts transportation enquiries from companies, IT firms, startups and
               offices in Hyderabad. Our team discusses your requirement and suggests suitable vehicle
               categories for the travel involved.
             </p>
@@ -617,7 +617,7 @@ export default function CorporateCabs() {
 
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I would like to discuss corporate transportation for our company in Hyderabad.',
+                'Hello SM Travels, I would like to discuss corporate transportation for our company in Hyderabad.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -768,7 +768,7 @@ export default function CorporateCabs() {
                     <p className="mt-2 flex-1 text-[13.5px] leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for our corporate transportation requirement in Hyderabad.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for our corporate transportation requirement in Hyderabad.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -792,7 +792,7 @@ export default function CorporateCabs() {
                 </p>
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, please help us choose vehicle categories for our corporate transportation requirement.',
+                    'Hello SM Travels, please help us choose vehicle categories for our corporate transportation requirement.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -858,7 +858,7 @@ export default function CorporateCabs() {
       <section id="why-us" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
         <div className="container-x grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <Reveal>
-            <p className="section-label">Why SM Cabs &amp; Tours</p>
+            <p className="section-label">Why SM Travels</p>
             <h2 className="mt-3 display-title">A Simple Process for Company Travel</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate">
               Speak directly with our team about your office transportation. Share your requirement and we
@@ -937,7 +937,7 @@ export default function CorporateCabs() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I would like to share our company transportation requirement.',
+                'Hello SM Travels, I would like to share our company transportation requirement.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -965,7 +965,7 @@ export default function CorporateCabs() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about corporate cab services in Hyderabad.',
+                'Hello SM Travels, I have a question about corporate cab services in Hyderabad.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -985,7 +985,7 @@ export default function CorporateCabs() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to discuss a corporate transportation requirement.',
+                  'Hello SM Travels, I would like to discuss a corporate transportation requirement.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1035,7 +1035,7 @@ export default function CorporateCabs() {
           <Reveal className="max-w-2xl">
             <p className="section-label">Let&apos;s Talk Transportation</p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
-              Plan Corporate Travel with SM Cabs &amp; Tours
+              Plan Corporate Travel with SM Travels
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Tell us about your company and the transportation you need. Our team will discuss the suitable
@@ -1045,7 +1045,7 @@ export default function CorporateCabs() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to request a corporate cab enquiry for our company in Hyderabad.',
+                  'Hello SM Travels, I would like to request a corporate cab enquiry for our company in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

@@ -23,7 +23,7 @@ const aboutImage = '/images/hampi-heritage-landscape-boulders.webp'
 const ctaImage = '/images/hampi-ruins-sunrise-pavilions.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Hampi cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Hampi cab trip.',
 )
 
 const heroHighlights = [
@@ -65,7 +65,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Hampi.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Hampi.',
   },
   {
     title: 'Round-Trip Cab',
@@ -74,7 +74,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Hampi.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Hampi.',
   },
   {
     title: 'Hampi Heritage Tour',
@@ -83,7 +83,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Landmark,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Hampi heritage tour from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Hampi heritage tour from Hyderabad.',
   },
   {
     title: 'Customised Hampi Sightseeing Trip',
@@ -92,7 +92,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Hampi sightseeing trip from Hyderabad.',
+      'Hello SM Travels, I would like to discuss a customised Hampi sightseeing trip from Hyderabad.',
   },
 ]
 
@@ -150,7 +150,7 @@ const attractions = [
     note: 'The temple is an active place of worship. Darshan timings, rituals and offerings are managed by the temple authorities, so please confirm those details with them.',
     cta: 'Enquire About Virupaksha Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to Virupaksha Temple in Hampi.',
+      'Hello SM Travels, I would like to enquire about a visit to Virupaksha Temple in Hampi.',
   },
   {
     name: 'Vittala Temple',
@@ -161,7 +161,7 @@ const attractions = [
     note: 'The monuments are protected by the Archaeological Survey of India. Please do not strike the musical pillars or touch the carvings. They are fragile, and the pillars are not for testing sound.',
     cta: 'Ask About Vittala Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to include Vittala Temple in a Hampi trip.',
+      'Hello SM Travels, I would like to include Vittala Temple in a Hampi trip.',
   },
   {
     name: 'Stone Chariot',
@@ -172,7 +172,7 @@ const attractions = [
     note: 'The chariot is an ASI-protected monument. Please look from the marked area and do not climb on the structure or the wheels.',
     cta: 'Plan a Stone Chariot Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to see the Stone Chariot on a Hampi trip.',
+      'Hello SM Travels, I would like to see the Stone Chariot on a Hampi trip.',
   },
   {
     name: 'Hampi Bazaar',
@@ -182,7 +182,7 @@ const attractions = [
     alt: 'Long stone-paved Hampi Bazaar street with ruined pavilion columns on both sides and boulder hills at the end',
     note: 'The bazaar is part of the heritage area and sits inside the village. Please respect the residents, the temple and the monuments while you walk through it.',
     cta: 'Add Hampi Bazaar',
-    message: 'Hello SM Cabs & Tours, I would like to walk through Hampi Bazaar on a Hampi trip.',
+    message: 'Hello SM Travels, I would like to walk through Hampi Bazaar on a Hampi trip.',
   },
   {
     name: 'Hemakuta Hill',
@@ -193,7 +193,7 @@ const attractions = [
     note: 'We do not promise sunrise or sunset access to the hill. Opening arrangements and access can change, so please check the current conditions on the day of your visit.',
     cta: 'Ask About Hemakuta Hill',
     message:
-      'Hello SM Cabs & Tours, I would like to include Hemakuta Hill in a Hampi trip.',
+      'Hello SM Travels, I would like to include Hemakuta Hill in a Hampi trip.',
   },
   {
     name: 'Lotus Mahal',
@@ -203,7 +203,7 @@ const attractions = [
     alt: 'Two-storey stone pavilion with lotus petal arches and a domed roof at Lotus Mahal in Hampi',
     note: 'Lotus Mahal is an ASI-protected monument. Entry arrangements and any restoration work are handled by the authorities, so please check the current position before the visit.',
     cta: 'Add Lotus Mahal',
-    message: 'Hello SM Cabs & Tours, I would like to include Lotus Mahal in a Hampi trip.',
+    message: 'Hello SM Travels, I would like to include Lotus Mahal in a Hampi trip.',
   },
   {
     name: 'Elephant Stables',
@@ -214,7 +214,7 @@ const attractions = [
     note: 'The stables are a protected monument, and the chambers are not in use. Please do not enter closed areas or climb on the structure.',
     cta: 'Ask About the Elephant Stables',
     message:
-      'Hello SM Cabs & Tours, I would like to include the Elephant Stables in a Hampi trip.',
+      'Hello SM Travels, I would like to include the Elephant Stables in a Hampi trip.',
   },
   {
     name: "Queen's Bath",
@@ -224,7 +224,7 @@ const attractions = [
     alt: 'Ornate stone pavilion with arched corridors around a large sunken pool at the Queens Bath in Hampi',
     note: 'This is a protected monument. Please stay on the visitor paths and do not enter the pool area.',
     cta: "Add Queen's Bath",
-    message: "Hello SM Cabs & Tours, I would like to include Queen's Bath in a Hampi trip.",
+    message: "Hello SM Travels, I would like to include Queen's Bath in a Hampi trip.",
   },
   {
     name: 'Matanga Hill',
@@ -234,7 +234,7 @@ const attractions = [
     alt: 'View from Matanga Hill over the Tungabhadra river, palm groves and temple towers at Hampi',
     note: 'Access involves walking on uneven rock. Please check the current access and safety conditions on the day. We do not arrange or promise a guided trek.',
     cta: 'Ask About Matanga Hill',
-    message: 'Hello SM Cabs & Tours, I would like to include Matanga Hill in a Hampi trip.',
+    message: 'Hello SM Travels, I would like to include Matanga Hill in a Hampi trip.',
   },
   {
     name: 'Achyutaraya Temple',
@@ -245,7 +245,7 @@ const attractions = [
     note: 'The temple is a protected monument and is not in active worship. Please keep to the paths and do not climb on the ruins.',
     cta: 'Add Achyutaraya Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to include Achyutaraya Temple in a Hampi trip.',
+      'Hello SM Travels, I would like to include Achyutaraya Temple in a Hampi trip.',
   },
 ]
 
@@ -425,7 +425,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Hampi cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Hampi cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -674,7 +674,7 @@ function HampiEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -965,7 +965,7 @@ export default function HampiCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Discover the remarkable heritage of the Vijayanagara Empire with SM Cabs &amp; Tours.
+                Discover the remarkable heritage of the Vijayanagara Empire with SM Travels.
                 Plan your journey from Hyderabad to Hampi and explore its ancient temples, monuments
                 and historic landscapes.
               </p>
@@ -976,7 +976,7 @@ export default function HampiCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Hampi cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Hampi cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1226,7 +1226,7 @@ export default function HampiCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Hampi heritage sightseeing trip.',
+                'Hello SM Travels, I would like to enquire about a Hampi heritage sightseeing trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1270,7 +1270,7 @@ export default function HampiCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Hampi cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Hampi cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1417,7 +1417,7 @@ export default function HampiCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Hampi trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Hampi trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1464,8 +1464,8 @@ export default function HampiCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1497,8 +1497,7 @@ export default function HampiCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1590,7 +1589,7 @@ export default function HampiCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Hampi cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Hampi cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1629,7 +1628,7 @@ export default function HampiCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1704,7 +1703,7 @@ export default function HampiCab() {
               Planning Your Hampi Heritage Trip?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Hampi cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Hampi cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

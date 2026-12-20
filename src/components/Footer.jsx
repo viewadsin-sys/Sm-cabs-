@@ -34,13 +34,13 @@ export default function Footer() {
                 <circle cx="42" cy="44" r="4" fill="#FFFFFF" />
               </svg>
             </span>
-            <span className="font-display text-base font-extrabold">SM Cabs &amp; Tours</span>
+            <span className="font-display text-base font-extrabold">SM Travels</span>
           </div>
           <p className="mt-2 text-[12px] font-semibold uppercase tracking-[0.14em] text-orange">
             Your Journey, Our Responsibility.
           </p>
           <p className="mt-4 text-sm leading-relaxed text-white/70">
-            SM Cabs &amp; Tours helps travellers enquire about local cabs, outstation trips, airport
+            SM Travels helps travellers enquire about local cabs, outstation trips, airport
             transfers, pilgrimage tours and holiday packages across Hyderabad and popular destinations in
             South India.
           </p>
@@ -114,7 +114,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col gap-3 py-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-white/55">© 2026 SM Cabs &amp; Tours. All Rights Reserved.</p>
+          <p className="text-white/55">© 2026 SM Travels. All Rights Reserved.</p>
           <p className="max-w-xl text-white/55">
             Travel arrangements, vehicle availability and fares are subject to confirmation at the time of
             booking.

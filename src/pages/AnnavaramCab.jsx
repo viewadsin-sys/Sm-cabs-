@@ -20,7 +20,7 @@ const heroImage = '/images/annavaram-cab-hero-template-hill.webp'
 const ctaImage = '/images/satyanarayana-swamy-temple-annavaram.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Annavaram cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Annavaram cab booking.',
 )
 
 const heroHighlights = [
@@ -49,7 +49,7 @@ const bookingOptions = [
     alt: 'White cab travelling on an open highway towards a temple town',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Annavaram.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Annavaram.',
   },
   {
     title: 'Round-Trip Cab Service',
@@ -58,7 +58,7 @@ const bookingOptions = [
     alt: 'Cab on a highway with green fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Annavaram.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Annavaram.',
   },
   {
     title: 'Family Pilgrimage Travel',
@@ -67,7 +67,7 @@ const bookingOptions = [
     alt: 'Indian family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family pilgrimage cab from Hyderabad to Annavaram.',
+      'Hello SM Travels, I would like to enquire about a family pilgrimage cab from Hyderabad to Annavaram.',
   },
   {
     title: 'Group Travel',
@@ -76,7 +76,7 @@ const bookingOptions = [
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
     icon: Building2,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about group travel from Hyderabad to Annavaram.',
+      'Hello SM Travels, I would like to enquire about group travel from Hyderabad to Annavaram.',
   },
   {
     title: 'Custom Pilgrimage Itinerary',
@@ -85,7 +85,7 @@ const bookingOptions = [
     alt: 'Cab on a long road passing through green countryside on a multi-stop journey',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to discuss a customised Hyderabad to Annavaram pilgrimage itinerary.',
+      'Hello SM Travels, I would like to discuss a customised Hyderabad to Annavaram pilgrimage itinerary.',
   },
 ]
 
@@ -226,7 +226,7 @@ const steps = [
 const faqs = [
   {
     q: 'How can I book a cab from Hyderabad to Annavaram?',
-    a: 'You can submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+    a: 'You can submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
   },
   {
     q: 'What is Annavaram famous for?',
@@ -308,7 +308,7 @@ const relatedDestinations = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Annavaram cab.'
+  'Hello SM Travels, I would like to enquire about a Hyderabad to Annavaram cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -771,7 +771,7 @@ export default function AnnavaramCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Pilgrimage Cab Services
+                SM Travels – Pilgrimage Cab Services
               </p>
 
               <h1
@@ -790,7 +790,7 @@ export default function AnnavaramCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a pilgrimage to Annavaram from Hyderabad? SM Cabs &amp; Tours helps you enquire
+                Planning a pilgrimage to Annavaram from Hyderabad? SM Travels helps you enquire
                 about convenient cab options for visiting the famous Sri Veera Venkata Satyanarayana
                 Swamy Temple. Whether you are travelling with family, friends or a group, share your
                 journey details and discuss suitable one-way and round-trip arrangements with our team.
@@ -802,7 +802,7 @@ export default function AnnavaramCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to book a Hyderabad to Annavaram cab.',
+                    'Hello SM Travels, I would like to book a Hyderabad to Annavaram cab.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1054,7 +1054,7 @@ export default function AnnavaramCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Annavaram cab trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Annavaram cab trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1108,7 +1108,7 @@ export default function AnnavaramCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Annavaram trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Annavaram trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1150,9 +1150,9 @@ export default function AnnavaramCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">
-              Why Enquire with SM Cabs &amp; Tours for Your Annavaram Journey?
+              Why Enquire with SM Travels for Your Annavaram Journey?
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
@@ -1281,7 +1281,7 @@ export default function AnnavaramCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Annavaram cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Annavaram cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1320,7 +1320,7 @@ export default function AnnavaramCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Explore More Pilgrimage Cab Services from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more temple journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more temple journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1395,7 +1395,7 @@ export default function AnnavaramCab() {
               Planning Your Annavaram Temple Visit from Hyderabad?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Make your pilgrimage travel planning easier with SM Cabs &amp; Tours. Share your journey
+              Make your pilgrimage travel planning easier with SM Travels. Share your journey
               details and enquire about suitable cab options for your Annavaram visit.
             </p>
 

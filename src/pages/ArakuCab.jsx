@@ -20,7 +20,7 @@ const heroImage = '/images/araku-cab-hero-coffee-hills.webp'
 const ctaImage = '/images/galikonda-viewpoint-araku.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Araku Valley cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Araku Valley cab booking.',
 )
 
 const heroHighlights = [
@@ -47,42 +47,42 @@ const bookingOptions = [
     text: 'Travel from Hyderabad to Araku Valley with a one-way enquiry. Share your pickup point and travel date to discuss the arrangement.',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Araku Valley.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Araku Valley.',
   },
   {
     title: 'Hyderabad to Araku Valley Round-Trip Cab',
     text: 'Plan a return journey with a round-trip enquiry. Tell us your travel and return dates.',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Araku Valley.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Araku Valley.',
   },
   {
     title: 'Hyderabad to Araku Family Holiday',
     text: 'Travelling with family? Share your traveller count and luggage needs to discuss a suitable vehicle category.',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Araku Valley family holiday.',
+      'Hello SM Travels, I would like to enquire about a Hyderabad to Araku Valley family holiday.',
   },
   {
     title: 'Araku Valley Sightseeing Trip',
     text: 'Ask about transportation for the caves, waterfalls, gardens and viewpoints you want to visit.',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about an Araku Valley sightseeing trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about an Araku Valley sightseeing trip from Hyderabad.',
   },
   {
     title: 'Hyderabad to Araku Group Travel',
     text: 'A group journey can need a larger vehicle. Send your group size so our team can discuss the options.',
     icon: Building2,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about group travel from Hyderabad to Araku Valley.',
+      'Hello SM Travels, I would like to enquire about group travel from Hyderabad to Araku Valley.',
   },
   {
     title: 'Araku Valley Multi-Day Journey',
     text: 'Planning more than one day in the hills? Share your plan and the places you want to cover.',
     icon: Clock,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a multi-day Araku Valley journey from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a multi-day Araku Valley journey from Hyderabad.',
   },
 ]
 
@@ -228,7 +228,7 @@ const steps = [
   {
     number: '04',
     title: 'Confirm the Arrangements',
-    text: 'Confirm the details directly with SM Cabs & Tours.',
+    text: 'Confirm the details directly with SM Travels.',
   },
 ]
 
@@ -270,7 +270,7 @@ const faqs = [
     a: 'Send your pickup location, travel dates, trip type and preferred vehicle through WhatsApp to enquire about the applicable fare.',
   },
   {
-    q: 'How do I contact SM Cabs & Tours?',
+    q: 'How do I contact SM Travels?',
     a: `You can message us on WhatsApp or call ${company.phoneDisplay}. Our team will help you with your Hyderabad to Araku Valley travel enquiry.`,
   },
 ]
@@ -282,7 +282,7 @@ const relatedDestinations = [
   { name: 'Hyderabad to Vijayawada Cab', href: '/destinations#vijayawada' },
 ]
 
-const baseMessage = 'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Araku Valley cab.'
+const baseMessage = 'Hello SM Travels, I would like to enquire about a Hyderabad to Araku Valley cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -819,7 +819,7 @@ export default function ArakuCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a holiday to Araku Valley from Hyderabad? Travel with SM Cabs &amp; Tours.
+                Planning a holiday to Araku Valley from Hyderabad? Travel with SM Travels.
                 Enquire about cab bookings for family holidays, scenic sightseeing, one-way journeys and
                 round-trip travel.
               </p>
@@ -830,7 +830,7 @@ export default function ArakuCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to plan a Hyderabad to Araku Valley cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Araku Valley cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -907,12 +907,12 @@ export default function ArakuCab() {
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
             <p className="section-label">About This Journey</p>
-            <h2 className="mt-3 display-title">Explore Araku Valley from Hyderabad with SM Cabs &amp; Tours</h2>
+            <h2 className="mt-3 display-title">Explore Araku Valley from Hyderabad with SM Travels</h2>
 
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
                 Araku Valley sits in the Eastern Ghats, and the hills on the way are known for coffee
-                plantations, caves, waterfalls and viewpoints. SM Cabs &amp; Tours accepts cab enquiries
+                plantations, caves, waterfalls and viewpoints. SM Travels accepts cab enquiries
                 for this journey from Hyderabad.
               </p>
               <p>
@@ -1065,7 +1065,7 @@ export default function ArakuCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Araku Valley trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Araku Valley trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1119,7 +1119,7 @@ export default function ArakuCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Araku Valley trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Araku Valley trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1161,7 +1161,7 @@ export default function ArakuCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">Holiday Cab Enquiries Made Simple</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Tell us how you plan the holiday. Our team discusses the details with you before you decide.
@@ -1286,7 +1286,7 @@ export default function ArakuCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Araku Valley cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Araku Valley cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1325,7 +1325,7 @@ export default function ArakuCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Other Cab Routes from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1394,7 +1394,7 @@ export default function ArakuCab() {
           <Reveal className="max-w-2xl">
             <p className="section-label">Book Your Araku Valley Cab</p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
-              Discover Araku Valley with SM Cabs &amp; Tours
+              Discover Araku Valley with SM Travels
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Plan your next hill station getaway. Share your travel requirements and enquire about a
@@ -1404,7 +1404,7 @@ export default function ArakuCab() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to book a Hyderabad to Araku Valley cab.',
+                  'Hello SM Travels, I would like to book a Hyderabad to Araku Valley cab.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

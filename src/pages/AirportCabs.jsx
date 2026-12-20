@@ -45,7 +45,7 @@ const airportServices = [
     ],
     cta: 'Enquire About Airport Pickup',
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about an airport pickup cab in Hyderabad.',
+      'Hello SM Travels, I would like to enquire about an airport pickup cab in Hyderabad.',
   },
   {
     id: 'airport-drop-service',
@@ -64,7 +64,7 @@ const airportServices = [
       'Multiple vehicle categories.',
     ],
     cta: 'Book an Airport Drop Cab',
-    message: 'Hello SM Cabs and Tours, I would like to book an airport drop cab in Hyderabad.',
+    message: 'Hello SM Travels, I would like to book an airport drop cab in Hyderabad.',
   },
   {
     id: 'city-transfers',
@@ -78,7 +78,7 @@ const airportServices = [
     ],
     highlights: [],
     cta: 'Enquire About Airport Transfers',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a city airport transfer in Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a city airport transfer in Hyderabad.',
   },
   {
     id: 'family-group',
@@ -97,7 +97,7 @@ const airportServices = [
       'Custom booking requirements.',
     ],
     cta: 'Enquire About Group Airport Cabs',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about an airport cab for a family or group.',
+    message: 'Hello SM Travels, I would like to enquire about an airport cab for a family or group.',
   },
 ]
 
@@ -159,7 +159,7 @@ const transferRoutesBase = [
   {
     name: 'Hyderabad Airport to LB Nagar',
     text: 'Airport transfer enquiries for LB Nagar and nearby areas.',
-    image: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
+    image: '/images/sm-travels-hyderabad-outstation-cab.webp',
     alt: 'White SUV cab on a highway through green hills at sunrise',
   },
   {
@@ -315,14 +315,14 @@ const steps = [
   {
     number: '04',
     title: 'Confirm Through WhatsApp',
-    text: 'Discuss availability and applicable fares with the SM Cabs & Tours team before confirming.',
+    text: 'Discuss availability and applicable fares with the SM Travels team before confirming.',
   },
 ]
 
 const faqs = [
   {
     q: 'Do you provide airport cab services in Hyderabad?',
-    a: 'SM Cabs & Tours accepts enquiries for airport pickup and drop transportation between Hyderabad city and Rajiv Gandhi International Airport.',
+    a: 'SM Travels accepts enquiries for airport pickup and drop transportation between Hyderabad city and Rajiv Gandhi International Airport.',
   },
   {
     q: 'Can I book a cab for Hyderabad airport pickup?',
@@ -358,7 +358,7 @@ const faqs = [
   },
   {
     q: 'How do I confirm my airport cab booking?',
-    a: 'Contact SM Cabs & Tours through WhatsApp, discuss availability and applicable fares, and confirm your booking after receiving the details.',
+    a: 'Contact SM Travels through WhatsApp, discuss availability and applicable fares, and confirm your booking after receiving the details.',
   },
 ]
 
@@ -436,7 +436,7 @@ function AirportForm() {
     const dropValue = isDrop ? 'Rajiv Gandhi International Airport, Shamshabad' : form.drop
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about an airport cab in Hyderabad.',
+      'Hello SM Travels, I would like to enquire about an airport cab in Hyderabad.',
       `Name: ${form.name}`,
       `Mobile number: ${form.mobile}`,
       `Transfer type: ${form.transferType}`,
@@ -729,7 +729,7 @@ export default function AirportCabs() {
               className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
               style={{ animationDelay: '260ms' }}
             >
-              Planning a trip or arriving in Hyderabad? SM Cabs &amp; Tours accepts enquiries for airport
+              Planning a trip or arriving in Hyderabad? SM Travels accepts enquiries for airport
               pickup and drop services, connecting Hyderabad city and Rajiv Gandhi International Airport.
               Share your travel details and preferred vehicle to discuss your airport transfer
               requirements.
@@ -741,7 +741,7 @@ export default function AirportCabs() {
             >
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to book an airport cab in Hyderabad.',
+                  'Hello SM Travels, I would like to book an airport cab in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -752,7 +752,7 @@ export default function AirportCabs() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about an airport cab booking in Hyderabad.',
+                  'Hello SM Travels, I would like to chat about an airport cab booking in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -832,7 +832,7 @@ export default function AirportCabs() {
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
             <p className="section-label">About Our Airport Transfers</p>
-            <h2 className="mt-3 display-title">Convenient Airport Transfers with SM Cabs &amp; Tours</h2>
+            <h2 className="mt-3 display-title">Convenient Airport Transfers with SM Travels</h2>
 
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
@@ -840,7 +840,7 @@ export default function AirportCabs() {
                 parts of any journey.
               </p>
               <p>
-                SM Cabs &amp; Tours accepts enquiries for airport cab services connecting Hyderabad city
+                SM Travels accepts enquiries for airport cab services connecting Hyderabad city
                 and Rajiv Gandhi International Airport at Shamshabad.
               </p>
               <p>
@@ -1077,7 +1077,7 @@ export default function AirportCabs() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for an airport transfer in Hyderabad.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for an airport transfer in Hyderabad.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1120,7 +1120,7 @@ export default function AirportCabs() {
         <div className="container-x">
           <Reveal>
             <SectionHeading
-              label="Why Choose SM Cabs & Tours"
+              label="Why Choose SM Travels"
               title="Make Your Airport Travel Enquiry Simple"
               intro="Share your flight details and destination once, then continue the conversation on WhatsApp."
             />
@@ -1197,7 +1197,7 @@ export default function AirportCabs() {
               Have a different question about an airport transfer? Send it to us on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about airport cab services.')}
+              href={waLink('Hello SM Travels, I have a question about airport cab services.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -1245,17 +1245,17 @@ export default function AirportCabs() {
           <Reveal className="max-w-2xl">
             <p className="section-label">Let&apos;s Plan Your Airport Journey</p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
-              Start Your Airport Journey with SM Cabs &amp; Tours
+              Start Your Airport Journey with SM Travels
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Whether you need an airport pickup or a drop to Rajiv Gandhi International Airport, share
-              your travel requirements with SM Cabs &amp; Tours.
+              your travel requirements with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to book an airport cab in Hyderabad.',
+                  'Hello SM Travels, I would like to book an airport cab in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1266,7 +1266,7 @@ export default function AirportCabs() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about an airport cab booking in Hyderabad.',
+                  'Hello SM Travels, I would like to chat about an airport cab booking in Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

@@ -36,42 +36,42 @@ const categories = [
     text: 'Travel planning for families looking for a relaxing holiday together.',
     image: '/images/family-group-outstation-travel.webp',
     alt: 'Family with luggage standing beside a cab before a road trip',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a family holiday package from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a family holiday package from Hyderabad.',
   },
   {
     title: 'Weekend Getaways',
     text: 'Short holiday trips from Hyderabad for weekend travel.',
     image: '/images/ananthagiri-hills-destination.webp',
     alt: 'Green hill view with trees and a winding path near Hyderabad',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a weekend getaway from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a weekend getaway from Hyderabad.',
   },
   {
     title: 'Hill Station Packages',
     text: 'Explore scenic hill stations and nature destinations.',
     image: '/images/munnar-hill-station-destination.webp',
     alt: 'Tea plantation hills with mist and a winding road',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a hill station holiday from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a hill station holiday from Hyderabad.',
   },
   {
     title: 'Beach Holiday Packages',
     text: 'Plan trips to popular coastal destinations.',
     image: '/images/gokarna-beach-destination.webp',
     alt: 'Beach with rocks, palm trees and calm sea waves',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a beach holiday from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a beach holiday from Hyderabad.',
   },
   {
     title: 'Adventure & Nature Trips',
     text: 'Enquire about nature, sightseeing and adventure-oriented journeys.',
     image: '/images/araku-valley-tour-destination.webp',
     alt: 'Green valley with hills and forest views on a holiday route',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about an adventure and nature trip from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about an adventure and nature trip from Hyderabad.',
   },
   {
     title: 'Customized Holiday Packages',
     text: 'Plan a journey based on preferred destinations, travel dates and group requirements.',
     image: '/images/about-travellers-road-trip-hyderabad.webp',
     alt: 'Travellers on a road trip with a car on an open highway',
-    message: 'Hello SM Cabs and Tours, I would like to plan a customized holiday trip from Hyderabad.',
+    message: 'Hello SM Travels, I would like to plan a customized holiday trip from Hyderabad.',
   },
 ]
 
@@ -414,7 +414,7 @@ const steps = [
   },
   {
     title: 'Discuss Your Travel Plan',
-    text: 'Contact SM Cabs & Tours to discuss vehicle options and trip arrangements.',
+    text: 'Contact SM Travels to discuss vehicle options and trip arrangements.',
   },
   {
     title: 'Confirm Your Booking',
@@ -428,7 +428,7 @@ const faqs = [
     a: 'You can enquire about family holidays, weekend getaways, hill station trips, beach holidays, adventure and nature trips, and customized holiday journeys. Share your destination and travel dates to check what can be arranged.',
   },
   {
-    q: 'Does SM Cabs & Tours offer family holiday travel?',
+    q: 'Does SM Travels offer family holiday travel?',
     a: 'Yes. Families can share their group size, destinations and preferred vehicle so our team can discuss a suitable travel option.',
   },
   {
@@ -460,7 +460,7 @@ const faqs = [
     a: 'Prices depend on the destination, duration, vehicle and travel dates. Share these details on WhatsApp, and our team will provide the applicable fare for your plan.',
   },
   {
-    q: 'How do I book a holiday trip with SM Cabs & Tours?',
+    q: 'How do I book a holiday trip with SM Travels?',
     a: 'Contact us on WhatsApp with your destination, dates and group size. Discuss availability and fares, then confirm your booking after receiving the details from our team.',
   },
 ]
@@ -573,7 +573,7 @@ export default function HolidayPackages() {
                 style={{ animationDelay: '260ms' }}
               >
                 Explore beautiful holiday destinations from Hyderabad. Make your next holiday memorable with
-                SM Cabs &amp; Tours. Explore family vacations, weekend getaways, hill station trips and
+                SM Travels. Explore family vacations, weekend getaways, hill station trips and
                 customized holiday journeys from Hyderabad.
               </p>
 
@@ -587,7 +587,7 @@ export default function HolidayPackages() {
                 </a>
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to plan a holiday trip from Hyderabad.',
+                    'Hello SM Travels, I would like to plan a holiday trip from Hyderabad.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -799,7 +799,7 @@ export default function HolidayPackages() {
                     <p className="mt-2 flex-1 text-[13.5px] leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a holiday trip from Hyderabad.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a holiday trip from Hyderabad.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -823,7 +823,7 @@ export default function HolidayPackages() {
                 </p>
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, please help me choose a vehicle for a holiday trip from Hyderabad.',
+                    'Hello SM Travels, please help me choose a vehicle for a holiday trip from Hyderabad.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -842,7 +842,7 @@ export default function HolidayPackages() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <Reveal>
-            <p className="section-label">Why SM Cabs &amp; Tours</p>
+            <p className="section-label">Why SM Travels</p>
             <h2 className="mt-3 display-title">Plan Your Holiday Travel with Confidence</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate">
               Speak directly with our team about your holiday trip. Tell us the places you want to visit,
@@ -921,7 +921,7 @@ export default function HolidayPackages() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I would like to plan a holiday trip from Hyderabad.',
+                'Hello SM Travels, I would like to plan a holiday trip from Hyderabad.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -991,7 +991,7 @@ export default function HolidayPackages() {
               Have a different question about a holiday trip? Send it to us on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about holiday packages from Hyderabad.')}
+              href={waLink('Hello SM Travels, I have a question about holiday packages from Hyderabad.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -1039,7 +1039,7 @@ export default function HolidayPackages() {
           <Reveal className="max-w-2xl">
             <p className="section-label">Let&apos;s Plan a Holiday</p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
-              Your Next Holiday Starts with SM Cabs &amp; Tours
+              Your Next Holiday Starts with SM Travels
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Tell us where you want to go. Share your travel requirements and enquire about a holiday journey
@@ -1053,7 +1053,7 @@ export default function HolidayPackages() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to enquire about a holiday trip from Hyderabad.',
+                  'Hello SM Travels, I would like to enquire about a holiday trip from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

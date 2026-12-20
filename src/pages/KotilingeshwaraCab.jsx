@@ -22,7 +22,7 @@ const aboutImage = '/images/kotilingeshwara-temple-courtyard-evening.webp'
 const ctaImage = '/images/kotilingeshwara-temple-grounds.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Kotilingeshwara Temple cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Kotilingeshwara Temple cab trip.',
 )
 
 const heroHighlights = [
@@ -61,7 +61,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Kotilingeshwara Temple.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Kotilingeshwara Temple.',
   },
   {
     title: 'Round-Trip Cab',
@@ -70,7 +70,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Kotilingeshwara Temple.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Kotilingeshwara Temple.',
   },
   {
     title: 'Kotilingeshwara Temple Pilgrimage',
@@ -79,7 +79,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Kotilingeshwara Temple pilgrimage trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Kotilingeshwara Temple pilgrimage trip from Hyderabad.',
   },
   {
     title: 'Customised Kolar Temple and Heritage Trip',
@@ -88,7 +88,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Kolar temple and heritage trip from Hyderabad.',
+      'Hello SM Travels, I would like to discuss a customised Kolar temple and heritage trip from Hyderabad.',
   },
 ]
 
@@ -146,7 +146,7 @@ const templeAttractions = [
     note: 'The linga stands inside a temple enclosure. Rituals, offerings and the arrangements for abhisheka are managed by the temple authorities, so please check with them before you plan a ritual.',
     cta: 'Enquire About the Temple Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to the giant Shiva Linga at Kotilingeshwara Temple.',
+      'Hello SM Travels, I would like to enquire about a visit to the giant Shiva Linga at Kotilingeshwara Temple.',
   },
   {
     name: 'Giant Nandi Statue',
@@ -157,7 +157,7 @@ const templeAttractions = [
     note: 'The Nandi is part of the temple complex and not a separate monument. Please follow the temple customs and ask the staff before you take photographs close to the shrine.',
     cta: 'Ask About the Nandi Statue',
     message:
-      'Hello SM Cabs & Tours, I would like to include the giant Nandi statue in a Kotilingeshwara Temple trip.',
+      'Hello SM Travels, I would like to include the giant Nandi statue in a Kotilingeshwara Temple trip.',
   },
   {
     name: 'Rows of Shiva Lingas',
@@ -168,7 +168,7 @@ const templeAttractions = [
     note: 'The lingas are consecrated objects of worship. Please walk on the paths, do not step on the platforms and follow the instructions of the temple staff.',
     cta: 'Plan a Linga Darshan Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to plan a visit to see the rows of Shiva Lingas at Kotilingeshwara Temple.',
+      'Hello SM Travels, I would like to plan a visit to see the rows of Shiva Lingas at Kotilingeshwara Temple.',
   },
   {
     name: 'Smaller Shrines Within the Complex',
@@ -179,7 +179,7 @@ const templeAttractions = [
     note: 'The shrines are active places of worship. Their opening arrangements and any ritual at a shrine are managed by the temple authorities, so please check with them on the day.',
     cta: 'Ask About the Shrines',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about the smaller shrines inside Kotilingeshwara Temple.',
+      'Hello SM Travels, I would like to enquire about the smaller shrines inside Kotilingeshwara Temple.',
   },
   {
     name: 'Temple Grounds and Architecture',
@@ -190,7 +190,7 @@ const templeAttractions = [
     note: 'The grounds are open to visitors, but facilities, crowd arrangements and access can change. We do not promise any facility inside the temple, and the temple authorities manage the premises.',
     cta: 'Discuss a Temple Grounds Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a visit to the Kotilingeshwara Temple grounds.',
+      'Hello SM Travels, I would like to discuss a visit to the Kotilingeshwara Temple grounds.',
   },
 ]
 
@@ -204,7 +204,7 @@ const kolarPlaces = [
     note: 'This is an active temple in the town. Timings, rituals and access are managed by the temple authorities, so please check with them before you plan the stop.',
     cta: 'Add Kolaramma Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to include the Kolaramma Temple in a Kolar trip.',
+      'Hello SM Travels, I would like to include the Kolaramma Temple in a Kolar trip.',
   },
   {
     name: 'Someshwara Temple, Kolar',
@@ -215,7 +215,7 @@ const kolarPlaces = [
     note: 'The temple is an active place of worship. Opening arrangements and any restoration work can change, so please check the current access before the visit.',
     cta: 'Add Someshwara Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to include the Someshwara Temple in Kolar in a trip.',
+      'Hello SM Travels, I would like to include the Someshwara Temple in Kolar in a trip.',
   },
   {
     name: 'Antaragange',
@@ -226,7 +226,7 @@ const kolarPlaces = [
     note: 'The rocks and the steps can be slippery, and access to the upper part of the hill can change. Please check the current conditions and safety on the day. We do not arrange or promise trekking, cave exploration or a guide.',
     cta: 'Ask About Antaragange',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about Antaragange on a Kolar trip.',
+      'Hello SM Travels, I would like to enquire about Antaragange on a Kolar trip.',
   },
   {
     name: 'Kolar Gold Fields (KGF)',
@@ -237,7 +237,7 @@ const kolarPlaces = [
     note: 'The mines are not open for visits, and we do not arrange or promise a mine tour, a guided walk or entry to any mining site. Please check the current access with the local authorities.',
     cta: 'Ask About KGF',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about Kolar Gold Fields on a Kolar trip.',
+      'Hello SM Travels, I would like to enquire about Kolar Gold Fields on a Kolar trip.',
   },
 ]
 
@@ -417,7 +417,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Kotilingeshwara Temple cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Kotilingeshwara Temple cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -666,7 +666,7 @@ function KotilingeshwaraEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -959,7 +959,7 @@ export default function KotilingeshwaraCab() {
                 style={{ animationDelay: '260ms' }}
               >
                 Plan your spiritual journey from Hyderabad to the famous Kotilingeshwara Temple in
-                Karnataka with SM Cabs &amp; Tours. Enquire about a private cab for your temple
+                Karnataka with SM Travels. Enquire about a private cab for your temple
                 visit.
               </p>
 
@@ -969,7 +969,7 @@ export default function KotilingeshwaraCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Kotilingeshwara Temple cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Kotilingeshwara Temple cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1220,7 +1220,7 @@ export default function KotilingeshwaraCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Kotilingeshwara Temple visit.',
+                'Hello SM Travels, I would like to enquire about a Kotilingeshwara Temple visit.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1325,7 +1325,7 @@ export default function KotilingeshwaraCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Kotilingeshwara Temple cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Kotilingeshwara Temple cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1472,7 +1472,7 @@ export default function KotilingeshwaraCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kotilingeshwara trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kotilingeshwara trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1519,8 +1519,8 @@ export default function KotilingeshwaraCab() {
       <section id="why-us" className="scroll-mt-24 bg-mist py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1552,8 +1552,7 @@ export default function KotilingeshwaraCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1645,7 +1644,7 @@ export default function KotilingeshwaraCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Kotilingeshwara cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Kotilingeshwara cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1684,7 +1683,7 @@ export default function KotilingeshwaraCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1759,7 +1758,7 @@ export default function KotilingeshwaraCab() {
               Planning Your Kotilingeshwara Temple Visit?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Kotilingeshwara cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Kotilingeshwara cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

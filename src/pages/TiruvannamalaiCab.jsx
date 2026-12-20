@@ -22,7 +22,7 @@ const aboutImage = '/images/tiruvannamalai-girivalam-path.webp'
 const ctaImage = '/images/tiruvannamalai-temple-lamps-evening.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Tiruvannamalai cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Tiruvannamalai cab trip.',
 )
 
 const heroHighlights = [
@@ -51,7 +51,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Tiruvannamalai.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Tiruvannamalai.',
   },
   {
     title: 'Round-Trip Cab',
@@ -60,7 +60,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Tiruvannamalai.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Tiruvannamalai.',
   },
   {
     title: 'Multi-Day Travel Enquiry',
@@ -69,7 +69,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a multi-day Hyderabad to Tiruvannamalai travel plan.',
+      'Hello SM Travels, I would like to discuss a multi-day Hyderabad to Tiruvannamalai travel plan.',
   },
   {
     title: 'Tiruvannamalai Local Sightseeing',
@@ -78,7 +78,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about local sightseeing by cab in Tiruvannamalai.',
+      'Hello SM Travels, I would like to enquire about local sightseeing by cab in Tiruvannamalai.',
   },
 ]
 
@@ -131,7 +131,7 @@ const attractions = [
     note: 'This is an active temple with its own customs. Darshan timings, ritual arrangements, dress rules and entry to the inner shrines are managed by the temple authorities, so please confirm those details with them.',
     cta: 'Enquire About the Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to Arunachaleswarar Temple in Tiruvannamalai.',
+      'Hello SM Travels, I would like to enquire about a visit to Arunachaleswarar Temple in Tiruvannamalai.',
   },
   {
     name: 'Sri Ramanasramam',
@@ -142,7 +142,7 @@ const attractions = [
     note: 'This is a working ashram. Visiting hours, the library timings and the rules for the halls are set by the ashram, so please check the current details before you plan the stop.',
     cta: 'Add Sri Ramanasramam',
     message:
-      'Hello SM Cabs & Tours, I would like to include Sri Ramanasramam in a Tiruvannamalai trip.',
+      'Hello SM Travels, I would like to include Sri Ramanasramam in a Tiruvannamalai trip.',
   },
   {
     name: 'Sri Seshadri Swamigal Ashram',
@@ -153,7 +153,7 @@ const attractions = [
     note: 'The ashram sets its own visiting hours and rules for the shrine. Please confirm the current details with the ashram before you plan the stop.',
     cta: 'Include Sri Seshadri Swamigal Ashram',
     message:
-      'Hello SM Cabs & Tours, I would like to include Sri Seshadri Swamigal Ashram in a Tiruvannamalai trip.',
+      'Hello SM Travels, I would like to include Sri Seshadri Swamigal Ashram in a Tiruvannamalai trip.',
   },
 ]
 
@@ -249,7 +249,7 @@ const steps = [
   {
     number: '03',
     title: 'Confirm Your Booking Directly with Our Team',
-    text: 'Confirm the final details with SM Cabs & Tours. An enquiry is not a confirmed booking.',
+    text: 'Confirm the final details with SM Travels. An enquiry is not a confirmed booking.',
   },
 ]
 
@@ -279,7 +279,7 @@ const faqs = [
     a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
   },
   {
-    q: 'How do I contact SM Cabs & Tours?',
+    q: 'How do I contact SM Travels?',
     a: `Call ${company.phoneDisplay} or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.`,
   },
   {
@@ -320,7 +320,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Tiruvannamalai cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Tiruvannamalai cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -558,7 +558,7 @@ function TiruvannamalaiEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -821,7 +821,7 @@ export default function TiruvannamalaiCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Plan your spiritual journey from Hyderabad to Tiruvannamalai with SM Cabs &amp;
+                Plan your spiritual journey from Hyderabad to Tiruvannamalai with SM Travels &amp;
                 Tours. Travel comfortably for temple visits, spiritual experiences and local
                 sightseeing.
               </p>
@@ -1077,7 +1077,7 @@ export default function TiruvannamalaiCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Tiruvannamalai temple and ashram trip.',
+                'Hello SM Travels, I would like to enquire about a Tiruvannamalai temple and ashram trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1122,7 +1122,7 @@ export default function TiruvannamalaiCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Tiruvannamalai cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Tiruvannamalai cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1270,7 +1270,7 @@ export default function TiruvannamalaiCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Tiruvannamalai trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Tiruvannamalai trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1296,7 +1296,7 @@ export default function TiruvannamalaiCab() {
                 </p>
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to enquire about vehicles for a Hyderabad to Tiruvannamalai trip.',
+                    'Hello SM Travels, I would like to enquire about vehicles for a Hyderabad to Tiruvannamalai trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1319,8 +1319,8 @@ export default function TiruvannamalaiCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Travel with SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Travel with SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1352,8 +1352,7 @@ export default function TiruvannamalaiCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">How to Book Your Hyderabad to Tiruvannamalai Cab</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1445,7 +1444,7 @@ export default function TiruvannamalaiCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Tiruvannamalai cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Tiruvannamalai cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1484,7 +1483,7 @@ export default function TiruvannamalaiCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1559,7 +1558,7 @@ export default function TiruvannamalaiCab() {
               Ready to Plan Your Tiruvannamalai Journey?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Contact SM Cabs &amp; Tours to discuss your Hyderabad to Tiruvannamalai cab
+              Contact SM Travels to discuss your Hyderabad to Tiruvannamalai cab
               requirements.
             </p>
 

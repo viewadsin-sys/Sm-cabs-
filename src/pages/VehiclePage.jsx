@@ -27,7 +27,7 @@ export default function VehiclePage({ vehicle }) {
       }))
   const place = vehicle.locality || 'Hyderabad'
   const areaPages = vehicle.nearby ? [] : vehicleLocationPagesByVehicle[vehicle.slug] || []
-  const enquiry = `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} in ${place}.`
+  const enquiry = `Hello SM Travels, I would like to enquire about the ${vehicle.name} in ${place}.`
 
   return (
     <>

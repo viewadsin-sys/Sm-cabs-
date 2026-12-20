@@ -93,7 +93,7 @@ export default function Header({ currentPath = '/' }) {
   return (
     <header className="sticky top-0 z-40 border-b border-navy/10 bg-white/95 backdrop-blur">
       <div className="container-x flex h-[72px] items-center justify-between gap-4">
-        <a href="/" className="flex items-center gap-2.5" aria-label="SM Cabs and Tours home">
+        <a href="/" className="flex items-center gap-2.5" aria-label="SM Travels home">
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-navy">
             <svg viewBox="0 0 64 64" className="h-6 w-6" aria-hidden="true">
               <path d="M14 40h36l-4-12a6 6 0 0 0-5.7-4H23.7A6 6 0 0 0 18 28z" fill="#F5860B" />
@@ -103,7 +103,7 @@ export default function Header({ currentPath = '/' }) {
           </span>
           <span className="min-w-0 leading-tight">
             <span className="block whitespace-nowrap font-display text-[14px] font-extrabold tracking-tight text-navy sm:text-[15px]">
-              SM Cabs &amp; Tours
+              SM Travels
             </span>
             <span className="block whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.14em] text-blue sm:text-[10px] sm:tracking-[0.16em]">
               Your travel partner

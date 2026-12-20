@@ -7,9 +7,9 @@ export const vehiclePages = [
     eyebrow: 'Mini Cab Enquiries',
     h1: 'Mini Cab Service in Hyderabad',
     tagline: 'A compact option for short city trips and smaller groups.',
-    title: 'Mini Cab Service in Hyderabad | SM Cabs & Tours',
+    title: 'Mini Cab Service in Hyderabad | SM Travels',
     description:
-      'Mini cab service in Hyderabad from SM Cabs & Tours. Enquire about city rides, airport drops and short trips with light luggage on WhatsApp.',
+      'Mini cab service in Hyderabad from SM Travels. Enquire about city rides, airport drops and short trips with light luggage on WhatsApp.',
     keywords: [
       'Mini Cab Hyderabad',
       'Mini Taxi Hyderabad',
@@ -24,7 +24,7 @@ export const vehiclePages = [
     imageAlt: 'White Mini cab on a city street with shops and trees behind',
     intro: [
       'A Mini is the compact choice for travel inside Hyderabad. It suits a short city ride, a shopping trip, an appointment or a single traveller with light luggage.',
-      'SM Cabs & Tours accepts Mini enquiries for local travel, airport drops and short outstation journeys. Send your pickup point, drop point and travel date, and the team will discuss the arrangement with you.',
+      'SM Travels accepts Mini enquiries for local travel, airport drops and short outstation journeys. Send your pickup point, drop point and travel date, and the team will discuss the arrangement with you.',
     ],
     suitedFor: [
       {
@@ -82,9 +82,9 @@ export const vehiclePages = [
     eyebrow: 'Sedan Cab Enquiries',
     h1: 'Sedan Cab Service in Hyderabad',
     tagline: 'A comfortable choice for city travel and airport journeys.',
-    title: 'Sedan Cab Service in Hyderabad | SM Cabs & Tours',
+    title: 'Sedan Cab Service in Hyderabad | SM Travels',
     description:
-      'Sedan cab service in Hyderabad from SM Cabs & Tours. Enquire about city travel, airport transfers and outstation journeys for a couple or a small family.',
+      'Sedan cab service in Hyderabad from SM Travels. Enquire about city travel, airport transfers and outstation journeys for a couple or a small family.',
     keywords: [
       'Sedan Cab Hyderabad',
       'Sedan Taxi Hyderabad',
@@ -99,7 +99,7 @@ export const vehiclePages = [
     imageAlt: 'Silver sedan cab on a tree-lined road outside a glass office building',
     intro: [
       'A sedan gives more seating room than a Mini and a separate luggage space. It fits city travel, airport transfers and outstation journeys for a couple or a small family.',
-      'SM Cabs & Tours accepts sedan enquiries for local rides, airport pickups and drops, one-way trips and round trips. Share your journey details and the team will discuss the suitable arrangement.',
+      'SM Travels accepts sedan enquiries for local rides, airport pickups and drops, one-way trips and round trips. Share your journey details and the team will discuss the suitable arrangement.',
     ],
     suitedFor: [
       {
@@ -156,9 +156,9 @@ export const vehiclePages = [
     eyebrow: 'SUV Ertiga Cab Enquiries',
     h1: 'SUV Ertiga Cab Service in Hyderabad',
     tagline: 'More room for luggage and longer days of travel.',
-    title: 'SUV Ertiga Cab Service in Hyderabad | SM Cabs & Tours',
+    title: 'SUV Ertiga Cab Service in Hyderabad | SM Travels',
     description:
-      'SUV Ertiga cab service in Hyderabad from SM Cabs & Tours. Enquire about hill routes, family outstation trips and airport transfers with extra luggage.',
+      'SUV Ertiga cab service in Hyderabad from SM Travels. Enquire about hill routes, family outstation trips and airport transfers with extra luggage.',
     ratePerKm: 18,
     keywords: [
       'SUV Ertiga Hyderabad',
@@ -176,7 +176,7 @@ export const vehiclePages = [
     imageAlt: 'Black SUV on a mountain road with green hills behind',
     intro: [
       'The SUV Ertiga gives more room for passengers and bags. It suits a family journey, a hill route or a trip where the luggage is more than a sedan can take.',
-      'SM Cabs & Tours accepts SUV Ertiga enquiries for outstation journeys, airport transfers and local travel. Share the route, the travel date and your bag count, and the team will discuss the arrangement.',
+      'SM Travels accepts SUV Ertiga enquiries for outstation journeys, airport transfers and local travel. Share the route, the travel date and your bag count, and the team will discuss the arrangement.',
     ],
     suitedFor: [
       {
@@ -234,9 +234,9 @@ export const vehiclePages = [
     eyebrow: 'Innova Crysta Cab Enquiries',
     h1: 'Innova Crysta Cab Service in Hyderabad',
     tagline: 'A roomy category for family or group travel.',
-    title: 'Innova Crysta Cab Service in Hyderabad | SM Cabs & Tours',
+    title: 'Innova Crysta Cab Service in Hyderabad | SM Travels',
     description:
-      'Innova Crysta cab service in Hyderabad from SM Cabs & Tours. Enquire about family outstation trips, temple visits and airport transfers with luggage.',
+      'Innova Crysta cab service in Hyderabad from SM Travels. Enquire about family outstation trips, temple visits and airport transfers with luggage.',
     keywords: [
       'Innova Crysta Cab Hyderabad',
       'Innova Crysta Taxi Hyderabad',
@@ -251,7 +251,7 @@ export const vehiclePages = [
     imageAlt: 'White MPV people carrier parked outside a modern building with palm trees',
     intro: [
       'An Innova Crysta is a people carrier with room for a family or a small group and their bags. It is a common choice for a longer family trip or a temple visit.',
-      'SM Cabs & Tours accepts Innova Crysta enquiries for outstation trips, pilgrimage journeys, airport transfers and local travel. Share your passenger count and route, and the team will discuss the suitable arrangement.',
+      'SM Travels accepts Innova Crysta enquiries for outstation trips, pilgrimage journeys, airport transfers and local travel. Share your passenger count and route, and the team will discuss the suitable arrangement.',
     ],
     suitedFor: [
       {
@@ -309,9 +309,9 @@ export const vehiclePages = [
     eyebrow: 'Tempo Traveller Enquiries',
     h1: 'Tempo Traveller Hire in Hyderabad',
     tagline: 'A larger vehicle for group bookings.',
-    title: 'Tempo Traveller in Hyderabad | SM Cabs & Tours',
+    title: 'Tempo Traveller in Hyderabad | SM Travels',
     description:
-      'Tempo Traveller hire in Hyderabad from SM Cabs & Tours. Enquire about group outstation trips, pilgrimage journeys and multi-day tours on WhatsApp.',
+      'Tempo Traveller hire in Hyderabad from SM Travels. Enquire about group outstation trips, pilgrimage journeys and multi-day tours on WhatsApp.',
     keywords: [
       'Tempo Traveller Hyderabad',
       'Tempo Traveller Hire Hyderabad',
@@ -326,7 +326,7 @@ export const vehiclePages = [
     imageAlt: 'White tempo traveller minibus parked beside a tree-lined road',
     intro: [
       'A Tempo Traveller is the larger option for a group that travels together. It suits a family function, a pilgrimage group or a multi-day tour with many bags.',
-      'SM Cabs & Tours accepts Tempo Traveller enquiries for group outstation trips, temple journeys and multi-day tours from Hyderabad. Share your group size, route and dates, and the team will discuss the arrangement.',
+      'SM Travels accepts Tempo Traveller enquiries for group outstation trips, temple journeys and multi-day tours from Hyderabad. Share your group size, route and dates, and the team will discuss the arrangement.',
     ],
     suitedFor: [
       {
@@ -385,9 +385,9 @@ export const vehiclePages = [
     h1: 'Bus Hire in Hyderabad for Group Travel',
     tagline: 'A larger option for group travel, functions and events.',
     rateNote: 'Ask about 22, 40 and 45-50 seater buses.',
-    title: 'Bus Hire in Hyderabad | Group Travel | SM Cabs & Tours',
+    title: 'Bus Hire in Hyderabad | Group Travel | SM Travels',
     description:
-      'Bus hire in Hyderabad from SM Cabs & Tours. Enquire about group travel for functions, events and corporate movement, with the details shared on WhatsApp.',
+      'Bus hire in Hyderabad from SM Travels. Enquire about group travel for functions, events and corporate movement, with the details shared on WhatsApp.',
     keywords: [
       'Bus Hire Hyderabad',
       'Bus Booking Hyderabad',
@@ -402,7 +402,7 @@ export const vehiclePages = [
     imageAlt: 'White tourist bus parked on a tree-lined highway with green fields behind',
     intro: [
       'A bus is the option for a large group that must move together. It suits a family function, an event, a company outing or a group journey outside the city.',
-      'SM Cabs & Tours accepts bus hire enquiries for group travel in and around Hyderabad. Share the number of travellers, the route and the date, and the team will discuss the arrangement with you.',
+      'SM Travels accepts bus hire enquiries for group travel in and around Hyderabad. Share the number of travellers, the route and the date, and the team will discuss the arrangement with you.',
     ],
     suitedFor: [
       {

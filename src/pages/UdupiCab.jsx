@@ -21,7 +21,7 @@ const aboutImage = '/images/udupi-krishna-matha-destination.webp'
 const ctaImage = '/images/udupi-cab-hero-krishna-matha.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Udupi cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Udupi cab trip.',
 )
 
 const heroHighlights = [
@@ -57,7 +57,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Udupi.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Udupi.',
   },
   {
     title: 'Round-Trip Cab',
@@ -66,7 +66,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Udupi.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Udupi.',
   },
   {
     title: 'Udupi Temple Pilgrimage',
@@ -75,7 +75,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Udupi temple pilgrimage trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Udupi temple pilgrimage trip from Hyderabad.',
   },
   {
     title: 'Customised Udupi Sightseeing Trip',
@@ -84,7 +84,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Udupi sightseeing trip from Hyderabad.',
+      'Hello SM Travels, I would like to discuss a customised Udupi sightseeing trip from Hyderabad.',
   },
 ]
 
@@ -142,7 +142,7 @@ const attractions = [
     note: 'Darshan timings, queue arrangements, sevas, offerings and festival schedules are managed by the matha and the Ashta Mathas. Our team arranges the cab travel only and cannot confirm a darshan slot.',
     cta: 'Enquire About a Matha Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to the Udupi Sri Krishna Matha.',
+      'Hello SM Travels, I would like to enquire about a visit to the Udupi Sri Krishna Matha.',
   },
   {
     name: 'Sri Anantheswara Temple',
@@ -153,7 +153,7 @@ const attractions = [
     note: 'This is an active place of worship. Please follow the temple customs and ask the temple staff before you take photographs inside.',
     cta: 'Ask About the Shiva Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about the Sri Anantheswara Temple in Udupi.',
+      'Hello SM Travels, I would like to enquire about the Sri Anantheswara Temple in Udupi.',
   },
   {
     name: 'Kadiyali Shri Mahishamardini Temple',
@@ -164,7 +164,7 @@ const attractions = [
     note: 'The temple is in Udupi town and is not part of the Krishna Matha complex. Please check the current temple timings locally on your travel date.',
     cta: 'Ask About the Kadiyali Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about the Kadiyali Shri Mahishamardini Temple in Udupi.',
+      'Hello SM Travels, I would like to enquire about the Kadiyali Shri Mahishamardini Temple in Udupi.',
   },
   {
     name: 'Shri Indrani Panchadurga Temple',
@@ -175,7 +175,7 @@ const attractions = [
     note: 'The temple is on a hill outside the town centre, and the access road and the steps must be checked on the day. It is not part of the Krishna Matha complex.',
     cta: 'Add the Panchadurga Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to add the Shri Indrani Panchadurga Temple to a Udupi trip.',
+      'Hello SM Travels, I would like to add the Shri Indrani Panchadurga Temple to a Udupi trip.',
   },
 ]
 
@@ -351,7 +351,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Udupi cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Udupi cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -600,7 +600,7 @@ function UdupiEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -891,7 +891,7 @@ export default function UdupiCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Plan your journey from Hyderabad to Udupi with SM Cabs &amp; Tours. Discover the
+                Plan your journey from Hyderabad to Udupi with SM Travels. Discover the
                 spiritual heritage of this coastal temple town and enquire about a private cab for
                 your trip.
               </p>
@@ -902,7 +902,7 @@ export default function UdupiCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Udupi cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Udupi cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1155,7 +1155,7 @@ export default function UdupiCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Udupi temple trip with the four temples listed on your page.',
+                'Hello SM Travels, I would like to enquire about a Udupi temple trip with the four temples listed on your page.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1199,7 +1199,7 @@ export default function UdupiCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Udupi cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Udupi cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1346,7 +1346,7 @@ export default function UdupiCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Udupi trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Udupi trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1393,8 +1393,8 @@ export default function UdupiCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1426,8 +1426,7 @@ export default function UdupiCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1519,7 +1518,7 @@ export default function UdupiCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Udupi cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Udupi cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1558,7 +1557,7 @@ export default function UdupiCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1633,7 +1632,7 @@ export default function UdupiCab() {
               Planning Your Udupi Temple Visit?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Udupi cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Udupi cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

@@ -21,7 +21,7 @@ const aboutImage = '/images/charminar-hyderabad.webp'
 const ctaImage = '/images/hyderabad-sightseeing-cab-hero-city.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad local sightseeing cab.',
+  'Hello SM Travels, I would like to chat about a Hyderabad local sightseeing cab.',
 )
 
 const heroHighlights = [
@@ -203,7 +203,7 @@ const tourCategories = [
     alt: 'Charminar monument in the old city of Hyderabad',
     icon: MapPin,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Hyderabad city sightseeing cab.',
+      'Hello SM Travels, I would like to enquire about a Hyderabad city sightseeing cab.',
   },
   {
     title: 'Hyderabad Temple Tour',
@@ -212,7 +212,7 @@ const tourCategories = [
     alt: 'White marble temple on a hill in Hyderabad',
     icon: Camera,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a temple tour around Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a temple tour around Hyderabad.',
   },
   {
     title: 'Hyderabad Family Tour',
@@ -221,7 +221,7 @@ const tourCategories = [
     alt: 'Lawns and walking paths at Lumbini Park beside Hussain Sagar',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a family sightseeing cab in Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a family sightseeing cab in Hyderabad.',
   },
   {
     title: 'Hyderabad Heritage Tour',
@@ -230,7 +230,7 @@ const tourCategories = [
     alt: 'Stone ramparts of Golconda Fort in Hyderabad',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a heritage tour in Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a heritage tour in Hyderabad.',
   },
   {
     title: 'Hyderabad Entertainment Tour',
@@ -239,7 +239,7 @@ const tourCategories = [
     alt: 'Film sets and gardens at a large studio complex near Hyderabad',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about an entertainment trip to Ramoji Film City or Wonderla.',
+      'Hello SM Travels, I would like to enquire about an entertainment trip to Ramoji Film City or Wonderla.',
   },
   {
     title: 'Customised Hyderabad Sightseeing',
@@ -248,7 +248,7 @@ const tourCategories = [
     alt: 'Landscaped gardens beside Hussain Sagar in Hyderabad',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised Hyderabad sightseeing plan.',
+      'Hello SM Travels, I would like to discuss a customised Hyderabad sightseeing plan.',
   },
 ]
 
@@ -413,7 +413,7 @@ const faqs = [
     a: `Share your pickup location, travel date, passenger count, tour type and the places you want to visit. Our team can give a quote after checking your requirements, or call ${company.phoneDisplay}.`,
   },
   {
-    q: 'How can I contact SM Cabs & Tours?',
+    q: 'How can I contact SM Travels?',
     a: `Call ${company.phoneDisplay} or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.`,
   },
 ]
@@ -450,7 +450,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about Hyderabad local sightseeing.'
+  'Hello SM Travels,\n\nI would like to enquire about Hyderabad local sightseeing.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -666,7 +666,7 @@ function SightseeingEnquiryForm() {
     const message = `${baseMessage}\n\n${lines.join('\n')}\n\nPlease share suitable vehicle options and sightseeing arrangements.`
 
     window.open(waLink(message), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -924,7 +924,7 @@ export default function HyderabadSightseeingCab() {
                 style={{ animationDelay: '260ms' }}
               >
                 Discover Hyderabad’s famous temples, historic monuments, gardens and family
-                attractions with SM Cabs &amp; Tours. Enquire about local sightseeing cabs, family
+                attractions with SM Travels. Enquire about local sightseeing cabs, family
                 trips and customised city tour arrangements.
               </p>
 
@@ -934,7 +934,7 @@ export default function HyderabadSightseeingCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad local sightseeing tour.',
+                    'Hello SM Travels, I would like to plan a Hyderabad local sightseeing tour.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1011,7 +1011,7 @@ export default function HyderabadSightseeingCab() {
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
             <p className="section-label">About Hyderabad Sightseeing</p>
-            <h2 className="mt-3 display-title">Explore Hyderabad with SM Cabs &amp; Tours</h2>
+            <h2 className="mt-3 display-title">Explore Hyderabad with SM Travels</h2>
 
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
@@ -1021,7 +1021,7 @@ export default function HyderabadSightseeingCab() {
                 of places to explore.
               </p>
               <p>
-                SM Cabs &amp; Tours helps visitors and residents enquire about local sightseeing
+                SM Travels helps visitors and residents enquire about local sightseeing
                 travel, temple visits, family outings and customised city journeys. Share the places
                 you want to see and the date you have in mind, and the team will discuss a suitable
                 plan.
@@ -1170,7 +1170,7 @@ export default function HyderabadSightseeingCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{place.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about a visit to ${place.name} on a Hyderabad sightseeing trip.`,
+                        `Hello SM Travels, I would like to enquire about a visit to ${place.name} on a Hyderabad sightseeing trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1193,7 +1193,7 @@ export default function HyderabadSightseeingCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Hyderabad sightseeing plan with multiple stops.',
+                'Hello SM Travels, I would like to enquire about a Hyderabad sightseeing plan with multiple stops.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1365,7 +1365,7 @@ export default function HyderabadSightseeingCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad sightseeing trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad sightseeing trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1412,8 +1412,8 @@ export default function HyderabadSightseeingCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours for a City Tour?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels for a City Tour?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1445,7 +1445,7 @@ export default function HyderabadSightseeingCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your City Tour in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A booking is confirmed only after SM Cabs &amp; Tours verifies and accepts the
+              A booking is confirmed only after SM Travels verifies and accepts the
               enquiry.
             </p>
           </Reveal>
@@ -1538,7 +1538,7 @@ export default function HyderabadSightseeingCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad sightseeing cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad sightseeing cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1577,7 +1577,7 @@ export default function HyderabadSightseeingCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Explore More Temple and Outstation Cabs</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning a journey outside the city? Explore these cab services with SM Cabs &amp;
+              Planning a journey outside the city? Explore these cab services with SM Travels &amp;
               Tours.
             </p>
           </Reveal>
@@ -1650,11 +1650,11 @@ export default function HyderabadSightseeingCab() {
           <Reveal className="max-w-2xl">
             <p className="section-label">Book Your Hyderabad City Tour</p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
-              Explore Hyderabad with SM Cabs &amp; Tours
+              Explore Hyderabad with SM Travels
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Planning a city tour, temple visit or family outing? Share your preferred destinations
-              with SM Cabs &amp; Tours and enquire about suitable local sightseeing cab options.
+              with SM Travels and enquire about suitable local sightseeing cab options.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

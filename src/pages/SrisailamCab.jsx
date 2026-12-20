@@ -20,7 +20,7 @@ const heroImage = '/images/srisailam-hero-krishna-river-temple.webp'
 const ctaImage = '/images/srisailam-tiger-reserve-forest.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Srisailam cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Srisailam cab booking.',
 )
 
 const heroHighlights = [
@@ -47,42 +47,42 @@ const bookingOptions = [
     text: 'Travel from Hyderabad to Srisailam with a one-way enquiry. Share your pickup point and travel date to discuss the arrangement.',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Srisailam.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Srisailam.',
   },
   {
     title: 'Hyderabad to Srisailam Round-Trip Cab',
     text: 'Plan a return journey to Hyderabad with a round-trip enquiry. Tell us your travel and return dates.',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Srisailam.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Srisailam.',
   },
   {
     title: 'Hyderabad to Srisailam Family Trip',
     text: 'Travelling with family? Share your passenger count and luggage needs to discuss a suitable vehicle category.',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Srisailam family trip.',
+      'Hello SM Travels, I would like to enquire about a Hyderabad to Srisailam family trip.',
   },
   {
     title: 'Srisailam Temple Visit Cab',
     text: 'Ask about transportation for your Mallikarjuna Swamy Temple darshan visit and the places you want to see nearby.',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a Srisailam temple visit cab from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Srisailam temple visit cab from Hyderabad.',
   },
   {
     title: 'Hyderabad to Srisailam Group Travel',
     text: 'A group journey can need a larger vehicle. Send your group size so our team can discuss the options.',
     icon: Building2,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about group travel from Hyderabad to Srisailam.',
+      'Hello SM Travels, I would like to enquire about group travel from Hyderabad to Srisailam.',
   },
   {
     title: 'Srisailam Multi-Day Trip',
     text: 'Planning more than one day for the temple and nearby places? Share your plan and stay schedule.',
     icon: Clock,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a multi-day Srisailam trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a multi-day Srisailam trip from Hyderabad.',
   },
 ]
 
@@ -222,7 +222,7 @@ const steps = [
   {
     number: '04',
     title: 'Confirm the Details',
-    text: 'Confirm the booking details directly with SM Cabs & Tours.',
+    text: 'Confirm the booking details directly with SM Travels.',
   },
 ]
 
@@ -264,7 +264,7 @@ const faqs = [
     a: 'Send your pickup location, travel date, trip type and preferred vehicle through WhatsApp to enquire about the applicable fare.',
   },
   {
-    q: 'How do I contact SM Cabs & Tours?',
+    q: 'How do I contact SM Travels?',
     a: `You can message us on WhatsApp or call ${company.phoneDisplay}. Our team will help you with your Hyderabad to Srisailam travel enquiry.`,
   },
 ]
@@ -277,7 +277,7 @@ const relatedDestinations = [
   { name: 'Hyderabad to Bhadrachalam Cab', href: '/destinations#bhadrachalam' },
 ]
 
-const baseMessage = 'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Srisailam cab.'
+const baseMessage = 'Hello SM Travels, I would like to enquire about a Hyderabad to Srisailam cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -814,7 +814,7 @@ export default function SrisailamCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a spiritual journey to Srisailam from Hyderabad? Travel with SM Cabs &amp; Tours.
+                Planning a spiritual journey to Srisailam from Hyderabad? Travel with SM Travels.
                 Enquire about one-way and round-trip cab bookings, family journeys and convenient
                 transportation for your Srisailam temple visit.
               </p>
@@ -825,7 +825,7 @@ export default function SrisailamCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to book a Hyderabad to Srisailam cab.',
+                    'Hello SM Travels, I would like to book a Hyderabad to Srisailam cab.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -907,7 +907,7 @@ export default function SrisailamCab() {
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
                 Srisailam is a temple town in the Nallamala hills of Andhra Pradesh, and many travellers
-                from Hyderabad plan the journey for a Mallikarjuna Swamy Temple visit. SM Cabs &amp; Tours
+                from Hyderabad plan the journey for a Mallikarjuna Swamy Temple visit. SM Travels
                 accepts cab enquiries for this route.
               </p>
               <p>
@@ -1066,7 +1066,7 @@ export default function SrisailamCab() {
                     <p className="mt-2 flex-1 text-[13.5px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Srisailam trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Srisailam trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1120,7 +1120,7 @@ export default function SrisailamCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Srisailam trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Srisailam trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1162,7 +1162,7 @@ export default function SrisailamCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">Cab Enquiries Made Simple</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Tell us how you plan the journey. Our team discusses the details with you before you decide.
@@ -1287,7 +1287,7 @@ export default function SrisailamCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Srisailam cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Srisailam cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1326,7 +1326,7 @@ export default function SrisailamCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Other Cab Routes from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more temple journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more temple journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1399,13 +1399,13 @@ export default function SrisailamCab() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Ready for your Srisailam temple visit? Share your travel requirements and enquire about a
-              suitable cab with SM Cabs &amp; Tours.
+              suitable cab with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to book a Hyderabad to Srisailam cab.',
+                  'Hello SM Travels, I would like to book a Hyderabad to Srisailam cab.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

@@ -22,7 +22,7 @@ const aboutImage = '/images/kasaragod-village-lake.webp'
 const ctaImage = '/images/ananthapura-temple-lamps-evening.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Ananthapadmanabha cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Ananthapadmanabha cab trip.',
 )
 
 const heroHighlights = [
@@ -51,7 +51,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Ananthapura in Kasaragod.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Ananthapura in Kasaragod.',
   },
   {
     title: 'Round-Trip Cab',
@@ -60,7 +60,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Ananthapura in Kasaragod.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Ananthapura in Kasaragod.',
   },
   {
     title: 'Multi-Day Travel',
@@ -69,7 +69,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a multi-day Hyderabad to Kasaragod travel plan.',
+      'Hello SM Travels, I would like to discuss a multi-day Hyderabad to Kasaragod travel plan.',
   },
   {
     title: 'Local Sightseeing',
@@ -78,7 +78,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about local sightseeing by cab in Kasaragod.',
+      'Hello SM Travels, I would like to enquire about local sightseeing by cab in Kasaragod.',
   },
 ]
 
@@ -130,7 +130,7 @@ const mainPlace = {
   note: 'This is an active temple with its own customs and a dress code. Entry, the timings and the rules for photography are set by the temple authorities, so please confirm them before your visit.',
   cta: 'Plan a Temple Visit',
   message:
-    'Hello SM Cabs & Tours, I would like to plan a visit to Ananthapura Lake Temple in Kasaragod.',
+    'Hello SM Travels, I would like to plan a visit to Ananthapura Lake Temple in Kasaragod.',
 }
 
 const nearbyPlaces = [
@@ -142,7 +142,7 @@ const nearbyPlaces = [
     alt: 'Bekal Fort in Kasaragod with dark laterite ramparts, an observation tower and the Arabian Sea and beach beyond',
     cta: 'Add Bekal Fort',
     message:
-      'Hello SM Cabs & Tours, I would like to include Bekal Fort in a Kasaragod trip.',
+      'Hello SM Travels, I would like to include Bekal Fort in a Kasaragod trip.',
   },
   {
     name: 'Chandragiri Fort',
@@ -152,7 +152,7 @@ const nearbyPlaces = [
     alt: 'Chandragiri Fort on a hill above a wide river mouth in Kasaragod with laterite walls, a watchtower and palm trees',
     cta: 'Add Chandragiri Fort',
     message:
-      'Hello SM Cabs & Tours, I would like to include Chandragiri Fort in a Kasaragod trip.',
+      'Hello SM Travels, I would like to include Chandragiri Fort in a Kasaragod trip.',
   },
   {
     name: 'Madhur Temple',
@@ -162,7 +162,7 @@ const nearbyPlaces = [
     alt: 'Madhur Temple near Kasaragod with a tall carved tower, a copper tiled roof and carved wooden pillars',
     cta: 'Add Madhur Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to include Madhur Temple in a Kasaragod trip.',
+      'Hello SM Travels, I would like to include Madhur Temple in a Kasaragod trip.',
   },
 ]
 
@@ -258,7 +258,7 @@ const steps = [
   {
     number: '03',
     title: 'Confirm Your Booking Directly with Our Team',
-    text: 'Confirm the final details with SM Cabs & Tours. An enquiry is not a confirmed booking.',
+    text: 'Confirm the final details with SM Travels. An enquiry is not a confirmed booking.',
   },
 ]
 
@@ -288,7 +288,7 @@ const faqs = [
     a: 'Yes. Give your area, your street or a nearby landmark, and our team will confirm the pickup point with you.',
   },
   {
-    q: 'How do I contact SM Cabs & Tours?',
+    q: 'How do I contact SM Travels?',
     a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
   },
   {
@@ -329,7 +329,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Ananthapadmanabha cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Ananthapadmanabha cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -567,7 +567,7 @@ function AnanthapadmanabhaEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -831,7 +831,7 @@ export default function AnanthapadmanabhaCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a journey from Hyderabad to Ananthapadmanabha? Contact SM Cabs &amp; Tours to
+                Planning a journey from Hyderabad to Ananthapadmanabha? Contact SM Travels to
                 discuss your outstation travel requirements and cab arrangements.
               </p>
 
@@ -1132,7 +1132,7 @@ export default function AnanthapadmanabhaCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Kasaragod sightseeing trip.',
+                'Hello SM Travels, I would like to enquire about a Kasaragod sightseeing trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1181,7 +1181,7 @@ export default function AnanthapadmanabhaCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Ananthapadmanabha cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Ananthapadmanabha cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1329,7 +1329,7 @@ export default function AnanthapadmanabhaCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Ananthapadmanabha trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Ananthapadmanabha trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1355,7 +1355,7 @@ export default function AnanthapadmanabhaCab() {
                 </p>
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to enquire about vehicles for a Hyderabad to Ananthapadmanabha trip.',
+                    'Hello SM Travels, I would like to enquire about vehicles for a Hyderabad to Ananthapadmanabha trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1378,8 +1378,8 @@ export default function AnanthapadmanabhaCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Travel with SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Travel with SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1411,8 +1411,7 @@ export default function AnanthapadmanabhaCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">How to Book Your Hyderabad to Ananthapadmanabha Cab</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1504,7 +1503,7 @@ export default function AnanthapadmanabhaCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Ananthapadmanabha cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Ananthapadmanabha cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1543,7 +1542,7 @@ export default function AnanthapadmanabhaCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1618,7 +1617,7 @@ export default function AnanthapadmanabhaCab() {
               Ready to Plan Your Journey?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Contact SM Cabs &amp; Tours to discuss your Hyderabad pickup and Ananthapadmanabha travel requirements.
+              Contact SM Travels to discuss your Hyderabad pickup and Ananthapadmanabha travel requirements.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

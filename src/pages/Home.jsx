@@ -253,8 +253,8 @@ const vehicles = [
 
 const faqs = [
   {
-    q: 'Does SM Cabs and Tours provide outstation cab services from Hyderabad?',
-    a: 'SM Cabs and Tours accepts enquiries for outstation journeys from Hyderabad to popular destinations across Telangana, Andhra Pradesh and other parts of South India. Contact us through WhatsApp to discuss your travel requirements.',
+    q: 'Does SM Travels provide outstation cab services from Hyderabad?',
+    a: 'SM Travels accepts enquiries for outstation journeys from Hyderabad to popular destinations across Telangana, Andhra Pradesh and other parts of South India. Contact us through WhatsApp to discuss your travel requirements.',
   },
   {
     q: 'Can I book a cab from Hyderabad to Tirupati?',
@@ -262,7 +262,7 @@ const faqs = [
   },
   {
     q: 'Do you provide Hyderabad to Srisailam cab services?',
-    a: 'You can contact SM Cabs and Tours to enquire about travel arrangements from Hyderabad to Srisailam, including your preferred travel schedule.',
+    a: 'You can contact SM Travels to enquire about travel arrangements from Hyderabad to Srisailam, including your preferred travel schedule.',
   },
   {
     q: 'Can I book a one-way cab?',
@@ -281,7 +281,7 @@ const faqs = [
     a: 'You can specify Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus as your preferred vehicle category. Availability will need to be confirmed.',
   },
   {
-    q: 'How can I book a cab with SM Cabs and Tours?',
+    q: 'How can I book a cab with SM Travels?',
     a: "You can book by sending your travel details through our website's WhatsApp enquiry form or by contacting us directly at +91 80082 38450.",
   },
   {
@@ -327,7 +327,7 @@ export default function Home() {
   const handleSubmit = (event) => {
     event.preventDefault()
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about a cab booking.',
+      'Hello SM Travels, I would like to enquire about a cab booking.',
       form.pickup && `Pickup location: ${form.pickup}`,
       form.destination && `Destination: ${form.destination}`,
       form.date && `Travel date: ${form.date}`,
@@ -344,7 +344,7 @@ export default function Home() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-navy">
         <img
-          src="/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp"
+          src="/images/sm-travels-hyderabad-outstation-cab.webp"
           alt="White SUV cab on a highway through green hills at sunrise"
           className="absolute inset-0 h-full w-full object-cover"
           width="1392"
@@ -358,7 +358,7 @@ export default function Home() {
           <div className="max-w-2xl">
             <p className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-white sm:text-[11px]">
               <Sparkles className="h-3.5 w-3.5 text-orange" aria-hidden="true" />
-              SM Cabs and Tours | Your Travel Partner
+              SM Travels | Your Travel Partner
             </p>
 
             <h1 className="mt-5 text-[34px] font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[56px]">
@@ -366,7 +366,7 @@ export default function Home() {
             </h1>
 
             <p className="mt-5 text-base leading-relaxed text-white/85 sm:text-[17px]">
-              Discover comfortable and convenient travel with SM Cabs and Tours. From outstation cab
+              Discover comfortable and convenient travel with SM Travels. From outstation cab
               services and spiritual journeys to sightseeing trips and family holidays, we help you plan
               your journeys across Hyderabad, Telangana, Andhra Pradesh and South India.
             </p>
@@ -403,7 +403,7 @@ export default function Home() {
 
           <div className="mt-10 max-w-3xl rounded-2xl border border-white/15 bg-white/[0.06] p-5 backdrop-blur-sm">
             <p className="text-[13px] leading-relaxed text-white/70">
-              Looking for outstation cabs from Hyderabad? SM Cabs and Tours helps you enquire about cab
+              Looking for outstation cabs from Hyderabad? SM Travels helps you enquire about cab
               bookings for popular destinations across Telangana, Andhra Pradesh and South India. Share your
               pickup location, destination and travel date to receive a booking response through WhatsApp.
             </p>
@@ -531,8 +531,7 @@ export default function Home() {
             </form>
 
             <p className="mt-5 border-t border-navy/10 pt-5 text-[13px] leading-relaxed text-slate">
-              Planning an outstation trip, pilgrimage or sightseeing journey? Send your requirements to SM
-              Cabs and Tours and discuss your travel arrangements.
+              Planning an outstation trip, pilgrimage or sightseeing journey? Send your requirements to SM Travels and discuss your travel arrangements.
             </p>
           </div>
         </div>
@@ -545,7 +544,7 @@ export default function Home() {
             <SectionHeading eyebrow="Who We Are" title="Making Every Journey Easier to Plan" />
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate">
               <p>
-                At SM Cabs and Tours, we focus on making travel planning simple and convenient. We help
+                At SM Travels, we focus on making travel planning simple and convenient. We help
                 individuals, families and groups enquire about cab services for local travel, outstation
                 journeys, pilgrimage visits and sightseeing tours.
               </p>
@@ -555,7 +554,7 @@ export default function Home() {
               </p>
               <p>
                 Whether you are travelling for a temple visit, a family vacation, a business trip or a
-                weekend escape, SM Cabs and Tours is here to help you plan your next journey.
+                weekend escape, SM Travels is here to help you plan your next journey.
               </p>
             </div>
             <a href="#services" className="btn-navy mt-7">
@@ -598,7 +597,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="What We Offer"
             title="Cab Services for Every Kind of Journey"
-            intro="Explore cab booking options for different travel needs with SM Cabs and Tours."
+            intro="Explore cab booking options for different travel needs with SM Travels."
             center
           />
 
@@ -627,7 +626,7 @@ export default function Home() {
 
           <div className="mt-9 text-center">
             <a
-              href={waLink('Hello SM Cabs and Tours, I would like to enquire about your cab services.')}
+              href={waLink('Hello SM Travels, I would like to enquire about your cab services.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"
@@ -645,7 +644,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Explore With Us"
             title="Discover Popular Travel Destinations Across South India"
-            intro="From sacred temples and historic places to scenic hill stations and relaxing holiday destinations, explore some of the popular places you can plan to visit with SM Cabs and Tours."
+            intro="From sacred temples and historic places to scenic hill stations and relaxing holiday destinations, explore some of the popular places you can plan to visit with SM Travels."
             center
           />
 
@@ -718,7 +717,7 @@ export default function Home() {
             <SectionHeading eyebrow="Plan Your Outstation Journey" title="Popular Cab Routes from Hyderabad" />
             <p className="mt-4 text-[15px] leading-relaxed text-slate">
               Looking for outstation cab booking from Hyderabad? Explore popular travel routes and enquire
-              about your preferred journey with SM Cabs and Tours.
+              about your preferred journey with SM Travels.
             </p>
             <p className="mt-5 rounded-2xl bg-mist p-5 text-[14px] leading-relaxed text-slate">
               Looking for a Hyderabad to Tirupati cab, Hyderabad to Srisailam taxi or an outstation cab for
@@ -726,7 +725,7 @@ export default function Home() {
               about your journey.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I would like to enquire about an outstation cab route.')}
+              href={waLink('Hello SM Travels, I would like to enquire about an outstation cab route.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -854,7 +853,7 @@ export default function Home() {
                 will discuss the options.
               </p>
               <a
-                href={waLink('Hello SM Cabs and Tours, I would like to enquire about vehicle availability.')}
+                href={waLink('Hello SM Travels, I would like to enquire about vehicle availability.')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary mt-5"
@@ -913,7 +912,7 @@ export default function Home() {
                 let us help you plan your next travel experience.
               </p>
               <p className="mt-3 text-[15px] leading-relaxed text-white/70">
-                Share your destination and travel details with SM Cabs and Tours. Connect with us through
+                Share your destination and travel details with SM Travels. Connect with us through
                 WhatsApp to discuss your booking.
               </p>
 

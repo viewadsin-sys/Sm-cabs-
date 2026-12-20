@@ -22,7 +22,7 @@ const aboutImage = '/images/kumbakonam-temple-street.webp'
 const ctaImage = '/images/kumbakonam-temple-lamps-evening.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Kumbakonam cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Kumbakonam cab trip.',
 )
 
 const heroHighlights = [
@@ -51,7 +51,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Kumbakonam.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Kumbakonam.',
   },
   {
     title: 'Round-Trip Cab',
@@ -60,7 +60,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Kumbakonam.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Kumbakonam.',
   },
   {
     title: 'Multi-Day Travel',
@@ -69,7 +69,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a multi-day Hyderabad to Kumbakonam travel plan.',
+      'Hello SM Travels, I would like to discuss a multi-day Hyderabad to Kumbakonam travel plan.',
   },
   {
     title: 'Local Sightseeing',
@@ -78,7 +78,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about local sightseeing by cab in Kumbakonam.',
+      'Hello SM Travels, I would like to enquire about local sightseeing by cab in Kumbakonam.',
   },
 ]
 
@@ -131,7 +131,7 @@ const attractions = [
     note: 'This is an active temple with its own customs. Darshan timings, ritual arrangements, dress rules and entry to the inner shrines are managed by the temple authorities, so please confirm those details with them.',
     cta: 'Enquire About the Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to Adi Kumbeswarar Temple in Kumbakonam.',
+      'Hello SM Travels, I would like to enquire about a visit to Adi Kumbeswarar Temple in Kumbakonam.',
   },
   {
     name: 'Sarangapani Temple',
@@ -142,7 +142,7 @@ const attractions = [
     note: 'This is an active temple. Darshan arrangements and entry to the inner halls are managed by the temple authorities, so please check the current details with them.',
     cta: 'Add Sarangapani Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to include Sarangapani Temple in a Kumbakonam trip.',
+      'Hello SM Travels, I would like to include Sarangapani Temple in a Kumbakonam trip.',
   },
   {
     name: 'Mahamaham Tank',
@@ -153,7 +153,7 @@ const attractions = [
     note: 'The tank and the mandapams are managed by the temple and civic authorities. The festival days are very busy, so please plan your visit and the parking with our team in advance.',
     cta: 'Ask About Mahamaham Tank',
     message:
-      'Hello SM Cabs & Tours, I would like to include the Mahamaham tank in a Kumbakonam trip.',
+      'Hello SM Travels, I would like to include the Mahamaham tank in a Kumbakonam trip.',
   },
   {
     name: 'Ramaswamy Temple',
@@ -164,7 +164,7 @@ const attractions = [
     note: 'This is an active temple. Visiting hours, entry to the corridor with the paintings and the rules for photography are managed by the temple authorities.',
     cta: 'Include Ramaswamy Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to include Ramaswamy Temple in a Kumbakonam trip.',
+      'Hello SM Travels, I would like to include Ramaswamy Temple in a Kumbakonam trip.',
   },
 ]
 
@@ -178,7 +178,7 @@ const nearbyPlaces = [
     note: 'The temple is a protected monument under the Archaeological Survey of India and is also an active place of worship. Please confirm the visiting hours before you plan the stop.',
     cta: 'Add Darasuram to the Plan',
     message:
-      'Hello SM Cabs & Tours, I would like to include the Airavatesvara Temple at Darasuram in a Kumbakonam trip.',
+      'Hello SM Travels, I would like to include the Airavatesvara Temple at Darasuram in a Kumbakonam trip.',
   },
 ]
 
@@ -274,7 +274,7 @@ const steps = [
   {
     number: '03',
     title: 'Confirm Your Booking Directly with Our Team',
-    text: 'Confirm the final details with SM Cabs & Tours. An enquiry is not a confirmed booking.',
+    text: 'Confirm the final details with SM Travels. An enquiry is not a confirmed booking.',
   },
 ]
 
@@ -304,7 +304,7 @@ const faqs = [
     a: 'Yes. Choose Local Sightseeing as the journey type. Tell our team the places you want in and around the town, and the local plan can be discussed.',
   },
   {
-    q: 'How do I contact SM Cabs & Tours?',
+    q: 'How do I contact SM Travels?',
     a: `Call ${company.phoneDisplay} or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.`,
   },
   {
@@ -345,7 +345,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Kumbakonam cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Kumbakonam cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -583,7 +583,7 @@ function KumbakonamEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -846,7 +846,7 @@ export default function KumbakonamCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Plan your journey from Hyderabad to Kumbakonam with SM Cabs &amp; Tours. Enquire
+                Plan your journey from Hyderabad to Kumbakonam with SM Travels. Enquire
                 about comfortable outstation travel, temple visits and local sightseeing.
               </p>
 
@@ -1149,7 +1149,7 @@ export default function KumbakonamCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Kumbakonam temple town trip.',
+                'Hello SM Travels, I would like to enquire about a Kumbakonam temple town trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1192,7 +1192,7 @@ export default function KumbakonamCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Kumbakonam cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Kumbakonam cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1340,7 +1340,7 @@ export default function KumbakonamCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kumbakonam trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kumbakonam trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1366,7 +1366,7 @@ export default function KumbakonamCab() {
                 </p>
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to enquire about vehicles for a Hyderabad to Kumbakonam trip.',
+                    'Hello SM Travels, I would like to enquire about vehicles for a Hyderabad to Kumbakonam trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1389,8 +1389,8 @@ export default function KumbakonamCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Travel with SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Travel with SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1422,8 +1422,7 @@ export default function KumbakonamCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">How to Book Your Hyderabad to Kumbakonam Cab</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1515,7 +1514,7 @@ export default function KumbakonamCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Kumbakonam cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Kumbakonam cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1554,7 +1553,7 @@ export default function KumbakonamCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1629,7 +1628,7 @@ export default function KumbakonamCab() {
               Ready to Plan Your Kumbakonam Journey?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Contact SM Cabs &amp; Tours to discuss your Hyderabad to Kumbakonam cab requirements.
+              Contact SM Travels to discuss your Hyderabad to Kumbakonam cab requirements.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

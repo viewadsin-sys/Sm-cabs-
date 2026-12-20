@@ -355,7 +355,7 @@ const faqs = [
     a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. You can also open the Hyderabad to Goa cab service page and send your details from there.',
   },
   {
-    q: 'How do I contact SM Cabs & Tours?',
+    q: 'How do I contact SM Travels?',
     a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. Our team replies with the available options for your journey.',
   },
 ]
@@ -470,7 +470,7 @@ function GoaEnquiryForm() {
     }
 
     const lines = [
-      'Hello SM Cabs & Tours,',
+      'Hello SM Travels,',
       '',
       'I would like to enquire about a Hyderabad to Goa cab journey.',
       '',
@@ -490,7 +490,7 @@ function GoaEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -674,7 +674,7 @@ function GoaEnquiryForm() {
 
 export default function GoaDestinationsPage() {
   const whatsappNow = waLink(
-    'Hello SM Cabs & Tours, I would like to enquire about a Hyderabad to Goa cab journey.',
+    'Hello SM Travels, I would like to enquire about a Hyderabad to Goa cab journey.',
   )
 
   const relatedStates = stateDirectory.map((item) => ({
@@ -746,7 +746,7 @@ export default function GoaDestinationsPage() {
               style={{ animationDelay: '260ms' }}
             >
               Discover Goa&apos;s beautiful beaches, historic forts, churches, scenic viewpoints and
-              vibrant coastal attractions. Plan your journey from Hyderabad with SM Cabs &amp; Tours.
+              vibrant coastal attractions. Plan your journey from Hyderabad with SM Travels.
             </p>
 
             <div
@@ -992,7 +992,7 @@ export default function GoaDestinationsPage() {
                     ) : null}
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about a Goa trip that includes ${place.name}.`,
+                        `Hello SM Travels, I would like to enquire about a Goa trip that includes ${place.name}.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1014,7 +1014,7 @@ export default function GoaDestinationsPage() {
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
             <p className="section-label">Cab Service</p>
-            <h2 className="mt-3 display-title">Travel from Hyderabad to Goa with SM Cabs &amp; Tours</h2>
+            <h2 className="mt-3 display-title">Travel from Hyderabad to Goa with SM Travels</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               The Hyderabad to Goa cab service is an outstation journey that our team plans with you.
               Send your travel date, your pickup area and the places you want to cover, and we will
@@ -1125,7 +1125,7 @@ export default function GoaDestinationsPage() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like help planning a Goa sightseeing trip from Hyderabad.',
+                'Hello SM Travels, I would like help planning a Goa sightseeing trip from Hyderabad.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1141,8 +1141,8 @@ export default function GoaDestinationsPage() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               We work on enquiries. Share your plan, and our team helps you discuss the details
               before anything is confirmed.
@@ -1214,7 +1214,7 @@ export default function GoaDestinationsPage() {
                 </p>
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to enquire about vehicles for a Hyderabad to Goa journey.',
+                    'Hello SM Travels, I would like to enquire about vehicles for a Hyderabad to Goa journey.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1240,8 +1240,7 @@ export default function GoaDestinationsPage() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Goa Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1458,7 +1457,7 @@ export default function GoaDestinationsPage() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Discover Goa&apos;s beautiful beaches, heritage attractions and scenic destinations.
-              Contact SM Cabs &amp; Tours to discuss your journey from Hyderabad.
+              Contact SM Travels to discuss your journey from Hyderabad.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

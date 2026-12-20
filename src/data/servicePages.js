@@ -83,9 +83,9 @@ export const oneWayService = {
     'WhatsApp Enquiry',
   ],
   seoTitle:
-    'One-Way Cab Services from Hyderabad | SM Cabs & Tours',
+    'One-Way Cab Services from Hyderabad | SM Travels',
   seoDescription:
-    'Book a one-way cab from Hyderabad with SM Cabs & Tours. Enquire about single-journey taxis to Tirupati, Srisailam, Vijayawada, Bangalore and other cities.',
+    'Book a one-way cab from Hyderabad with SM Travels. Enquire about single-journey taxis to Tirupati, Srisailam, Vijayawada, Bangalore and other cities.',
   keywords: [
     'One Way Cab Services Hyderabad',
     'One Way Cab from Hyderabad',
@@ -100,7 +100,7 @@ export const oneWayService = {
   introTitle: 'A Single Journey, Planned Around Your Destination',
   introParagraphs: [
     'A one-way cab suits a journey that ends in another city. You travel from your pickup point to your destination and the trip closes there, so you do not plan or pay for a return leg in the same vehicle.',
-    'SM Cabs & Tours accepts enquiries for one-way journeys from Hyderabad and for journeys that end in Hyderabad. The route, the stops you want and the vehicle are discussed with our team before you confirm.',
+    'SM Travels accepts enquiries for one-way journeys from Hyderabad and for journeys that end in Hyderabad. The route, the stops you want and the vehicle are discussed with our team before you confirm.',
   ],
   introHighlights: [
     'Journeys in one direction only.',
@@ -258,7 +258,7 @@ export const roundTripService = {
   h1: 'Round-Trip Cab Services from Hyderabad',
   heroText:
     'Travel to your destination and return to Hyderabad with the same cab and driver. Share your travel date and return date to enquire about a round trip.',
-  heroImage: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
+  heroImage: '/images/sm-travels-hyderabad-outstation-cab.webp',
   heroAlt: 'White SUV cab on a highway through green hills at sunrise',
   highlights: [
     'Onward and Return Journey',
@@ -267,9 +267,9 @@ export const roundTripService = {
     'WhatsApp Enquiry',
   ],
   seoTitle:
-    'Round-Trip Cab Services from Hyderabad | SM Cabs & Tours',
+    'Round-Trip Cab Services from Hyderabad | SM Travels',
   seoDescription:
-    'Book a round-trip cab from Hyderabad with SM Cabs & Tours. Enquire about return journeys to Tirupati, Srisailam, Goa, Ooty and other destinations.',
+    'Book a round-trip cab from Hyderabad with SM Travels. Enquire about return journeys to Tirupati, Srisailam, Goa, Ooty and other destinations.',
   keywords: [
     'Round Trip Cab Services Hyderabad',
     'Round Trip Cab from Hyderabad',
@@ -283,7 +283,7 @@ export const roundTripService = {
   introTitle: 'One Cab for the Journey and the Return',
   introParagraphs: [
     'A round trip keeps the same cab and driver with you for the onward journey and the return. It suits temple visits, family functions and short holidays where you return to Hyderabad on a planned date.',
-    'SM Cabs & Tours accepts round-trip enquiries from Hyderabad. Your starting point, the destination, the return date and the time you need at the destination are discussed with our team before you confirm.',
+    'SM Travels accepts round-trip enquiries from Hyderabad. Your starting point, the destination, the return date and the time you need at the destination are discussed with our team before you confirm.',
   ],
   introHighlights: [
     'Onward and return travel in one arrangement.',
@@ -436,9 +436,9 @@ export const multiDayService = {
     'WhatsApp Enquiry',
   ],
   seoTitle:
-    'Multi-Day Tour Packages from Hyderabad | SM Cabs & Tours',
+    'Multi-Day Tour Packages from Hyderabad | SM Travels',
   seoDescription:
-    'Plan a multi-day tour from Hyderabad with SM Cabs & Tours. Enquire about multi-city cab travel for temple tours, family holidays and South India trips.',
+    'Plan a multi-day tour from Hyderabad with SM Travels. Enquire about multi-city cab travel for temple tours, family holidays and South India trips.',
   keywords: [
     'Multi Day Tour Packages Hyderabad',
     'Multi Day Cab from Hyderabad',
@@ -452,7 +452,7 @@ export const multiDayService = {
   introTitle: 'Several Places, One Travel Plan',
   introParagraphs: [
     'A multi-day tour covers more than one destination in a single trip. The cab stays with you across the days, so you travel between places without arranging a new cab each time.',
-    'SM Cabs & Tours accepts multi-day enquiries from Hyderabad. Share the places you want to cover, the number of days and your group size, and our team discusses the route and the travel plan with you.',
+    'SM Travels accepts multi-day enquiries from Hyderabad. Share the places you want to cover, the number of days and your group size, and our team discusses the route and the travel plan with you.',
   ],
   introHighlights: [
     'Plans that cover several places.',

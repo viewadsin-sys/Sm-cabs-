@@ -23,7 +23,7 @@ const aboutImage = '/images/outstation-trip-scenic-indian-highway.webp'
 const ctaImage = '/images/mancherial-hyderabad-departure.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Khammam to Hyderabad cab booking.',
+  'Hello SM Travels, I would like to chat about a Khammam to Hyderabad cab booking.',
 )
 
 const heroHighlights = [
@@ -53,7 +53,7 @@ const journeyOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Khammam to Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Khammam to Hyderabad.',
   },
   {
     title: 'Round-Trip Cab',
@@ -62,7 +62,7 @@ const journeyOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Khammam and Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Khammam and Hyderabad.',
   },
   {
     title: 'Family Travel',
@@ -71,7 +71,7 @@ const journeyOptions = [
     alt: 'Family with luggage walking to a cab before an outstation trip',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a family cab from Khammam to Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a family cab from Khammam to Hyderabad.',
   },
   {
     title: 'Business Travel',
@@ -80,7 +80,7 @@ const journeyOptions = [
     alt: 'Business traveller with a laptop bag beside a sedan outside an office building',
     icon: Briefcase,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a business travel cab from Khammam to Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a business travel cab from Khammam to Hyderabad.',
   },
 ]
 
@@ -253,7 +253,7 @@ const faqs = [
     a: 'Yes. Add the passenger count and the luggage details. Our team will help you discuss a suitable vehicle category for your family.',
   },
   {
-    q: 'How do I contact SM Cabs & Tours?',
+    q: 'How do I contact SM Travels?',
     a: `Call ${company.phoneDisplay} or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.`,
   },
 ]
@@ -297,7 +297,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a cab from Khammam to Hyderabad.'
+  'Hello SM Travels,\n\nI would like to enquire about a cab from Khammam to Hyderabad.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -545,7 +545,7 @@ function KhammamEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -844,7 +844,7 @@ export default function KhammamToHyderabadCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Looking for a convenient cab from Khammam to Hyderabad? SM Cabs &amp; Tours provides
+                Looking for a convenient cab from Khammam to Hyderabad? SM Travels provides
                 enquiry options for one-way journeys, round trips, family travel and customised
                 outstation cab requirements.
               </p>
@@ -855,7 +855,7 @@ export default function KhammamToHyderabadCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Khammam to Hyderabad cab trip.',
+                    'Hello SM Travels, I would like to plan a Khammam to Hyderabad cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -938,7 +938,7 @@ export default function KhammamToHyderabadCab() {
 
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
-                SM Cabs &amp; Tours helps travellers enquire about convenient cab journeys from
+                SM Travels helps travellers enquire about convenient cab journeys from
                 Khammam to Hyderabad. Khammam is a busy town in eastern Telangana, and many people
                 travel from here to Hyderabad for work, family commitments, education, medical
                 appointments and personal visits.
@@ -1081,7 +1081,7 @@ export default function KhammamToHyderabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a drop location in Hyderabad for a Khammam cab.',
+                'Hello SM Travels, I would like to enquire about a drop location in Hyderabad for a Khammam cab.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1244,7 +1244,7 @@ export default function KhammamToHyderabadCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Khammam to Hyderabad trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Khammam to Hyderabad trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1342,8 +1342,8 @@ export default function KhammamToHyderabadCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours for This Route?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels for This Route?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1375,7 +1375,7 @@ export default function KhammamToHyderabadCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A booking is confirmed only after SM Cabs &amp; Tours verifies and accepts the
+              A booking is confirmed only after SM Travels verifies and accepts the
               enquiry.
             </p>
           </Reveal>
@@ -1468,7 +1468,7 @@ export default function KhammamToHyderabadCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Khammam to Hyderabad cab booking.',
+                'Hello SM Travels, I have a question about a Khammam to Hyderabad cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1507,7 +1507,7 @@ export default function KhammamToHyderabadCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1582,7 +1582,7 @@ export default function KhammamToHyderabadCab() {
               Planning Your Journey from Khammam to Hyderabad?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Share your travel details with SM Cabs &amp; Tours and enquire about a suitable cab for
+              Share your travel details with SM Travels and enquire about a suitable cab for
               your journey.
             </p>
 

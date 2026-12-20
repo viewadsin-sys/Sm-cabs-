@@ -67,7 +67,7 @@ export default function HolidayForm({ idPrefix = 'holiday', withCategory = false
     }
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about a holiday trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a holiday trip from Hyderabad.',
       `Name: ${form.name}`,
       `Mobile number: ${form.mobile}`,
       `Starting location: ${form.start}`,

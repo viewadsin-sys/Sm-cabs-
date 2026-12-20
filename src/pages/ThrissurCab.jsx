@@ -22,7 +22,7 @@ const aboutImage = '/images/thrissur-temple-city-street.webp'
 const ctaImage = '/images/thrissur-pooram-evening.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Thrissur cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Thrissur cab trip.',
 )
 
 const heroHighlights = [
@@ -51,7 +51,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Thrissur.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Thrissur.',
   },
   {
     title: 'Round-Trip Cab',
@@ -60,7 +60,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Thrissur.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Thrissur.',
   },
   {
     title: 'Multi-Day Travel',
@@ -69,7 +69,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a multi-day Hyderabad to Thrissur travel plan.',
+      'Hello SM Travels, I would like to discuss a multi-day Hyderabad to Thrissur travel plan.',
   },
   {
     title: 'Local Sightseeing',
@@ -78,7 +78,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about local sightseeing by cab in Thrissur.',
+      'Hello SM Travels, I would like to enquire about local sightseeing by cab in Thrissur.',
   },
 ]
 
@@ -131,7 +131,7 @@ const attractions = [
     note: 'This is an active temple with its own customs and a dress code. Darshan timings and entry to the inner shrines are managed by the temple authorities, so please confirm those details with them.',
     cta: 'Plan a Vadakkumnathan Visit',
     message:
-      'Hello SM Cabs & Tours, I would like to plan a visit to Vadakkumnathan Temple in Thrissur.',
+      'Hello SM Travels, I would like to plan a visit to Vadakkumnathan Temple in Thrissur.',
   },
   {
     name: 'Guruvayur Temple',
@@ -142,7 +142,7 @@ const attractions = [
     note: 'Guruvayur is in a different town, so the drive and the time at the temple need their own place in the plan. Darshan rules, the dress code and the timings are set by the temple authorities, so please confirm them before your visit.',
     cta: 'Add Guruvayur to the Plan',
     message:
-      'Hello SM Cabs & Tours, I would like to include Guruvayur Temple in a Thrissur trip.',
+      'Hello SM Travels, I would like to include Guruvayur Temple in a Thrissur trip.',
   },
   {
     name: 'Athirappilly Waterfalls',
@@ -153,7 +153,7 @@ const attractions = [
     note: 'The falls are in a protected forest area. Entry, parking and the paths to the viewpoints are managed by the forest department, and the falls may be closed to visitors when the water is very high. Please confirm the current arrangements before you travel.',
     cta: 'Ask About Athirappilly',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a cab to Athirappilly Waterfalls near Thrissur.',
+      'Hello SM Travels, I would like to enquire about a cab to Athirappilly Waterfalls near Thrissur.',
   },
 ]
 
@@ -249,7 +249,7 @@ const steps = [
   {
     number: '03',
     title: 'Confirm Your Booking Directly with Our Team',
-    text: 'Confirm the final details with SM Cabs & Tours. An enquiry is not a confirmed booking.',
+    text: 'Confirm the final details with SM Travels. An enquiry is not a confirmed booking.',
   },
 ]
 
@@ -320,7 +320,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Thrissur cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Thrissur cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -558,7 +558,7 @@ function ThrissurEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -821,7 +821,7 @@ export default function ThrissurCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Explore the cultural heritage and scenic attractions of Kerala with SM Cabs &amp;
+                Explore the cultural heritage and scenic attractions of Kerala with SM Travels &amp;
                 Tours. Plan your journey from Hyderabad to Thrissur and enquire about convenient
                 outstation cab and sightseeing options.
               </p>
@@ -1080,7 +1080,7 @@ export default function ThrissurCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Thrissur sightseeing trip.',
+                'Hello SM Travels, I would like to enquire about a Thrissur sightseeing trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1129,7 +1129,7 @@ export default function ThrissurCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Thrissur cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Thrissur cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1277,7 +1277,7 @@ export default function ThrissurCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Thrissur trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Thrissur trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1303,7 +1303,7 @@ export default function ThrissurCab() {
                 </p>
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to enquire about vehicles for a Hyderabad to Thrissur trip.',
+                    'Hello SM Travels, I would like to enquire about vehicles for a Hyderabad to Thrissur trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1326,8 +1326,8 @@ export default function ThrissurCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Travel with SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Travel with SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1359,8 +1359,7 @@ export default function ThrissurCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">How to Book Your Hyderabad to Thrissur Cab</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1452,7 +1451,7 @@ export default function ThrissurCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Thrissur cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Thrissur cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1491,7 +1490,7 @@ export default function ThrissurCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1566,7 +1565,7 @@ export default function ThrissurCab() {
               Ready to Plan Your Thrissur Journey?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Contact SM Cabs &amp; Tours to discuss your Hyderabad to Thrissur cab requirements.
+              Contact SM Travels to discuss your Hyderabad to Thrissur cab requirements.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

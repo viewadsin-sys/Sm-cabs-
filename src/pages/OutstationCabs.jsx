@@ -18,7 +18,7 @@ import { outstationDestinations } from '../data/outstationDestinations.js'
 import { inr, startingFareNote } from '../data/routeFares.js'
 
 const heroImage = '/images/outstation-hero-indian-highway.webp'
-const ctaImage = '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp'
+const ctaImage = '/images/sm-travels-hyderabad-outstation-cab.webp'
 
 const heroHighlights = [
   'One-Way Travel Enquiries',
@@ -45,7 +45,7 @@ const outstationServices = [
       'Multiple vehicle categories.',
     ],
     cta: 'Enquire About One-Way Cabs',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a one-way outstation cab from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a one-way outstation cab from Hyderabad.',
   },
   {
     id: 'round-trip',
@@ -64,7 +64,7 @@ const outstationServices = [
       'Vehicle selection.',
     ],
     cta: 'Enquire About Round-Trip Cabs',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a round-trip outstation cab from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about a round-trip outstation cab from Hyderabad.',
   },
   {
     id: 'multi-city',
@@ -83,7 +83,7 @@ const outstationServices = [
       'Flexible itinerary discussions.',
     ],
     cta: 'Plan a Multi-City Journey',
-    message: 'Hello SM Cabs and Tours, I would like to plan a multi-city outstation journey from Hyderabad.',
+    message: 'Hello SM Travels, I would like to plan a multi-city outstation journey from Hyderabad.',
   },
   {
     id: 'family-group',
@@ -102,7 +102,7 @@ const outstationServices = [
       'Custom journey requirements.',
     ],
     cta: 'Enquire About Group Travel',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about outstation travel for a family or group.',
+    message: 'Hello SM Travels, I would like to enquire about outstation travel for a family or group.',
   },
 ]
 
@@ -240,7 +240,7 @@ const faqs = [
   },
   {
     q: 'How can I confirm my outstation cab booking?',
-    a: 'Contact SM Cabs & Tours through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
+    a: 'Contact SM Travels through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
   },
 ]
 
@@ -307,7 +307,7 @@ function OutstationForm() {
     }
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about an outstation cab from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about an outstation cab from Hyderabad.',
       `Name: ${form.name}`,
       `Mobile number: ${form.mobile}`,
       `Pickup location: ${form.pickup}`,
@@ -588,7 +588,7 @@ export default function OutstationCabs() {
               className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
               style={{ animationDelay: '260ms' }}
             >
-              Planning a journey outside Hyderabad? SM Cabs &amp; Tours makes it convenient to enquire
+              Planning a journey outside Hyderabad? SM Travels makes it convenient to enquire
               about outstation cab services for one-way trips, round-trip journeys, family travel,
               business visits and holiday journeys.
             </p>
@@ -607,7 +607,7 @@ export default function OutstationCabs() {
             >
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to book an outstation cab from Hyderabad.',
+                  'Hello SM Travels, I would like to book an outstation cab from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -618,7 +618,7 @@ export default function OutstationCabs() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about an outstation cab booking.',
+                  'Hello SM Travels, I would like to chat about an outstation cab booking.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -698,7 +698,7 @@ export default function OutstationCabs() {
         <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <Reveal>
             <p className="section-label">About Our Outstation Cabs</p>
-            <h2 className="mt-3 display-title">Travel Beyond Hyderabad with SM Cabs &amp; Tours</h2>
+            <h2 className="mt-3 display-title">Travel Beyond Hyderabad with SM Travels</h2>
 
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
@@ -707,7 +707,7 @@ export default function OutstationCabs() {
                 is an important part of your journey.
               </p>
               <p>
-                SM Cabs &amp; Tours accepts enquiries for outstation cab travel from Hyderabad to
+                SM Travels accepts enquiries for outstation cab travel from Hyderabad to
                 destinations across South India.
               </p>
               <p>
@@ -933,7 +933,7 @@ export default function OutstationCabs() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for outstation travel from Hyderabad.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for outstation travel from Hyderabad.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -976,7 +976,7 @@ export default function OutstationCabs() {
         <div className="container-x">
           <Reveal>
             <SectionHeading
-              label="Why Choose SM Cabs & Tours"
+              label="Why Choose SM Travels"
               title="Make Your Outstation Travel Enquiry Simple"
               intro="A clear plan and one conversation is often all it takes to get a journey moving."
             />
@@ -1050,7 +1050,7 @@ export default function OutstationCabs() {
             <SectionHeading
               label="Service Coverage"
               title="Outstation Journeys Across South India"
-              intro="SM Cabs & Tours accepts enquiries for outstation journeys from Hyderabad to places across South India. Every destination page is listed above."
+              intro="SM Travels accepts enquiries for outstation journeys from Hyderabad to places across South India. Every destination page is listed above."
             />
           </Reveal>
 
@@ -1100,7 +1100,7 @@ export default function OutstationCabs() {
               Have a different question about an outstation journey? Send it to us on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about outstation cab services.')}
+              href={waLink('Hello SM Travels, I have a question about outstation cab services.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -1152,13 +1152,13 @@ export default function OutstationCabs() {
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               From one-way journeys to round-trip holidays and multi-city travel, plan your next outstation
-              journey with SM Cabs &amp; Tours.
+              journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to book an outstation cab from Hyderabad.',
+                  'Hello SM Travels, I would like to book an outstation cab from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1169,7 +1169,7 @@ export default function OutstationCabs() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about an outstation cab booking.',
+                  'Hello SM Travels, I would like to chat about an outstation cab booking.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

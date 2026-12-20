@@ -112,7 +112,7 @@ function ServiceEnquiryForm({ service }) {
     }
 
     const lines = [
-      `Hello SM Cabs & Tours, I would like to enquire about ${service.name.toLowerCase()} from Hyderabad.`,
+      `Hello SM Travels, I would like to enquire about ${service.name.toLowerCase()} from Hyderabad.`,
       '',
       `Name: ${form.name}`,
       `Mobile: ${form.mobile}`,
@@ -300,7 +300,7 @@ function ServiceEnquiryForm({ service }) {
 
 export default function ServiceDetailPage({ service }) {
   const whatsappNow = waLink(
-    `Hello SM Cabs & Tours, I would like to enquire about ${service.name.toLowerCase()} from Hyderabad.`,
+    `Hello SM Travels, I would like to enquire about ${service.name.toLowerCase()} from Hyderabad.`,
   )
 
   return (
@@ -598,7 +598,7 @@ export default function ServiceDetailPage({ service }) {
                 </p>
                 <a
                   href={waLink(
-                    `Hello SM Cabs & Tours, I would like to enquire about vehicles for ${service.name.toLowerCase()} from Hyderabad.`,
+                    `Hello SM Travels, I would like to enquire about vehicles for ${service.name.toLowerCase()} from Hyderabad.`,
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -705,7 +705,7 @@ export default function ServiceDetailPage({ service }) {
           <Reveal>
             <SectionHeading
               label="More Services"
-              title="Other Ways to Travel with SM Cabs & Tours"
+              title="Other Ways to Travel with SM Travels"
               intro="Compare the other travel services before you send your enquiry."
             />
           </Reveal>
@@ -750,7 +750,7 @@ export default function ServiceDetailPage({ service }) {
               Ready to Plan Your Journey?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Share your travel details with SM Cabs &amp; Tours and discuss the arrangement with our
+              Share your travel details with SM Travels and discuss the arrangement with our
               team.
             </p>
 

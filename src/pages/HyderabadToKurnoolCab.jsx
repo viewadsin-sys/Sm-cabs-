@@ -20,7 +20,7 @@ const aboutImage = '/images/hyderabad-kurnool-highway-journey.webp'
 const ctaImage = '/images/kurnool-hyderabad-cab-hero-highway.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Kurnool cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Kurnool cab booking.',
 )
 
 const heroHighlights = [
@@ -50,7 +50,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Kurnool.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Kurnool.',
   },
   {
     title: 'Round-Trip Cab',
@@ -59,7 +59,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Kurnool.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Kurnool.',
   },
   {
     title: 'Family Travel',
@@ -68,7 +68,7 @@ const travelOptions = [
     alt: 'Family with luggage walking to a cab before an outstation trip',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a family cab from Hyderabad to Kurnool.',
+      'Hello SM Travels, I would like to enquire about a family cab from Hyderabad to Kurnool.',
   },
   {
     title: 'Pilgrimage Travel',
@@ -77,7 +77,7 @@ const travelOptions = [
     alt: 'Travellers walking towards a South Indian temple on a pilgrimage trip',
     icon: Camera,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a pilgrimage trip from Hyderabad to Kurnool.',
+      'Hello SM Travels, I would like to enquire about a pilgrimage trip from Hyderabad to Kurnool.',
   },
 ]
 
@@ -299,7 +299,7 @@ const faqs = [
     a: `Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call ${company.phoneDisplay}.`,
   },
   {
-    q: 'How can I contact SM Cabs & Tours?',
+    q: 'How can I contact SM Travels?',
     a: `Call ${company.phoneDisplay} or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.`,
   },
 ]
@@ -329,7 +329,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a cab from Hyderabad to Kurnool.'
+  'Hello SM Travels,\n\nI would like to enquire about a cab from Hyderabad to Kurnool.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -572,7 +572,7 @@ function KurnoolEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -848,7 +848,7 @@ export default function HyderabadToKurnoolCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a journey from Hyderabad to Kurnool? SM Cabs &amp; Tours helps travellers
+                Planning a journey from Hyderabad to Kurnool? SM Travels helps travellers
                 enquire about one-way cabs, round trips, family journeys and customised outstation
                 travel arrangements.
               </p>
@@ -859,7 +859,7 @@ export default function HyderabadToKurnoolCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Kurnool cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Kurnool cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -940,7 +940,7 @@ export default function HyderabadToKurnoolCab() {
 
             <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
               <p>
-                SM Cabs &amp; Tours makes it convenient to enquire about a cab journey from Hyderabad
+                SM Travels makes it convenient to enquire about a cab journey from Hyderabad
                 to Kurnool. Kurnool is the first large town on the road into Andhra Pradesh from
                 Telangana, on the bank of the Tungabhadra, and it is the gateway to the temples and
                 rock country of the Rayalaseema region.
@@ -1091,7 +1091,7 @@ export default function HyderabadToKurnoolCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a drop location in Kurnool for a Hyderabad cab.',
+                'Hello SM Travels, I would like to enquire about a drop location in Kurnool for a Hyderabad cab.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1168,7 +1168,7 @@ export default function HyderabadToKurnoolCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Kurnool trip with sightseeing stops.',
+                'Hello SM Travels, I would like to enquire about a Kurnool trip with sightseeing stops.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1215,7 +1215,7 @@ export default function HyderabadToKurnoolCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kurnool trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Kurnool trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1313,8 +1313,8 @@ export default function HyderabadToKurnoolCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours for This Route?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels for This Route?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1346,7 +1346,7 @@ export default function HyderabadToKurnoolCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              A booking is confirmed only after SM Cabs &amp; Tours verifies and accepts the
+              A booking is confirmed only after SM Travels verifies and accepts the
               enquiry.
             </p>
           </Reveal>
@@ -1439,7 +1439,7 @@ export default function HyderabadToKurnoolCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Kurnool cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Kurnool cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1478,7 +1478,7 @@ export default function HyderabadToKurnoolCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1553,7 +1553,7 @@ export default function HyderabadToKurnoolCab() {
               Planning Your Journey from Hyderabad to Kurnool?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Share your travel requirements with SM Cabs &amp; Tours and enquire about suitable cab
+              Share your travel requirements with SM Travels and enquire about suitable cab
               options for your journey.
             </p>
 

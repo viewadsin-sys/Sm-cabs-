@@ -43,7 +43,7 @@ const pilgrimageServices = [
       'Multiple vehicle categories.',
     ],
     cta: 'Enquire About Temple Travel',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a single temple pilgrimage trip.',
+    message: 'Hello SM Travels, I would like to enquire about a single temple pilgrimage trip.',
   },
   {
     id: 'multi-temple',
@@ -62,7 +62,7 @@ const pilgrimageServices = [
       'Multi-stop journey planning.',
     ],
     cta: 'Plan a Multi-Temple Tour',
-    message: 'Hello SM Cabs and Tours, I would like to plan a multi-temple pilgrimage tour from Hyderabad.',
+    message: 'Hello SM Travels, I would like to plan a multi-temple pilgrimage tour from Hyderabad.',
   },
   {
     id: 'family',
@@ -81,7 +81,7 @@ const pilgrimageServices = [
       'WhatsApp booking assistance.',
     ],
     cta: 'Enquire About Family Pilgrimage Travel',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about a family pilgrimage journey.',
+    message: 'Hello SM Travels, I would like to enquire about a family pilgrimage journey.',
   },
   {
     id: 'multi-day',
@@ -90,7 +90,7 @@ const pilgrimageServices = [
     image: '/images/multi-day-pilgrimage-journey.webp',
     alt: 'White cab near a temple town at dawn with mist over the hills',
     paragraphs: [
-      'Some pilgrimage journeys involve visiting several destinations over multiple days. Share your planned itinerary and travel dates with SM Cabs & Tours.',
+      'Some pilgrimage journeys involve visiting several destinations over multiple days. Share your planned itinerary and travel dates with SM Travels.',
       'Our team can discuss transportation requirements for your proposed journey.',
     ],
     highlights: [
@@ -100,7 +100,7 @@ const pilgrimageServices = [
       'Custom vehicle enquiries.',
     ],
     cta: 'Discuss Your Pilgrimage Plan',
-    message: 'Hello SM Cabs and Tours, I would like to discuss a multi-day pilgrimage journey plan.',
+    message: 'Hello SM Travels, I would like to discuss a multi-day pilgrimage journey plan.',
   },
 ]
 
@@ -474,7 +474,7 @@ const steps = [
 const faqs = [
   {
     q: 'Do you provide pilgrimage tour cab services from Hyderabad?',
-    a: 'SM Cabs & Tours accepts enquiries for pilgrimage travel from Hyderabad to popular temples and spiritual destinations across South India.',
+    a: 'SM Travels accepts enquiries for pilgrimage travel from Hyderabad to popular temples and spiritual destinations across South India.',
   },
   {
     q: 'Can I book a cab for Tirupati from Hyderabad?',
@@ -510,7 +510,7 @@ const faqs = [
   },
   {
     q: 'How do I confirm my pilgrimage cab booking?',
-    a: 'Contact SM Cabs & Tours through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
+    a: 'Contact SM Travels through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
   },
 ]
 
@@ -584,7 +584,7 @@ function PilgrimageForm() {
     }
 
     const lines = [
-      'Hello SM Cabs and Tours, I would like to enquire about a pilgrimage tour from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a pilgrimage tour from Hyderabad.',
       `Name: ${form.name}`,
       `Mobile number: ${form.mobile}`,
       `Starting location: ${form.start}`,
@@ -868,7 +868,7 @@ export default function PilgrimageTours() {
               className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
               style={{ animationDelay: '260ms' }}
             >
-              Planning a temple visit with family or friends? SM Cabs &amp; Tours accepts enquiries for
+              Planning a temple visit with family or friends? SM Travels accepts enquiries for
               pilgrimage travel from Hyderabad to popular spiritual destinations across Telangana, Andhra
               Pradesh and other parts of South India.
             </p>
@@ -891,7 +891,7 @@ export default function PilgrimageTours() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about a pilgrimage tour from Hyderabad.',
+                  'Hello SM Travels, I would like to chat about a pilgrimage tour from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -965,7 +965,7 @@ export default function PilgrimageTours() {
           <Reveal>
             <p className="section-label">About Our Pilgrimage Tours</p>
             <h2 className="mt-3 display-title">
-              Make Your Spiritual Journey Easier with SM Cabs &amp; Tours
+              Make Your Spiritual Journey Easier with SM Travels
             </h2>
 
             <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-slate sm:text-base">
@@ -976,7 +976,7 @@ export default function PilgrimageTours() {
                 important part of the journey.
               </p>
               <p>
-                SM Cabs &amp; Tours accepts enquiries for pilgrimage cab travel from Hyderabad to
+                SM Travels accepts enquiries for pilgrimage cab travel from Hyderabad to
                 well-known religious destinations across South India.
               </p>
               <p>
@@ -1299,7 +1299,7 @@ export default function PilgrimageTours() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a pilgrimage journey.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a pilgrimage journey.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1342,7 +1342,7 @@ export default function PilgrimageTours() {
         <div className="container-x">
           <Reveal>
             <SectionHeading
-              label="Why Choose SM Cabs & Tours"
+              label="Why Choose SM Travels"
               title="Plan Your Pilgrimage Travel with Confidence"
               intro="A clear itinerary and one conversation is often all it takes to start planning a spiritual journey."
             />
@@ -1419,7 +1419,7 @@ export default function PilgrimageTours() {
               Have a different question about a temple journey? Send it to us on WhatsApp.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about pilgrimage cab services.')}
+              href={waLink('Hello SM Travels, I have a question about pilgrimage cab services.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -1467,7 +1467,7 @@ export default function PilgrimageTours() {
           <Reveal className="max-w-2xl">
             <p className="section-label">Let&apos;s Plan Your Pilgrimage</p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
-              Begin Your Next Spiritual Journey with SM Cabs &amp; Tours
+              Begin Your Next Spiritual Journey with SM Travels
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
               Whether you are planning a single temple visit, a family pilgrimage or a multi-destination
@@ -1481,7 +1481,7 @@ export default function PilgrimageTours() {
               </a>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to chat about a pilgrimage tour from Hyderabad.',
+                  'Hello SM Travels, I would like to chat about a pilgrimage tour from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

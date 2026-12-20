@@ -6,7 +6,7 @@ const areaImageAlt = 'White cab waiting outside a modern glass office campus'
 const areaFaqs = (name) => [
   {
     q: `Do you accept corporate cab enquiries in ${name}?`,
-    a: `SM Cabs & Tours accepts corporate transportation enquiries for offices in ${name}. Share your office location, staff travel pattern and timings to discuss the requirement.`,
+    a: `SM Travels accepts corporate transportation enquiries for offices in ${name}. Share your office location, staff travel pattern and timings to discuss the requirement.`,
   },
   {
     q: `Can we arrange employee pickup and drop in ${name}?`,
@@ -123,8 +123,8 @@ export const corporateAreas = areas.map((area) => ({
   path: `${base}/${area.slug}`,
   image: areaImage,
   imageAlt: areaImageAlt,
-  title: `Corporate Cab Services in ${area.name} | SM Cabs & Tours`,
-  description: `Corporate cab services in ${area.name}, Hyderabad with SM Cabs & Tours. Enquire about employee pickup and drop and office travel arrangements.`,
+  title: `Corporate Cab Services in ${area.name} | SM Travels`,
+  description: `Corporate cab services in ${area.name}, Hyderabad with SM Travels. Enquire about employee pickup and drop and office travel arrangements.`,
   keywords: [
     `Corporate Cab Services in ${area.name}`,
     `Employee Transportation ${area.name}`,
@@ -137,7 +137,7 @@ export const corporateAreas = areas.map((area) => ({
     `Staff Transportation ${area.name}`,
     `Monthly Cab Service ${area.name}`,
   ],
-  intro: `SM Cabs & Tours accepts corporate cab enquiries for offices in ${area.name}. ${area.sentence}`,
+  intro: `SM Travels accepts corporate cab enquiries for offices in ${area.name}. ${area.sentence}`,
   second: `Share your office location in ${area.name}, the areas your staff travel from and your shift timings. Our team will discuss suitable vehicle categories and the arrangement for your company.`,
   faqs: areaFaqs(area.name),
 }))

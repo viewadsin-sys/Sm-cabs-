@@ -12,9 +12,9 @@ import {
 
 export const pages = {
   '/': {
-    title: 'SM Cabs and Tours | Outstation Cabs & Tours from Hyderabad',
+    title: 'SM Travels | Outstation Cabs & Tours from Hyderabad',
     description:
-      'Book outstation cabs from Hyderabad with SM Cabs and Tours. Explore Tirupati, Srisailam, Araku, Vijayawada and South India with convenient cab booking.',
+      'Book outstation cabs from Hyderabad with SM Travels. Explore Tirupati, Srisailam, Araku, Vijayawada and South India with convenient cab booking.',
     keywords: [
       'Outstation Cabs from Hyderabad',
       'Cab Services in Hyderabad',
@@ -32,12 +32,12 @@ export const pages = {
       'Family Tour Cab Services',
       'Tourist Cab Booking',
     ],
-    image: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
+    image: '/images/sm-travels-hyderabad-outstation-cab.webp',
     imageAlt: 'White SUV cab on a highway through green hills at sunrise',
     faqs: [
       {
-        q: 'Does SM Cabs and Tours provide outstation cab services from Hyderabad?',
-        a: 'SM Cabs and Tours accepts enquiries for outstation journeys from Hyderabad to popular destinations across Telangana, Andhra Pradesh and other parts of South India. Contact us through WhatsApp to discuss your travel requirements.',
+        q: 'Does SM Travels provide outstation cab services from Hyderabad?',
+        a: 'SM Travels accepts enquiries for outstation journeys from Hyderabad to popular destinations across Telangana, Andhra Pradesh and other parts of South India. Contact us through WhatsApp to discuss your travel requirements.',
       },
       {
         q: 'Can I book a cab from Hyderabad to Tirupati?',
@@ -45,7 +45,7 @@ export const pages = {
       },
       {
         q: 'Do you provide Hyderabad to Srisailam cab services?',
-        a: 'You can contact SM Cabs and Tours to enquire about travel arrangements from Hyderabad to Srisailam, including your preferred travel schedule.',
+        a: 'You can contact SM Travels to enquire about travel arrangements from Hyderabad to Srisailam, including your preferred travel schedule.',
       },
       {
         q: 'Can I book a one-way cab?',
@@ -64,7 +64,7 @@ export const pages = {
         a: 'You can specify Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus as your preferred vehicle category. Availability will need to be confirmed.',
       },
       {
-        q: 'How can I book a cab with SM Cabs and Tours?',
+        q: 'How can I book a cab with SM Travels?',
         a: "You can book by sending your travel details through our website's WhatsApp enquiry form or by contacting us directly at +91 80082 38450.",
       },
       {
@@ -78,11 +78,11 @@ export const pages = {
     ],
   },
   '/about': {
-    title: 'About SM Cabs & Tours | Travel & Cab Services in Hyderabad',
+    title: 'About SM Travels | Travel & Cab Services in Hyderabad',
     description:
-      'Discover SM Cabs & Tours, offering local cab enquiries, outstation trips, airport transfers, pilgrimage tours and holiday travel services from Hyderabad.',
+      'Discover SM Travels, offering local cab enquiries, outstation trips, airport transfers, pilgrimage tours and holiday travel services from Hyderabad.',
     keywords: [
-      'SM Cabs & Tours',
+      'SM Travels',
       'Travel Services in Hyderabad',
       'Outstation Cab Services',
       'Cab Booking Services',
@@ -101,9 +101,9 @@ export const pages = {
     aboutPage: true,
   },
   '/services': {
-    title: 'Local, Airport & Outstation Cabs in Hyderabad | SM Cabs & Tours',
+    title: 'Local, Airport & Outstation Cabs in Hyderabad | SM Travels',
     description:
-      'Looking for cab services in Hyderabad? Enquire about local cabs, airport transfers, outstation trips, pilgrimage tours and holiday travel with SM Cabs & Tours.',
+      'Looking for cab services in Hyderabad? Enquire about local cabs, airport transfers, outstation trips, pilgrimage tours and holiday travel with SM Travels.',
     keywords: [
       'Cab Services in Hyderabad',
       'Cab Service Near Me',
@@ -162,7 +162,7 @@ export const pages = {
     ],
     faqs: [
       {
-        q: 'How can I book a cab with SM Cabs & Tours?',
+        q: 'How can I book a cab with SM Travels?',
         a: 'You can send your pickup location, destination, travel date and preferred vehicle through our WhatsApp enquiry option.',
       },
       {
@@ -196,9 +196,9 @@ export const pages = {
     ],
   },
   '/destinations': {
-    title: 'Pilgrimage & Tourist Places from Hyderabad | SM Cabs & Tours',
+    title: 'Pilgrimage & Tourist Places from Hyderabad | SM Travels',
     description:
-      'Explore tourist places and pilgrimage destinations from Hyderabad with SM Cabs & Tours. Enquire about cabs to Tirupati, Srisailam, Araku, Vijayawada and more.',
+      'Explore tourist places and pilgrimage destinations from Hyderabad with SM Travels. Enquire about cabs to Tirupati, Srisailam, Araku, Vijayawada and more.',
     keywords: [
       'Tourist Places Near Hyderabad',
       'Tourist Places from Hyderabad',
@@ -239,15 +239,15 @@ export const pages = {
         a: 'Yes. Share your preferred destinations, travel dates and itinerary to discuss multi-day travel arrangements.',
       },
       {
-        q: 'How can I book a cab with SM Cabs & Tours?',
+        q: 'How can I book a cab with SM Travels?',
         a: 'Send your pickup location, destination, travel date and passenger details through the enquiry form on this page or message us directly on WhatsApp.',
       },
     ],
   },
   '/local-cab-services-hyderabad': {
-    title: 'Local Cab Services in Hyderabad | Hourly Cabs – SM Cabs & Tours',
+    title: 'Local Cab Services in Hyderabad | Hourly Cabs – SM Travels',
     description:
-      'Book local cab services in Hyderabad with SM Cabs & Tours. Enquire about point-to-point rides, hourly rentals, full-day cabs and corporate travel.',
+      'Book local cab services in Hyderabad with SM Travels. Enquire about point-to-point rides, hourly rentals, full-day cabs and corporate travel.',
     keywords: [
       'Local Cab Services in Hyderabad',
       'Local Cab Service Hyderabad',
@@ -278,7 +278,7 @@ export const pages = {
     faqs: [
       {
         q: 'Do you provide local cab services in Hyderabad?',
-        a: 'SM Cabs & Tours accepts enquiries for local cab transportation across Hyderabad and surrounding areas.',
+        a: 'SM Travels accepts enquiries for local cab transportation across Hyderabad and surrounding areas.',
       },
       {
         q: 'Can I book a cab for point-to-point travel?',
@@ -294,7 +294,7 @@ export const pages = {
       },
       {
         q: 'Do you provide corporate cab services?',
-        a: 'You can contact SM Cabs & Tours to discuss corporate and business transportation requirements.',
+        a: 'You can contact SM Travels to discuss corporate and business transportation requirements.',
       },
       {
         q: 'Which vehicle options are available?',
@@ -302,7 +302,7 @@ export const pages = {
       },
       {
         q: 'Do you provide cab services outside Hyderabad?',
-        a: 'SM Cabs & Tours accepts enquiries for Hyderabad and surrounding areas. Share your locations to confirm service coverage.',
+        a: 'SM Travels accepts enquiries for Hyderabad and surrounding areas. Share your locations to confirm service coverage.',
       },
       {
         q: 'How can I check local cab rental prices?',
@@ -319,7 +319,7 @@ export const pages = {
     ],
   },
   '/cabs-to-hyderabad': {
-    title: 'Cabs to Hyderabad from Nearby Cities | SM Cabs & Tours',
+    title: 'Cabs to Hyderabad from Nearby Cities | SM Travels',
     description:
       'Cabs to Hyderabad from Tirupati, Bangalore, Vijayawada, Warangal, Kurnool, Khammam, Rajahmundry, Mancherial and Srisailam. Send your enquiry on WhatsApp.',
     keywords: [
@@ -373,9 +373,9 @@ export const pages = {
   },
 
   '/outstation-cabs-hyderabad': {
-    title: 'Outstation Cabs Hyderabad | One Way & Return – SM Cabs & Tours',
+    title: 'Outstation Cabs Hyderabad | One Way & Return – SM Travels',
     description:
-      'Book outstation cabs from Hyderabad with SM Cabs & Tours. Enquire about one-way trips, round trips, family travel and comfortable journeys.',
+      'Book outstation cabs from Hyderabad with SM Travels. Enquire about one-way trips, round trips, family travel and comfortable journeys.',
     keywords: [
       'Outstation Cabs from Hyderabad',
       'Outstation Cab Services Hyderabad',
@@ -441,14 +441,14 @@ export const pages = {
       },
       {
         q: 'How can I confirm my outstation cab booking?',
-        a: 'Contact SM Cabs & Tours through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
+        a: 'Contact SM Travels through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
       },
     ],
   },
   '/airport-cab-services-hyderabad': {
-    title: 'Airport Cabs in Hyderabad | Pickup & Drop – SM Cabs & Tours',
+    title: 'Airport Cabs in Hyderabad | Pickup & Drop – SM Travels',
     description:
-      'Looking for airport cab services in Hyderabad? Enquire about airport pickup and drop, city transfers and convenient taxi bookings with SM Cabs & Tours.',
+      'Looking for airport cab services in Hyderabad? Enquire about airport pickup and drop, city transfers and convenient taxi bookings with SM Travels.',
     keywords: [
       'Airport Cab Services in Hyderabad',
       'Hyderabad Airport Taxi',
@@ -479,7 +479,7 @@ export const pages = {
     faqs: [
       {
         q: 'Do you provide airport cab services in Hyderabad?',
-        a: 'SM Cabs & Tours accepts enquiries for airport pickup and drop transportation between Hyderabad city and Rajiv Gandhi International Airport.',
+        a: 'SM Travels accepts enquiries for airport pickup and drop transportation between Hyderabad city and Rajiv Gandhi International Airport.',
       },
       {
         q: 'Can I book a cab for Hyderabad airport pickup?',
@@ -515,14 +515,14 @@ export const pages = {
       },
       {
         q: 'How do I confirm my airport cab booking?',
-        a: 'Contact SM Cabs & Tours through WhatsApp, discuss availability and applicable fares, and confirm your booking after receiving the details.',
+        a: 'Contact SM Travels through WhatsApp, discuss availability and applicable fares, and confirm your booking after receiving the details.',
       },
     ],
   },
   '/pilgrimage-tour-packages-hyderabad': {
-    title: 'Pilgrimage Tour Packages from Hyderabad | SM Cabs & Tours',
+    title: 'Pilgrimage Tour Packages from Hyderabad | SM Travels',
     description:
-      'Plan your pilgrimage with SM Cabs & Tours. Enquire about temple tour cabs from Hyderabad to Tirupati, Srisailam, Yadagirigutta and other temples.',
+      'Plan your pilgrimage with SM Travels. Enquire about temple tour cabs from Hyderabad to Tirupati, Srisailam, Yadagirigutta and other temples.',
     keywords: [
       'Pilgrimage Tour Packages from Hyderabad',
       'Pilgrimage Tours from Hyderabad',
@@ -553,7 +553,7 @@ export const pages = {
     faqs: [
       {
         q: 'Do you provide pilgrimage tour cab services from Hyderabad?',
-        a: 'SM Cabs & Tours accepts enquiries for pilgrimage travel from Hyderabad to popular temples and spiritual destinations across South India.',
+        a: 'SM Travels accepts enquiries for pilgrimage travel from Hyderabad to popular temples and spiritual destinations across South India.',
       },
       {
         q: 'Can I book a cab for Tirupati from Hyderabad?',
@@ -589,14 +589,14 @@ export const pages = {
       },
       {
         q: 'How do I confirm my pilgrimage cab booking?',
-        a: 'Contact SM Cabs & Tours through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
+        a: 'Contact SM Travels through WhatsApp, discuss availability and fares, and confirm your booking after receiving the details.',
       },
     ],
   },
   '/holiday-packages-from-hyderabad': {
-    title: 'Holiday Packages from Hyderabad | SM Cabs & Tours',
+    title: 'Holiday Packages from Hyderabad | SM Travels',
     description:
-      'Explore holiday packages from Hyderabad with SM Cabs & Tours. Enquire about family holidays, weekend trips, hill stations and customised tours.',
+      'Explore holiday packages from Hyderabad with SM Travels. Enquire about family holidays, weekend trips, hill stations and customised tours.',
     keywords: [
       'Holiday Packages from Hyderabad',
       'Holiday Tour Packages from Hyderabad',
@@ -628,7 +628,7 @@ export const pages = {
         a: 'You can enquire about family holidays, weekend getaways, hill station trips, beach holidays, adventure and nature trips, and customized holiday journeys. Share your destination and travel dates to check what can be arranged.',
       },
       {
-        q: 'Does SM Cabs & Tours offer family holiday travel?',
+        q: 'Does SM Travels offer family holiday travel?',
         a: 'Yes. Families can share their group size, destinations and preferred vehicle so our team can discuss a suitable travel option.',
       },
       {
@@ -660,15 +660,15 @@ export const pages = {
         a: 'Prices depend on the destination, duration, vehicle and travel dates. Share these details on WhatsApp, and our team will provide the applicable fare for your plan.',
       },
       {
-        q: 'How do I book a holiday trip with SM Cabs & Tours?',
+        q: 'How do I book a holiday trip with SM Travels?',
         a: 'Contact us on WhatsApp with your destination, dates and group size. Discuss availability and fares, then confirm your booking after receiving the details from our team.',
       },
     ],
   },
   '/corporate-cab-services-hyderabad': {
-    title: 'Corporate Cab Services in Hyderabad | SM Cabs & Tours',
+    title: 'Corporate Cab Services in Hyderabad | SM Travels',
     description:
-      'Looking for corporate cab services in Hyderabad? Enquire with SM Cabs & Tours for employee pickup and drop, and business travel cabs.',
+      'Looking for corporate cab services in Hyderabad? Enquire with SM Travels for employee pickup and drop, and business travel cabs.',
     keywords: [
       'Corporate Cab Services in Hyderabad',
       'Corporate Taxi Services Hyderabad',
@@ -701,7 +701,7 @@ export const pages = {
       },
       {
         q: 'Do you provide employee pickup and drop transportation?',
-        a: 'SM Cabs & Tours accepts enquiries for employee pickup and drop travel. Share your office location, staff locations and timings so our team can discuss the requirement.',
+        a: 'SM Travels accepts enquiries for employee pickup and drop travel. Share your office location, staff locations and timings so our team can discuss the requirement.',
       },
       {
         q: 'Can I enquire about monthly corporate cab arrangements?',
@@ -732,7 +732,7 @@ export const pages = {
         a: 'Fares depend on the route, duration, vehicle category and travel pattern. Share your details on WhatsApp to receive the applicable fare for your requirement.',
       },
       {
-        q: 'How do we book corporate cab services with SM Cabs & Tours?',
+        q: 'How do we book corporate cab services with SM Travels?',
         a: 'Send your company details and requirement on WhatsApp. Discuss availability and fares with our team, then confirm the arrangement after receiving the details.',
       },
     ],
@@ -795,11 +795,11 @@ export const pages = {
     faqs: multiDayService.faqs,
   },
   '/contact-us': {
-    title: 'Contact SM Cabs & Tours | Cab Booking & Tour Enquiries',
+    title: 'Contact SM Travels | Cab Booking & Tour Enquiries',
     description:
-      'Contact SM Cabs & Tours for local cab bookings, outstation trips, airport transfers, pilgrimage tours, holiday packages and corporate cab services in Hyderabad.',
+      'Contact SM Travels for local cab bookings, outstation trips, airport transfers, pilgrimage tours, holiday packages and corporate cab services in Hyderabad.',
     keywords: [
-      'Contact SM Cabs & Tours',
+      'Contact SM Travels',
       'Cab Booking Enquiry Hyderabad',
       'Tour Package Enquiry Hyderabad',
       'Cab Service Contact Number Hyderabad',
@@ -818,7 +818,7 @@ export const pages = {
     ],
     faqs: [
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'You can send an enquiry on WhatsApp or call +91 80082 38450. Both options connect you directly with our team.',
       },
       {
@@ -862,7 +862,7 @@ export const pages = {
   '/hyderabad-to-goa-cab': {
     title: 'Hyderabad to Goa Cab | One Way & Round Trip',
     description:
-      'Planning a Goa trip from Hyderabad? Enquire about one-way and round-trip cab services with SM Cabs & Tours for family holidays, group travel and sightseeing.',
+      'Planning a Goa trip from Hyderabad? Enquire about one-way and round-trip cab services with SM Travels for family holidays, group travel and sightseeing.',
     keywords: [
       'Hyderabad to Goa Cab Service',
       'Hyderabad to Goa cab',
@@ -886,7 +886,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Goa?',
-        a: 'Submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+        a: 'Submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
       },
       {
         q: 'Can I book a one-way cab from Hyderabad to Goa?',
@@ -925,7 +925,7 @@ export const pages = {
   '/hyderabad-to-ooty-cab': {
     title: 'Hyderabad to Ooty Cab | One Way & Round Trip',
     description:
-      'Planning an Ooty trip from Hyderabad? Enquire about one-way and round-trip cab services with SM Cabs & Tours for family holidays and hill station sightseeing.',
+      'Planning an Ooty trip from Hyderabad? Enquire about one-way and round-trip cab services with SM Travels for family holidays and hill station sightseeing.',
     keywords: [
       'Hyderabad to Ooty Cab Service',
       'Hyderabad to Ooty cab',
@@ -951,7 +951,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Ooty?',
-        a: 'Submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+        a: 'Submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
       },
       {
         q: 'Can I book a one-way cab from Hyderabad to Ooty?',
@@ -988,9 +988,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-coorg-cab': {
-    title: 'Hyderabad to Coorg Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Hyderabad to Coorg Cab | Outstation Taxi – SM Travels',
     description:
-      'Book a Hyderabad to Coorg cab with SM Cabs & Tours. Plan a comfortable outstation journey for family holidays, sightseeing and customized Coorg trips.',
+      'Book a Hyderabad to Coorg cab with SM Travels. Plan a comfortable outstation journey for family holidays, sightseeing and customized Coorg trips.',
     keywords: [
       'Hyderabad to Coorg Cab Service',
       'Hyderabad to Coorg Taxi',
@@ -1025,7 +1025,7 @@ export const pages = {
         a: 'You can enquire about a round trip by sharing your travel date and return date.',
       },
       {
-        q: 'Can I plan Coorg sightseeing with SM Cabs & Tours?',
+        q: 'Can I plan Coorg sightseeing with SM Travels?',
         a: 'You can discuss sightseeing stops with the team. Entry fees, guided tours, plantation access and other activity charges are not part of the cab service.',
       },
       {
@@ -1055,9 +1055,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-kodaikanal-cab': {
-    title: 'Hyderabad to Kodaikanal Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Hyderabad to Kodaikanal Cab | Outstation Taxi – SM Travels',
     description:
-      'Planning a Kodaikanal trip from Hyderabad? Enquire about outstation cabs with SM Cabs & Tours for family holidays and sightseeing.',
+      'Planning a Kodaikanal trip from Hyderabad? Enquire about outstation cabs with SM Travels for family holidays and sightseeing.',
     keywords: [
       'Hyderabad to Kodaikanal Cab Service',
       'Hyderabad to Kodaikanal Taxi',
@@ -1121,9 +1121,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-munnar-cab': {
-    title: 'Hyderabad to Munnar Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Hyderabad to Munnar Cab | Outstation Taxi – SM Travels',
     description:
-      'Planning a Munnar holiday from Hyderabad? Enquire about outstation cabs with SM Cabs & Tours for family holidays and tea garden visits.',
+      'Planning a Munnar holiday from Hyderabad? Enquire about outstation cabs with SM Travels for family holidays and tea garden visits.',
     keywords: [
       'Hyderabad to Munnar Cab Service',
       'Hyderabad to Munnar Taxi',
@@ -1187,9 +1187,9 @@ export const pages = {
     ],
   },
   '/vijayawada-to-hyderabad-cab': {
-    title: 'Vijayawada to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Vijayawada to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Vijayawada to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip outstation taxis.',
+      'Looking for a cab from Vijayawada to Hyderabad? Enquire with SM Travels for one-way and round-trip outstation taxis.',
     keywords: [
       'Vijayawada to Hyderabad Cab Service',
       'Vijayawada to Hyderabad Taxi',
@@ -1251,9 +1251,9 @@ export const pages = {
     ],
   },
   '/tirupati-to-hyderabad-cab': {
-    title: 'Tirupati to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Tirupati to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Tirupati to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip taxi options for family, pilgrimage and business travel.',
+      'Looking for a cab from Tirupati to Hyderabad? Enquire with SM Travels for one-way and round-trip taxi options for family, pilgrimage and business travel.',
     keywords: [
       'Tirupati to Hyderabad Cab Service',
       'Tirupati to Hyderabad Taxi',
@@ -1315,9 +1315,9 @@ export const pages = {
     ],
   },
   '/warangal-to-hyderabad-cab': {
-    title: 'Warangal to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Warangal to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Warangal to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip outstation taxis.',
+      'Looking for a cab from Warangal to Hyderabad? Enquire with SM Travels for one-way and round-trip outstation taxis.',
     keywords: [
       'Warangal to Hyderabad Cab Service',
       'Warangal to Hyderabad Taxi',
@@ -1379,9 +1379,9 @@ export const pages = {
     ],
   },
   '/srisailam-to-hyderabad-cab': {
-    title: 'Srisailam to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Srisailam to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Srisailam to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip outstation taxis.',
+      'Looking for a cab from Srisailam to Hyderabad? Enquire with SM Travels for one-way and round-trip outstation taxis.',
     keywords: [
       'Srisailam to Hyderabad Cab Service',
       'Srisailam to Hyderabad Taxi',
@@ -1443,9 +1443,9 @@ export const pages = {
     ],
   },
   '/mancherial-to-hyderabad-cab': {
-    title: 'Mancherial to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Mancherial to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Mancherial to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip outstation taxis.',
+      'Looking for a cab from Mancherial to Hyderabad? Enquire with SM Travels for one-way and round-trip outstation taxis.',
     keywords: [
       'Mancherial to Hyderabad Cab Service',
       'Mancherial to Hyderabad Taxi',
@@ -1507,9 +1507,9 @@ export const pages = {
     ],
   },
   '/rajahmundry-to-hyderabad-cab': {
-    title: 'Rajahmundry to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Rajahmundry to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Rajahmundry to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip outstation taxis.',
+      'Looking for a cab from Rajahmundry to Hyderabad? Enquire with SM Travels for one-way and round-trip outstation taxis.',
     keywords: [
       'Rajahmundry to Hyderabad Cab Service',
       'Rajahmundry to Hyderabad Taxi',
@@ -1571,9 +1571,9 @@ export const pages = {
     ],
   },
   '/bangalore-to-hyderabad-cab': {
-    title: 'Bangalore to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Bangalore to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Bangalore to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip outstation taxis.',
+      'Looking for a cab from Bangalore to Hyderabad? Enquire with SM Travels for one-way and round-trip outstation taxis.',
     keywords: [
       'Bangalore to Hyderabad Cab Service',
       'Bangalore to Hyderabad Taxi',
@@ -1636,9 +1636,9 @@ export const pages = {
     ],
   },
   '/kurnool-to-hyderabad-cab': {
-    title: 'Kurnool to Hyderabad Cab | Outstation Taxi – SM Cabs & Tours',
+    title: 'Kurnool to Hyderabad Cab | Outstation Taxi – SM Travels',
     description:
-      'Looking for a cab from Kurnool to Hyderabad? Enquire with SM Cabs & Tours for one-way and round-trip outstation taxis.',
+      'Looking for a cab from Kurnool to Hyderabad? Enquire with SM Travels for one-way and round-trip outstation taxis.',
     keywords: [
       'Kurnool to Hyderabad Cab Service',
       'Kurnool to Hyderabad Taxi',
@@ -1700,9 +1700,9 @@ export const pages = {
     ],
   },
   '/khammam-to-hyderabad-cab': {
-    title: 'Khammam to Hyderabad Cab Service | SM Cabs & Tours',
+    title: 'Khammam to Hyderabad Cab Service | SM Travels',
     description:
-      'Book a cab from Khammam to Hyderabad with SM Cabs & Tours. Enquire about one-way trips, round trips, family travel and convenient pickup options.',
+      'Book a cab from Khammam to Hyderabad with SM Travels. Enquire about one-way trips, round trips, family travel and convenient pickup options.',
     keywords: [
       'Khammam to Hyderabad Cab Service',
       'Khammam to Hyderabad Taxi',
@@ -1757,7 +1757,7 @@ export const pages = {
         a: 'Yes. Add the passenger count and the luggage details. Our team will help you discuss a suitable vehicle category for your family.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
@@ -1765,7 +1765,7 @@ export const pages = {
   '/hyderabad-to-warangal-cab': {
     title: 'Hyderabad to Warangal Cab Service | Warangal Sightseeing Tour',
     description:
-      'Book a cab from Hyderabad to Warangal with SM Cabs & Tours. Enquire about one-way trips, round trips, family travel and Warangal sightseeing.',
+      'Book a cab from Hyderabad to Warangal with SM Travels. Enquire about one-way trips, round trips, family travel and Warangal sightseeing.',
     keywords: [
       'Hyderabad to Warangal Cab Service',
       'Hyderabad to Warangal Taxi',
@@ -1821,15 +1821,15 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
   },
   '/hyderabad-to-rajahmundry-cab': {
-    title: 'Hyderabad to Rajahmundry Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Rajahmundry Cab Service | SM Travels',
     description:
-      'Book a cab from Hyderabad to Rajahmundry with SM Cabs & Tours. Enquire about one-way trips, round trips, family travel and convenient pickup options.',
+      'Book a cab from Hyderabad to Rajahmundry with SM Travels. Enquire about one-way trips, round trips, family travel and convenient pickup options.',
     keywords: [
       'Hyderabad to Rajahmundry Cab Service',
       'Hyderabad to Rajahmundry Taxi',
@@ -1884,15 +1884,15 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
   },
   '/hyderabad-to-bangalore-cab': {
-    title: 'Hyderabad to Bangalore Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Bangalore Cab Service | SM Travels',
     description:
-      'Book a cab from Hyderabad to Bangalore with SM Cabs & Tours. Enquire about one-way trips, round trips, airport transfers and convenient intercity travel.',
+      'Book a cab from Hyderabad to Bangalore with SM Travels. Enquire about one-way trips, round trips, airport transfers and convenient intercity travel.',
     keywords: [
       'Hyderabad to Bangalore Cab Service',
       'Hyderabad to Bangalore Taxi',
@@ -1949,15 +1949,15 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
   },
   '/hyderabad-to-kurnool-cab': {
-    title: 'Hyderabad to Kurnool Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Kurnool Cab Service | SM Travels',
     description:
-      'Looking for a cab from Hyderabad to Kurnool? Enquire with SM Cabs & Tours for one-way trips, round trips, family travel and convenient pickup options.',
+      'Looking for a cab from Hyderabad to Kurnool? Enquire with SM Travels for one-way trips, round trips, family travel and convenient pickup options.',
     keywords: [
       'Hyderabad to Kurnool Cab Service',
       'Hyderabad to Kurnool Taxi',
@@ -2013,15 +2013,15 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
   },
   '/hyderabad-to-khammam-cab': {
-    title: 'Hyderabad to Khammam Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Khammam Cab Service | SM Travels',
     description:
-      'Looking for a cab from Hyderabad to Khammam? Enquire with SM Cabs & Tours for one-way trips, round trips, family travel and convenient pickup options.',
+      'Looking for a cab from Hyderabad to Khammam? Enquire with SM Travels for one-way trips, round trips, family travel and convenient pickup options.',
     keywords: [
       'Hyderabad to Khammam Cab Service',
       'Hyderabad to Khammam Taxi',
@@ -2077,15 +2077,15 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
   },
   '/hyderabad-to-mancherial-cab': {
-    title: 'Hyderabad to Mancherial Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Mancherial Cab Service | SM Travels',
     description:
-      'Looking for a cab from Hyderabad to Mancherial? Enquire with SM Cabs & Tours for one-way trips, round trips, family travel and convenient pickup options.',
+      'Looking for a cab from Hyderabad to Mancherial? Enquire with SM Travels for one-way trips, round trips, family travel and convenient pickup options.',
     keywords: [
       'Hyderabad to Mancherial Cab Service',
       'Hyderabad to Mancherial Taxi',
@@ -2140,7 +2140,7 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
@@ -2148,7 +2148,7 @@ export const pages = {
   '/hyderabad-to-yaganti-cab': {
     title: 'Hyderabad to Yaganti Cab Service | Yaganti Temple Tour',
     description:
-      'Plan your Hyderabad to Yaganti trip with SM Cabs & Tours. Enquire about one-way cabs, round trips and sightseeing visits to Yaganti and nearby attractions.',
+      'Plan your Hyderabad to Yaganti trip with SM Travels. Enquire about one-way cabs, round trips and sightseeing visits to Yaganti and nearby attractions.',
     keywords: [
       'Hyderabad to Yaganti Cab Service',
       'Hyderabad to Yaganti Taxi',
@@ -2204,15 +2204,15 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
   },
   '/hyderabad-sightseeing-cab': {
-    title: 'Hyderabad Sightseeing Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad Sightseeing Cab Service | SM Travels',
     description:
-      'Explore Hyderabad’s famous temples, monuments, parks and attractions with SM Cabs & Tours. Enquire about local sightseeing and family cab trips.',
+      'Explore Hyderabad’s famous temples, monuments, parks and attractions with SM Travels. Enquire about local sightseeing and family cab trips.',
     keywords: [
       'Hyderabad Sightseeing Cab Service',
       'Hyderabad Local Sightseeing Taxi',
@@ -2268,7 +2268,7 @@ export const pages = {
         a: 'Share your pickup location, travel date, passenger count, tour type and the places you want to visit. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
@@ -2276,7 +2276,7 @@ export const pages = {
   '/hyderabad-to-vikarabad-cab': {
     title: 'Hyderabad to Vikarabad Cab Service | Ananthagiri Hills Tour',
     description:
-      'Plan your Hyderabad to Vikarabad trip with SM Cabs & Tours. Enquire about one-way cabs, round trips, Ananthagiri Hills sightseeing and family travel.',
+      'Plan your Hyderabad to Vikarabad trip with SM Travels. Enquire about one-way cabs, round trips, Ananthagiri Hills sightseeing and family travel.',
     keywords: [
       'Hyderabad to Vikarabad Cab Service',
       'Hyderabad to Vikarabad Taxi',
@@ -2332,7 +2332,7 @@ export const pages = {
         a: 'Share your pickup and drop locations, travel date, journey type, passenger count and vehicle preference. Our team can give a quote after checking your requirements, or call +91 80082 38450.',
       },
       {
-        q: 'How can I contact SM Cabs & Tours?',
+        q: 'How can I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message. You can also use the enquiry form on this page. Our team replies with the details you need.',
       },
     ],
@@ -2340,7 +2340,7 @@ export const pages = {
   '/hyderabad-to-jogulamba-cab': {
     title: 'Hyderabad to Jogulamba Cab Service | Alampur Temple Taxi',
     description:
-      'Enquire about a Hyderabad to Jogulamba cab with SM Cabs & Tours. Plan your pilgrimage to Jogulamba Devi Temple and the ancient Navabrahma temples at Alampur.',
+      'Enquire about a Hyderabad to Jogulamba cab with SM Travels. Plan your pilgrimage to Jogulamba Devi Temple and the ancient Navabrahma temples at Alampur.',
     keywords: [
       'Hyderabad to Jogulamba Cab',
       'Hyderabad to Jogulamba Temple taxi',
@@ -2404,7 +2404,7 @@ export const pages = {
   '/hyderabad-to-visakhapatnam-cab': {
     title: 'Hyderabad to Visakhapatnam Cab | One Way & Round Trip',
     description:
-      'Planning a trip from Hyderabad to Vizag? Enquire about one-way and round-trip cabs with SM Cabs & Tours for family holidays and sightseeing.',
+      'Planning a trip from Hyderabad to Vizag? Enquire about one-way and round-trip cabs with SM Travels for family holidays and sightseeing.',
     keywords: [
       'Hyderabad to Visakhapatnam Cab Service',
       'Hyderabad to Visakhapatnam cab',
@@ -2430,7 +2430,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Visakhapatnam?',
-        a: 'Submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+        a: 'Submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
       },
       {
         q: 'Is Vizag also known as Visakhapatnam?',
@@ -2467,9 +2467,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-udupi-cab': {
-    title: 'Hyderabad to Udupi Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Udupi Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Udupi cab journey with SM Cabs & Tours. Explore Sri Krishna Matha and other famous temples in Udupi with a convenient private cab.',
+      'Plan your Hyderabad to Udupi cab journey with SM Travels. Explore Sri Krishna Matha and other famous temples in Udupi with a convenient private cab.',
     keywords: [
       'Hyderabad to Udupi Cab',
       'Hyderabad to Udupi taxi',
@@ -2527,9 +2527,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-murudeshwara-cab': {
-    title: 'Hyderabad to Murudeshwara Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Murudeshwara Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Murudeshwara cab journey with SM Cabs & Tours. Visit the Murudeshwara Temple, the giant Shiva statue and coastal attractions.',
+      'Plan your Hyderabad to Murudeshwara cab journey with SM Travels. Visit the Murudeshwara Temple, the giant Shiva statue and coastal attractions.',
     keywords: [
       'Hyderabad to Murudeshwara Cab',
       'Hyderabad to Murudeshwara taxi',
@@ -2591,9 +2591,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-gokarna-cab': {
-    title: 'Hyderabad to Gokarna Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Gokarna Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Gokarna cab journey with SM Cabs & Tours. Visit Mahabaleshwar Temple, Om Beach, Kudle Beach and other famous attractions.',
+      'Plan your Hyderabad to Gokarna cab journey with SM Travels. Visit Mahabaleshwar Temple, Om Beach, Kudle Beach and other famous attractions.',
     keywords: [
       'Hyderabad to Gokarna Cab',
       'Hyderabad to Gokarna taxi',
@@ -2655,9 +2655,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-karkala-cab': {
-    title: 'Hyderabad to Karkala Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Karkala Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Karkala cab journey with SM Cabs & Tours. Explore the famous Gomateshwara statue, Chaturmukha Basadi and historic attractions of Karkala.',
+      'Plan your Hyderabad to Karkala cab journey with SM Travels. Explore the famous Gomateshwara statue, Chaturmukha Basadi and historic attractions of Karkala.',
     keywords: [
       'Hyderabad to Karkala Cab',
       'Hyderabad to Karkala taxi',
@@ -2719,9 +2719,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-kotilingeshwara-cab': {
-    title: 'Hyderabad to Kotilingeshwara Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Kotilingeshwara Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Kotilingeshwara cab journey with SM Cabs & Tours. Visit the Kotilingeshwara Temple in Kolar, Karnataka, and its Shiva Linga complex.',
+      'Plan your Hyderabad to Kotilingeshwara cab journey with SM Travels. Visit the Kotilingeshwara Temple in Kolar, Karnataka, and its Shiva Linga complex.',
     keywords: [
       'Hyderabad to Kotilingeshwara Cab',
       'Hyderabad to Kotilingeshwara taxi',
@@ -2784,9 +2784,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-hampi-cab': {
-    title: 'Hyderabad to Hampi Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Hampi Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Hampi cab journey with SM Cabs & Tours. Explore Virupaksha Temple, Vittala Temple, the Stone Chariot and heritage sites.',
+      'Plan your Hyderabad to Hampi cab journey with SM Travels. Explore Virupaksha Temple, Vittala Temple, the Stone Chariot and heritage sites.',
     keywords: [
       'Hyderabad to Hampi Cab',
       'Hyderabad to Hampi taxi',
@@ -2849,9 +2849,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-madurai-cab': {
-    title: 'Hyderabad to Madurai Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Madurai Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Madurai cab journey with SM Cabs & Tours. Visit Meenakshi Amman Temple, Thirumalai Nayakkar Mahal and Koodal Azhagar Temple.',
+      'Plan your Hyderabad to Madurai cab journey with SM Travels. Visit Meenakshi Amman Temple, Thirumalai Nayakkar Mahal and Koodal Azhagar Temple.',
     keywords: [
       'Hyderabad to Madurai Cab',
       'Hyderabad to Madurai taxi',
@@ -2914,9 +2914,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-kanyakumari-cab': {
-    title: 'Hyderabad to Kanyakumari Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Kanyakumari Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Kanyakumari cab journey with SM Cabs & Tours. Visit Vivekananda Rock Memorial, Thiruvalluvar Statue and Kanyakumari Amman Temple.',
+      'Plan your Hyderabad to Kanyakumari cab journey with SM Travels. Visit Vivekananda Rock Memorial, Thiruvalluvar Statue and Kanyakumari Amman Temple.',
     keywords: [
       'Hyderabad to Kanyakumari Cab',
       'Hyderabad to Kanyakumari taxi',
@@ -2979,9 +2979,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-kanchipuram-cab': {
-    title: 'Hyderabad to Kanchipuram Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Kanchipuram Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Kanchipuram cab journey with SM Cabs & Tours. Visit Kamakshi Amman Temple, Ekambaranathar Temple and Varadaraja Perumal Temple.',
+      'Plan your Hyderabad to Kanchipuram cab journey with SM Travels. Visit Kamakshi Amman Temple, Ekambaranathar Temple and Varadaraja Perumal Temple.',
     keywords: [
       'Hyderabad to Kanchipuram Cab',
       'Hyderabad to Kanchipuram taxi',
@@ -3044,9 +3044,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-tiruvannamalai-cab': {
-    title: 'Hyderabad to Tiruvannamalai Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Tiruvannamalai Cab Service | SM Travels',
     description:
-      'Book a cab from Hyderabad to Tiruvannamalai with SM Cabs & Tours for temple visits and sightseeing. Call or WhatsApp +91 80082 38450.',
+      'Book a cab from Hyderabad to Tiruvannamalai with SM Travels for temple visits and sightseeing. Call or WhatsApp +91 80082 38450.',
     keywords: [
       'Hyderabad to Tiruvannamalai cab',
       'Hyderabad to Tiruvannamalai taxi',
@@ -3091,7 +3091,7 @@ export const pages = {
         a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
       },
       {
@@ -3101,9 +3101,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-kumbakonam-cab': {
-    title: 'Hyderabad to Kumbakonam Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Kumbakonam Cab Service | SM Travels',
     description:
-      'Plan your journey from Hyderabad to Kumbakonam with SM Cabs & Tours. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
+      'Plan your journey from Hyderabad to Kumbakonam with SM Travels. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
     keywords: [
       'Hyderabad to Kumbakonam cab',
       'Hyderabad to Kumbakonam taxi',
@@ -3148,7 +3148,7 @@ export const pages = {
         a: 'Yes. Choose Local Sightseeing as the journey type. Tell our team the places you want in and around the town, and the local plan can be discussed.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
       },
       {
@@ -3158,9 +3158,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-kottayam-cab': {
-    title: 'Hyderabad to Kottayam Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Kottayam Cab Service | SM Travels',
     description:
-      'Plan your journey from Hyderabad to Kottayam with SM Cabs & Tours. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
+      'Plan your journey from Hyderabad to Kottayam with SM Travels. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
     keywords: [
       'Hyderabad to Kottayam cab',
       'Hyderabad to Kottayam taxi',
@@ -3215,9 +3215,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-thrissur-cab': {
-    title: 'Hyderabad to Thrissur Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Thrissur Cab Service | SM Travels',
     description:
-      'Travel from Hyderabad to Thrissur with SM Cabs & Tours. Enquire about one-way, round-trip and sightseeing cab services. Call +91 80082 38450.',
+      'Travel from Hyderabad to Thrissur with SM Travels. Enquire about one-way, round-trip and sightseeing cab services. Call +91 80082 38450.',
     keywords: [
       'Hyderabad to Thrissur cab',
       'Hyderabad to Thrissur taxi',
@@ -3273,9 +3273,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-sabarimala-cab': {
-    title: 'Hyderabad to Sabarimala Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Sabarimala Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Sabarimala pilgrimage journey with SM Cabs & Tours. Enquire about outstation cab and travel arrangements. Call +91 80082 38450.',
+      'Plan your Hyderabad to Sabarimala pilgrimage journey with SM Travels. Enquire about outstation cab and travel arrangements. Call +91 80082 38450.',
     keywords: [
       'Hyderabad to Sabarimala cab',
       'Hyderabad to Sabarimala taxi',
@@ -3320,7 +3320,7 @@ export const pages = {
         a: 'Yes. Tell our team the number of pilgrims and the luggage, and we can discuss the vehicle categories for a group journey.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
       },
       {
@@ -3330,9 +3330,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-ananthapadmanabha-cab': {
-    title: 'Hyderabad to Ananthapadmanabha Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Ananthapadmanabha Cab Service | SM Travels',
     description:
-      'Plan your journey from Hyderabad to Ananthapadmanabha with SM Cabs & Tours. Enquire about one-way, round-trip and sightseeing cabs. Call +91 80082 38450.',
+      'Plan your journey from Hyderabad to Ananthapadmanabha with SM Travels. Enquire about one-way, round-trip and sightseeing cabs. Call +91 80082 38450.',
     keywords: [
       'Hyderabad to Ananthapadmanabha cab',
       'Hyderabad to Ananthapadmanabha taxi',
@@ -3376,7 +3376,7 @@ export const pages = {
         a: 'Yes. Give your area, your street or a nearby landmark, and our team will confirm the pickup point with you.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
       },
       {
@@ -3386,9 +3386,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-thanjavur-cab': {
-    title: 'Hyderabad to Thanjavur Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Thanjavur Cab Service | SM Travels',
     description:
-      'Book a cab from Hyderabad to Thanjavur with SM Cabs & Tours. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
+      'Book a cab from Hyderabad to Thanjavur with SM Travels. Enquire about one-way, round-trip and local sightseeing cab services. Call +91 80082 38450.',
     keywords: [
       'Hyderabad to Thanjavur cab',
       'Hyderabad to Thanjavur taxi',
@@ -3437,7 +3437,7 @@ export const pages = {
         a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus categories. The vehicle model and the seating are confirmed by our team during the enquiry.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. You can also fill the enquiry form on this page and send your details to our team.',
       },
       {
@@ -3447,9 +3447,9 @@ export const pages = {
     ],
   },
   '/destinations/telangana': {
-    title: 'Telangana Tour Packages & Cabs from Hyderabad | SM Cabs & Tours',
+    title: 'Telangana Tour Packages & Cabs from Hyderabad | SM Travels',
     description:
-      'Explore Telangana with SM Cabs & Tours. Discover popular destinations and enquire about Hyderabad cab services to temples, heritage sites and scenic locations.',
+      'Explore Telangana with SM Travels. Discover popular destinations and enquire about Hyderabad cab services to temples, heritage sites and scenic locations.',
     keywords: [
       'Telangana tour packages from Hyderabad',
       'Telangana tourist places',
@@ -3508,9 +3508,9 @@ export const pages = {
     ],
   },
   '/destinations/goa': {
-    title: 'Goa Tour Places & Packages from Hyderabad | SM Cabs & Tours',
+    title: 'Goa Tour Places & Packages from Hyderabad | SM Travels',
     description:
-      "Explore Goa's popular beaches, forts, churches, scenic viewpoints and cultural attractions with SM Cabs & Tours. Enquire about cab services from Hyderabad.",
+      "Explore Goa's popular beaches, forts, churches, scenic viewpoints and cultural attractions with SM Travels. Enquire about cab services from Hyderabad.",
     keywords: [
       'Goa tour packages from Hyderabad',
       'Goa tourist places',
@@ -3561,15 +3561,15 @@ export const pages = {
         a: 'Fill the enquiry form on this page, or send a WhatsApp message to +91 80082 38450. You can also open the Hyderabad to Goa cab service page and send your details from there.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'Call +91 80082 38450 or send a WhatsApp message to the same number. Our team replies with the available options for your journey.',
       },
     ],
   },
   '/destinations/kerala': {
-    title: 'Kerala Tour Packages & Cabs from Hyderabad | SM Cabs & Tours',
+    title: 'Kerala Tour Packages & Cabs from Hyderabad | SM Travels',
     description:
-      'Explore Kerala with SM Cabs & Tours. Discover hill stations, backwaters, cultural attractions and pilgrimage places. Enquire about cabs from Hyderabad.',
+      'Explore Kerala with SM Travels. Discover hill stations, backwaters, cultural attractions and pilgrimage places. Enquire about cabs from Hyderabad.',
     keywords: [
       'Kerala tour packages from Hyderabad',
       'Kerala tourist places',
@@ -3633,9 +3633,9 @@ export const pages = {
     ],
   },
   '/destinations/tamil-nadu': {
-    title: 'Tamil Nadu Tour Packages & Cabs from Hyderabad | SM Cabs & Tours',
+    title: 'Tamil Nadu Tour Packages & Cabs from Hyderabad | SM Travels',
     description:
-      'Explore Tamil Nadu with SM Cabs & Tours. Discover famous temples, heritage cities, hill stations and scenic places. Enquire about cabs from Hyderabad.',
+      'Explore Tamil Nadu with SM Travels. Discover famous temples, heritage cities, hill stations and scenic places. Enquire about cabs from Hyderabad.',
     keywords: [
       'Tamil Nadu tour packages from Hyderabad',
       'Tamil Nadu tourist places',
@@ -3698,9 +3698,9 @@ export const pages = {
     ],
   },
   '/destinations/karnataka': {
-    title: 'Karnataka Tour Packages & Cabs from Hyderabad | SM Cabs & Tours',
+    title: 'Karnataka Tour Packages & Cabs from Hyderabad | SM Travels',
     description:
-      'Explore Karnataka with SM Cabs & Tours. Discover temples, beaches, heritage destinations and scenic hill stations. Enquire about cab services from Hyderabad.',
+      'Explore Karnataka with SM Travels. Discover temples, beaches, heritage destinations and scenic hill stations. Enquire about cab services from Hyderabad.',
     keywords: [
       'Karnataka tour packages from Hyderabad',
       'Karnataka tourist places',
@@ -3759,9 +3759,9 @@ export const pages = {
     ],
   },
   '/destinations/andhra-pradesh': {
-    title: 'Andhra Pradesh Tour Destinations & Cab Services | SM Cabs & Tours',
+    title: 'Andhra Pradesh Tour Destinations & Cab Services | SM Travels',
     description:
-      'Explore Andhra Pradesh with SM Cabs & Tours. Discover temples, beaches, hill stations and tourist places. Enquire about cab services from Hyderabad.',
+      'Explore Andhra Pradesh with SM Travels. Discover temples, beaches, hill stations and tourist places. Enquire about cab services from Hyderabad.',
     keywords: [
       'Andhra Pradesh tour packages from Hyderabad',
       'Andhra Pradesh tourist places',
@@ -3822,7 +3822,7 @@ export const pages = {
   '/hyderabad-to-vijayawada-cab': {
     title: 'Hyderabad to Vijayawada Cab | One Way & Round Trip',
     description:
-      'Looking for a Hyderabad to Vijayawada cab? Enquire about one-way and round-trip taxi services with SM Cabs & Tours for comfortable outstation travel.',
+      'Looking for a Hyderabad to Vijayawada cab? Enquire about one-way and round-trip taxi services with SM Travels for comfortable outstation travel.',
     keywords: [
       'Hyderabad to Vijayawada Cab Service',
       'Hyderabad to Vijayawada cab',
@@ -3846,7 +3846,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Vijayawada?',
-        a: 'Submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+        a: 'Submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
       },
       {
         q: 'Can I book a one-way cab from Hyderabad to Vijayawada?',
@@ -3883,9 +3883,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-medaram-cab': {
-    title: 'Hyderabad to Medaram Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Medaram Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Medaram cab journey with SM Cabs & Tours. Enquire about private taxis to the Sammakka Saralamma shrine in Medaram, Telangana.',
+      'Plan your Hyderabad to Medaram cab journey with SM Travels. Enquire about private taxis to the Sammakka Saralamma shrine in Medaram, Telangana.',
     keywords: [
       'Hyderabad to Medaram Cab',
       'Hyderabad to Medaram taxi',
@@ -3947,9 +3947,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-vemulawada-cab': {
-    title: 'Hyderabad to Vemulawada Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Vemulawada Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Vemulawada cab journey with SM Cabs & Tours. Enquire about a private taxi for visiting the famous Sri Raja Rajeshwara Swamy Temple.',
+      'Plan your Hyderabad to Vemulawada cab journey with SM Travels. Enquire about a private taxi for visiting the famous Sri Raja Rajeshwara Swamy Temple.',
     keywords: [
       'Hyderabad to Vemulawada Cab',
       'Hyderabad to Vemulawada taxi',
@@ -4006,7 +4006,7 @@ export const pages = {
   '/hyderabad-to-mantralayam-cab': {
     title: 'Hyderabad to Mantralayam Cab | One Way & Round Trip',
     description:
-      'Looking for a Hyderabad to Mantralayam cab? Enquire about one-way and round-trip taxi services with SM Cabs & Tours for your Mantralayam pilgrimage.',
+      'Looking for a Hyderabad to Mantralayam cab? Enquire about one-way and round-trip taxi services with SM Travels for your Mantralayam pilgrimage.',
     keywords: [
       'Hyderabad to Mantralayam Cab Service',
       'Hyderabad to Mantralayam cab',
@@ -4030,7 +4030,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Mantralayam?',
-        a: 'You can submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+        a: 'You can submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
       },
       {
         q: 'What is Mantralayam famous for?',
@@ -4069,7 +4069,7 @@ export const pages = {
   '/hyderabad-to-annavaram-cab': {
     title: 'Hyderabad to Annavaram Cab | One Way & Round Trip',
     description:
-      'Looking for a Hyderabad to Annavaram cab? Enquire about one-way and round-trip taxi services with SM Cabs & Tours for your Annavaram temple pilgrimage.',
+      'Looking for a Hyderabad to Annavaram cab? Enquire about one-way and round-trip taxi services with SM Travels for your Annavaram temple pilgrimage.',
     keywords: [
       'Hyderabad to Annavaram Cab Service',
       'Hyderabad to Annavaram cab',
@@ -4093,7 +4093,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Annavaram?',
-        a: 'You can submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+        a: 'You can submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
       },
       {
         q: 'What is Annavaram famous for?',
@@ -4130,9 +4130,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-bhadrachalam-cab': {
-    title: 'Hyderabad to Bhadrachalam Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Bhadrachalam Cab Service | SM Travels',
     description:
-      'Plan your Hyderabad to Bhadrachalam cab journey with SM Cabs & Tours. Enquire about private taxis for Sri Sita Ramachandra Swamy Temple and Bhadrachalam.',
+      'Plan your Hyderabad to Bhadrachalam cab journey with SM Travels. Enquire about private taxis for Sri Sita Ramachandra Swamy Temple and Bhadrachalam.',
     keywords: [
       'Hyderabad to Bhadrachalam Cab',
       'Hyderabad to Bhadrachalam taxi',
@@ -4186,9 +4186,9 @@ export const pages = {
     ],
   },
   '/hyderabad-to-basara-cab': {
-    title: 'Hyderabad to Basara Cab Service | SM Cabs & Tours',
+    title: 'Hyderabad to Basara Cab Service | SM Travels',
     description:
-      'Book a Hyderabad to Basara cab with SM Cabs & Tours for a convenient journey to Gnana Saraswati Temple. Send your travel enquiry through WhatsApp.',
+      'Book a Hyderabad to Basara cab with SM Travels for a convenient journey to Gnana Saraswati Temple. Send your travel enquiry through WhatsApp.',
     keywords: [
       'Hyderabad to Basara Cab',
       'Hyderabad to Basara taxi',
@@ -4244,7 +4244,7 @@ export const pages = {
   '/hyderabad-to-yadagirigutta-cab': {
     title: 'Hyderabad to Yadagirigutta Cab | One Way & Round Trip',
     description:
-      'Book a cab from Hyderabad to Yadagirigutta with SM Cabs & Tours. Enquire about one-way and round-trip taxi options for your Yadadri temple visit.',
+      'Book a cab from Hyderabad to Yadagirigutta with SM Travels. Enquire about one-way and round-trip taxi options for your Yadadri temple visit.',
     keywords: [
       'Hyderabad to Yadagirigutta Cab Service',
       'Hyderabad to Yadagirigutta cab',
@@ -4268,7 +4268,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Yadagirigutta?',
-        a: 'You can submit your journey details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss cab options.',
+        a: 'You can submit your journey details through the enquiry form or contact SM Travels on WhatsApp to discuss cab options.',
       },
       {
         q: 'Is Yadagirigutta also called Yadadri?',
@@ -4307,7 +4307,7 @@ export const pages = {
   '/hyderabad-to-srikalahasti-cab': {
     title: 'Hyderabad to Srikalahasti Cab | One Way & Round Trip',
     description:
-      'Looking for a Hyderabad to Srikalahasti cab? Enquire about one-way and round-trip taxi services with SM Cabs & Tours. Contact us for your temple trip.',
+      'Looking for a Hyderabad to Srikalahasti cab? Enquire about one-way and round-trip taxi services with SM Travels. Contact us for your temple trip.',
     keywords: [
       'Hyderabad to Srikalahasti Cab Service',
       'Hyderabad to Srikalahasti cab',
@@ -4331,7 +4331,7 @@ export const pages = {
     faqs: [
       {
         q: 'How can I book a cab from Hyderabad to Srikalahasti?',
-        a: 'You can submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss your cab requirements.',
+        a: 'You can submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss your cab requirements.',
       },
       {
         q: 'Can I book a one-way cab from Hyderabad to Srikalahasti?',
@@ -4362,7 +4362,7 @@ export const pages = {
         a: 'Share your travel date, pickup location, journey type, passenger count and vehicle preference. The team can provide a quote after checking your requirements.',
       },
       {
-        q: 'Can I contact SM Cabs & Tours through WhatsApp?',
+        q: 'Can I contact SM Travels through WhatsApp?',
         a: 'Yes. Use the WhatsApp button on this page to send your enquiry directly to the team, or call +91 80082 38450.',
       },
     ],
@@ -4370,7 +4370,7 @@ export const pages = {
   '/hyderabad-to-tirupati-cab': {
     title: 'Hyderabad to Tirupati Cab | One Way & Round Trip',
     description:
-      'Book a cab from Hyderabad to Tirupati with SM Cabs & Tours. Enquire about one-way, round-trip and family travel options. Contact us on WhatsApp.',
+      'Book a cab from Hyderabad to Tirupati with SM Travels. Enquire about one-way, round-trip and family travel options. Contact us on WhatsApp.',
     keywords: [
       'Hyderabad to Tirupati Cab Service',
       'Hyderabad to Tirupati cab',
@@ -4426,14 +4426,14 @@ export const pages = {
       },
       {
         q: 'Can I book through WhatsApp?',
-        a: 'Yes. Use the WhatsApp booking button to send your trip enquiry directly to SM Cabs & Tours, or call +91 80082 38450.',
+        a: 'Yes. Use the WhatsApp booking button to send your trip enquiry directly to SM Travels, or call +91 80082 38450.',
       },
     ],
   },
   '/hyderabad-to-araku-cab': {
     title: 'Hyderabad to Araku Valley Cab | Round Trip & Travel',
     description:
-      'Plan your Hyderabad to Araku Valley trip with SM Cabs & Tours. Enquire about one-way and round-trip cabs for family holidays and sightseeing.',
+      'Plan your Hyderabad to Araku Valley trip with SM Travels. Enquire about one-way and round-trip cabs for family holidays and sightseeing.',
     keywords: [
       'Hyderabad to Araku Valley Cab Service',
       'Hyderabad to Araku Valley Taxi',
@@ -4492,7 +4492,7 @@ export const pages = {
         a: 'Send your pickup location, travel dates, trip type and preferred vehicle through WhatsApp to enquire about the applicable fare.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'You can message us on WhatsApp or call +91 80082 38450. Our team will help you with your Hyderabad to Araku Valley travel enquiry.',
       },
     ],
@@ -4500,7 +4500,7 @@ export const pages = {
   '/hyderabad-to-srisailam-cab': {
     title: 'Hyderabad to Srisailam Cab | One Way & Round Trip',
     description:
-      'Book a cab from Hyderabad to Srisailam with SM Cabs & Tours. Enquire about one-way and round-trip taxis for family and pilgrimage journeys.',
+      'Book a cab from Hyderabad to Srisailam with SM Travels. Enquire about one-way and round-trip taxis for family and pilgrimage journeys.',
     keywords: [
       'Hyderabad to Srisailam Cab Service',
       'Hyderabad to Srisailam Taxi',
@@ -4559,7 +4559,7 @@ export const pages = {
         a: 'Send your pickup location, travel date, trip type and preferred vehicle through WhatsApp to enquire about the applicable fare.',
       },
       {
-        q: 'How do I contact SM Cabs & Tours?',
+        q: 'How do I contact SM Travels?',
         a: 'You can message us on WhatsApp or call +91 80082 38450. Our team will help you with your Hyderabad to Srisailam travel enquiry.',
       },
     ],
@@ -4650,11 +4650,11 @@ for (const page of vehicleLocationPages) {
 
 // The 404 page is not indexed and is not in the sitemap.
 pages['/404'] = {
-  title: 'Page Not Found | SM Cabs & Tours',
+  title: 'Page Not Found | SM Travels',
   description:
-    'This address is not part of the SM Cabs & Tours website. Use the links to reach cab services, destinations or the contact page.',
-  keywords: ['SM Cabs and Tours'],
-  image: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
+    'This address is not part of the SM Travels website. Use the links to reach cab services, destinations or the contact page.',
+  keywords: ['SM Travels'],
+  image: '/images/sm-travels-hyderabad-outstation-cab.webp',
   imageAlt: 'White SUV cab on a highway through green hills at sunrise',
   noindex: true,
 }
@@ -4681,7 +4681,7 @@ export function buildSeo(path = '/') {
     url: `${company.baseUrl}/`,
     logo: `${company.baseUrl}/favicon.svg`,
     description:
-      'SM Cabs and Tours helps travellers enquire about outstation cabs, pilgrimage journeys, local sightseeing and tour travel from Hyderabad across Telangana, Andhra Pradesh and South India.',
+      'SM Travels helps travellers enquire about outstation cabs, pilgrimage journeys, local sightseeing and tour travel from Hyderabad across Telangana, Andhra Pradesh and South India.',
     telephone: '+918008238450',
     contactPoint: [
       {
@@ -4713,7 +4713,7 @@ export function buildSeo(path = '/') {
     '@id': `${company.baseUrl}/#localbusiness`,
     name: company.name,
     url: `${company.baseUrl}/`,
-    image: `${company.baseUrl}/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp`,
+    image: `${company.baseUrl}/images/sm-travels-hyderabad-outstation-cab.webp`,
     logo: `${company.baseUrl}/favicon.svg`,
     telephone: '+918008238450',
     description:
@@ -4771,7 +4771,7 @@ export function buildSeo(path = '/') {
             ? {
                 hasOfferCatalog: {
                   '@type': 'OfferCatalog',
-                  name: 'SM Cabs & Tours Services',
+                  name: 'SM Travels Services',
                   itemListElement: page.services.map((item) => ({
                     '@type': 'Offer',
                     itemOffered: {

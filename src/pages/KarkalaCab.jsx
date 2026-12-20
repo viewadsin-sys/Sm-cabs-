@@ -21,7 +21,7 @@ const aboutImage = '/images/karkala-heritage-town.webp'
 const ctaImage = '/images/karkala-cab-hero-gomateshwara-statue.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs & Tours, I would like to chat about a Hyderabad to Karkala cab trip.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Karkala cab trip.',
 )
 
 const heroHighlights = [
@@ -58,7 +58,7 @@ const travelOptions = [
     alt: 'White cab on an open highway during a one-way outstation journey',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a one-way cab from Hyderabad to Karkala.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Karkala.',
   },
   {
     title: 'Round-Trip Cab',
@@ -67,7 +67,7 @@ const travelOptions = [
     alt: 'Cab on a highway with fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a round-trip cab between Hyderabad and Karkala.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab between Hyderabad and Karkala.',
   },
   {
     title: 'Karkala Heritage Trip',
@@ -76,7 +76,7 @@ const travelOptions = [
     alt: 'Family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a Karkala heritage trip from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Karkala heritage trip from Hyderabad.',
   },
   {
     title: 'Customised Temple and Sightseeing Trip',
@@ -85,7 +85,7 @@ const travelOptions = [
     alt: 'Cab on a long road through green countryside on a multi-stop journey',
     icon: Compass,
     message:
-      'Hello SM Cabs & Tours, I would like to discuss a customised temple and sightseeing trip to Karkala.',
+      'Hello SM Travels, I would like to discuss a customised temple and sightseeing trip to Karkala.',
   },
 ]
 
@@ -143,7 +143,7 @@ const attractions = [
     note: 'The statue stands in a temple enclosure on the hill. Timings, entry arrangements and the arrangements for the head-anointing ceremony are managed by the temple authorities, so please check with them.',
     cta: 'Enquire About the Statue',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about a visit to the Gomateshwara Bahubali statue at Karkala.',
+      'Hello SM Travels, I would like to enquire about a visit to the Gomateshwara Bahubali statue at Karkala.',
   },
   {
     name: 'Chaturmukha Basadi',
@@ -154,7 +154,7 @@ const attractions = [
     note: 'The basadi is a protected monument and an active place of worship. Opening hours and access are managed locally, so please check before you plan the stop.',
     cta: 'Ask About Chaturmukha Basadi',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about the Chaturmukha Basadi on a Karkala trip.',
+      'Hello SM Travels, I would like to enquire about the Chaturmukha Basadi on a Karkala trip.',
   },
   {
     name: 'Ananthashayana Temple',
@@ -165,7 +165,7 @@ const attractions = [
     note: 'This is an active temple. Please follow the temple customs and ask the staff before you take photographs inside.',
     cta: 'Ask About the Vishnu Temple',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about the Ananthashayana Temple in Karkala.',
+      'Hello SM Travels, I would like to enquire about the Ananthashayana Temple in Karkala.',
   },
   {
     name: 'St. Lawrence Shrine, Attur',
@@ -176,7 +176,7 @@ const attractions = [
     note: 'The shrine is in Attur, outside the Karkala temple area. Feast dates, mass timings and visitor arrangements are managed by the parish, so please check with them.',
     cta: 'Add the Attur Shrine',
     message:
-      'Hello SM Cabs & Tours, I would like to include the St. Lawrence Shrine at Attur in a Karkala trip.',
+      'Hello SM Travels, I would like to include the St. Lawrence Shrine at Attur in a Karkala trip.',
   },
   {
     name: 'Hiriyangadi Jain Basadi',
@@ -187,7 +187,7 @@ const attractions = [
     note: 'The basadis are active places of worship. Please follow the Jain customs of the temple and ask before you take photographs.',
     cta: 'Ask About Hiriyangadi',
     message:
-      'Hello SM Cabs & Tours, I would like to enquire about the Hiriyangadi Jain Basadi in Karkala.',
+      'Hello SM Travels, I would like to enquire about the Hiriyangadi Jain Basadi in Karkala.',
   },
 ]
 
@@ -367,7 +367,7 @@ const relatedRoutes = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs & Tours,\n\nI would like to enquire about a Hyderabad to Karkala cab.'
+  'Hello SM Travels,\n\nI would like to enquire about a Hyderabad to Karkala cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -616,7 +616,7 @@ function KarkalaEnquiryForm() {
       .replace(/\n{3,}/g, '\n\n')
 
     window.open(waLink(lines), '_blank', 'noopener,noreferrer')
-    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Cabs & Tours.')
+    setStatus('Your enquiry is ready. Continue on WhatsApp to contact SM Travels.')
   }
 
   const inputClass = (field) =>
@@ -907,7 +907,7 @@ export default function KarkalaCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Discover the historic heritage and spiritual attractions of Karkala with SM Cabs
+                Discover the historic heritage and spiritual attractions of Karkala with SM Travels
                 &amp; Tours. Enquire about a private cab for your journey from Hyderabad.
               </p>
 
@@ -917,7 +917,7 @@ export default function KarkalaCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs & Tours, I would like to plan a Hyderabad to Karkala cab trip.',
+                    'Hello SM Travels, I would like to plan a Hyderabad to Karkala cab trip.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1164,7 +1164,7 @@ export default function KarkalaCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to enquire about a Karkala heritage trip.',
+                'Hello SM Travels, I would like to enquire about a Karkala heritage trip.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1208,7 +1208,7 @@ export default function KarkalaCab() {
             </div>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I would like to discuss a Hyderabad to Karkala cab travel plan.',
+                'Hello SM Travels, I would like to discuss a Hyderabad to Karkala cab travel plan.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1355,7 +1355,7 @@ export default function KarkalaCab() {
                     </p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs & Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Karkala trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Karkala trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1402,8 +1402,8 @@ export default function KarkalaCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
-            <h2 className="mt-3 display-title">Why Choose SM Cabs &amp; Tours?</h2>
+            <p className="section-label">Why Choose SM Travels</p>
+            <h2 className="mt-3 display-title">Why Choose SM Travels?</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
             </p>
@@ -1435,8 +1435,7 @@ export default function KarkalaCab() {
             <p className="section-label">How to Book</p>
             <h2 className="mt-3 display-title">Book Your Cab in Four Steps</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM
-              Cabs &amp; Tours verifies and accepts the enquiry.
+              Sending this enquiry does not confirm a booking. A booking is confirmed only after SM Travels verifies and accepts the enquiry.
             </p>
           </Reveal>
 
@@ -1528,7 +1527,7 @@ export default function KarkalaCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs & Tours, I have a question about a Hyderabad to Karkala cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Karkala cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1567,7 +1566,7 @@ export default function KarkalaCab() {
             <p className="section-label">Related Routes</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these cab services with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these cab services with SM Travels.
             </p>
           </Reveal>
 
@@ -1642,7 +1641,7 @@ export default function KarkalaCab() {
               Planning Your Karkala Heritage Trip?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire about your Hyderabad to Karkala cab journey with SM Cabs &amp; Tours.
+              Enquire about your Hyderabad to Karkala cab journey with SM Travels.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

@@ -28,7 +28,7 @@ const serviceSections = [
     image: '/images/local-cab-service-hyderabad-city.webp',
     alt: 'White hatchback cab on a Hyderabad city road with office buildings and trees behind',
     paragraphs: [
-      'Looking for a local cab or taxi service in Hyderabad? SM Cabs & Tours accepts enquiries for local transportation, city travel, appointments, shopping trips and everyday journeys.',
+      'Looking for a local cab or taxi service in Hyderabad? SM Travels accepts enquiries for local transportation, city travel, appointments, shopping trips and everyday journeys.',
       'Whether you need a cab for a short trip or want to discuss a longer city journey, share your pickup location, destination and travel schedule.',
     ],
     keywords: [
@@ -42,7 +42,7 @@ const serviceSections = [
       'Call Taxi Near Me',
     ],
     cta: 'Enquire for Local Cabs',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about local cab services in Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about local cab services in Hyderabad.',
     more: {
       label: 'Read more about local cab services in Hyderabad',
       href: '/local-cab-services-hyderabad',
@@ -70,7 +70,7 @@ const serviceSections = [
       'Outstation Car Rental',
     ],
     cta: 'Enquire for Outstation Trips',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about outstation cabs from Hyderabad.',
+    message: 'Hello SM Travels, I would like to enquire about outstation cabs from Hyderabad.',
     more: {
       label: 'Read more about outstation cabs from Hyderabad',
       href: '/outstation-cabs-hyderabad',
@@ -100,7 +100,7 @@ const serviceSections = [
       'Airport Drop Taxi',
     ],
     cta: 'Enquire for Airport Transfers',
-    message: 'Hello SM Cabs and Tours, I would like to enquire about airport pickup and drop services.',
+    message: 'Hello SM Travels, I would like to enquire about airport pickup and drop services.',
     more: {
       label: 'Read more about airport cabs in Hyderabad',
       href: '/airport-cab-services-hyderabad',
@@ -257,7 +257,7 @@ const steps = [
 
 const faqs = [
   {
-    q: 'How can I book a cab with SM Cabs & Tours?',
+    q: 'How can I book a cab with SM Travels?',
     a: 'You can send your pickup location, destination, travel date and preferred vehicle through our WhatsApp enquiry option.',
   },
   {
@@ -517,7 +517,7 @@ export default function Services() {
               className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
               style={{ animationDelay: '260ms' }}
             >
-              Explore convenient travel options with SM Cabs &amp; Tours. From local cab booking and airport
+              Explore convenient travel options with SM Travels. From local cab booking and airport
               transfers to outstation journeys, pilgrimage tours and holiday packages, enquire about travel
               arrangements that suit your requirements.
             </p>
@@ -549,7 +549,7 @@ export default function Services() {
               Choose the service that matches your trip. Each option starts with a simple WhatsApp enquiry, so
               you can discuss the details before you decide. To know more about the company, read{' '}
               <a href="/about" className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy">
-                about SM Cabs &amp; Tours
+                about SM Travels
               </a>{' '}
               or return to the{' '}
               <a href="/" className="font-semibold text-blue underline decoration-blue/30 underline-offset-4 hover:text-navy">
@@ -573,12 +573,12 @@ export default function Services() {
           <DestinationCard
             tag="Service 04"
             title="Pilgrimage Cab Services for Spiritual Journeys"
-            intro="Plan your temple visits and spiritual journeys with SM Cabs & Tours. Enquire about travel arrangements to popular pilgrimage destinations across Andhra Pradesh and Telangana."
+            intro="Plan your temple visits and spiritual journeys with SM Travels. Enquire about travel arrangements to popular pilgrimage destinations across Andhra Pradesh and Telangana."
             image="/images/srikalahasti-temple-tour.webp"
             alt="South Indian temple gopuram with carved pillars and a stone courtyard"
             places={pilgrimagePlaces}
             cta="Plan Your Pilgrimage Trip"
-            message="Hello SM Cabs and Tours, I would like to plan a pilgrimage cab journey."
+            message="Hello SM Travels, I would like to plan a pilgrimage cab journey."
             more={{
               label: 'Read more about pilgrimage tours from Hyderabad',
               href: '/pilgrimage-tour-packages-hyderabad',
@@ -598,7 +598,7 @@ export default function Services() {
             alt="Green coffee plantation hills with light mist in the Araku Valley"
             places={holidayPlaces}
             cta="Enquire About Holiday Travel"
-            message="Hello SM Cabs and Tours, I would like to enquire about a holiday trip in South India."
+            message="Hello SM Travels, I would like to enquire about a holiday trip in South India."
             more={{
               label: 'Read more about holiday packages from Hyderabad',
               href: '/holiday-packages-from-hyderabad',
@@ -614,12 +614,12 @@ export default function Services() {
           <DestinationCard
             tag="Service 06"
             title="Corporate Cab Services for Offices and Teams"
-            intro="Enquire about transportation for your company. SM Cabs & Tours accepts corporate cab enquiries for employee pickup and drop, daily office commuting, guest travel and business meeting journeys in Hyderabad and nearby business areas."
+            intro="Enquire about transportation for your company. SM Travels accepts corporate cab enquiries for employee pickup and drop, daily office commuting, guest travel and business meeting journeys in Hyderabad and nearby business areas."
             image="/images/corporate-office-campus-cab.webp"
             alt="White cab waiting outside a modern glass office campus"
             places={corporatePlaces}
             cta="Request Corporate Enquiry"
-            message="Hello SM Cabs and Tours, I would like to enquire about corporate cab services for our company."
+            message="Hello SM Travels, I would like to enquire about corporate cab services for our company."
             more={{
               label: 'Read more about corporate cab services in Hyderabad',
               href: '/corporate-cab-services-hyderabad',
@@ -714,7 +714,7 @@ export default function Services() {
                     <p className="mt-auto" />
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to check availability for the ${vehicle.name}.`,
+                        `Hello SM Travels, I would like to check availability for the ${vehicle.name}.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -816,7 +816,7 @@ export default function Services() {
               Have a different question? Send it to us on WhatsApp and we will reply with the details.
             </p>
             <a
-              href={waLink('Hello SM Cabs and Tours, I have a question about your cab services.')}
+              href={waLink('Hello SM Travels, I have a question about your cab services.')}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-6"
@@ -848,7 +848,7 @@ export default function Services() {
       {/* Final CTA */}
       <section id="contact" className="relative isolate scroll-mt-24 overflow-hidden bg-navy">
         <img
-          src="/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp"
+          src="/images/sm-travels-hyderabad-outstation-cab.webp"
           alt="White SUV cab on a highway through green hills at sunrise"
           width="1392"
           height="752"
@@ -865,7 +865,7 @@ export default function Services() {
               Wherever You Want to Go, Let&apos;s Plan Your Journey.
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              From nearby cab bookings to long-distance journeys, SM Cabs &amp; Tours is ready to hear about
+              From nearby cab bookings to long-distance journeys, SM Travels is ready to hear about
               your travel requirements.
             </p>
 

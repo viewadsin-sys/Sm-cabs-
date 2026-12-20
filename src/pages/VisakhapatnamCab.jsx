@@ -21,7 +21,7 @@ const heroImage = '/images/visakhapatnam-cab-hero-rk-beach.webp'
 const ctaImage = '/images/rk-beach-visakhapatnam.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Visakhapatnam cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Visakhapatnam cab booking.',
 )
 
 const heroHighlights = [
@@ -51,7 +51,7 @@ const bookingOptions = [
     alt: 'White cab travelling on an open highway towards a coastal city',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Visakhapatnam.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Visakhapatnam.',
   },
   {
     title: 'Round-Trip Cab Service',
@@ -60,7 +60,7 @@ const bookingOptions = [
     alt: 'Cab on a highway with green fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Visakhapatnam.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Visakhapatnam.',
   },
   {
     title: 'Family Holiday Travel',
@@ -69,7 +69,7 @@ const bookingOptions = [
     alt: 'Indian family in traditional clothes walking together on a holiday',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family holiday cab from Hyderabad to Visakhapatnam.',
+      'Hello SM Travels, I would like to enquire about a family holiday cab from Hyderabad to Visakhapatnam.',
   },
   {
     title: 'Business Travel',
@@ -78,7 +78,7 @@ const bookingOptions = [
     alt: 'Business traveller with a laptop bag getting into a cab outside an office',
     icon: Briefcase,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a cab from Hyderabad to Visakhapatnam for business travel.',
+      'Hello SM Travels, I would like to enquire about a cab from Hyderabad to Visakhapatnam for business travel.',
   },
   {
     title: 'Custom Sightseeing Trip',
@@ -87,7 +87,7 @@ const bookingOptions = [
     alt: 'Cab on a long road passing through green countryside on a multi-stop journey',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to discuss a custom sightseeing trip from Hyderabad to Visakhapatnam.',
+      'Hello SM Travels, I would like to discuss a custom sightseeing trip from Hyderabad to Visakhapatnam.',
   },
 ]
 
@@ -285,7 +285,7 @@ const steps = [
 const faqs = [
   {
     q: 'How can I book a cab from Hyderabad to Visakhapatnam?',
-    a: 'Submit your travel details through the enquiry form or contact SM Cabs & Tours on WhatsApp to discuss suitable cab options.',
+    a: 'Submit your travel details through the enquiry form or contact SM Travels on WhatsApp to discuss suitable cab options.',
   },
   {
     q: 'Is Vizag also known as Visakhapatnam?',
@@ -409,7 +409,7 @@ const relatedDestinations = [
 ]
 
 const baseMessage =
-  'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Visakhapatnam cab.'
+  'Hello SM Travels, I would like to enquire about a Hyderabad to Visakhapatnam cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -895,7 +895,7 @@ export default function VisakhapatnamCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Outstation Cab Services
+                SM Travels – Outstation Cab Services
               </p>
 
               <h1
@@ -914,7 +914,7 @@ export default function VisakhapatnamCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a trip from Hyderabad to Visakhapatnam? SM Cabs &amp; Tours helps you enquire
+                Planning a trip from Hyderabad to Visakhapatnam? SM Travels helps you enquire
                 about suitable private cab options for family holidays, business travel, beach visits
                 and sightseeing. Whether you need a one-way journey or a round trip, share your travel
                 details and discuss suitable vehicle options with our team.
@@ -926,7 +926,7 @@ export default function VisakhapatnamCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to book a Hyderabad to Visakhapatnam cab.',
+                    'Hello SM Travels, I would like to book a Hyderabad to Visakhapatnam cab.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1179,7 +1179,7 @@ export default function VisakhapatnamCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Visakhapatnam cab trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Visakhapatnam cab trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1228,7 +1228,7 @@ export default function VisakhapatnamCab() {
             <p className="mt-5 text-[15px] leading-relaxed text-white/75 sm:text-base">
               Travellers planning a longer holiday may wish to combine Visakhapatnam sightseeing with a
               visit to Araku Valley. Discuss your preferred travel dates, sightseeing requirements and
-              vehicle needs with SM Cabs &amp; Tours to explore a suitable itinerary.
+              vehicle needs with SM Travels to explore a suitable itinerary.
             </p>
           </Reveal>
 
@@ -1269,7 +1269,7 @@ export default function VisakhapatnamCab() {
               </p>
               <a
                 href={waLink(
-                  'Hello SM Cabs and Tours, I would like to enquire about a Vizag and Araku Valley trip from Hyderabad.',
+                  'Hello SM Travels, I would like to enquire about a Vizag and Araku Valley trip from Hyderabad.',
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1314,7 +1314,7 @@ export default function VisakhapatnamCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Visakhapatnam trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Visakhapatnam trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1356,9 +1356,9 @@ export default function VisakhapatnamCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">
-              Why Enquire with SM Cabs &amp; Tours for Your Vizag Journey?
+              Why Enquire with SM Travels for Your Vizag Journey?
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Share your plan with our team. We discuss the details before you decide.
@@ -1485,7 +1485,7 @@ export default function VisakhapatnamCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Visakhapatnam cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Visakhapatnam cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1524,7 +1524,7 @@ export default function VisakhapatnamCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Explore More Outstation Cab Services from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1599,7 +1599,7 @@ export default function VisakhapatnamCab() {
               Planning Your Hyderabad to Vizag Journey?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Make your outstation travel planning easier with SM Cabs &amp; Tours. Share your travel
+              Make your outstation travel planning easier with SM Travels. Share your travel
               details and enquire about suitable cab options for your Visakhapatnam holiday or business
               trip.
             </p>

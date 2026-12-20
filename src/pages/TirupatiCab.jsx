@@ -20,7 +20,7 @@ const heroImage = '/images/tirupati-cab-hero-tirumala-hills.webp'
 const ctaImage = '/images/hyderabad-to-tirupati-cab-service.webp'
 
 const whatsappNow = waLink(
-  'Hello SM Cabs and Tours, I would like to chat about a Hyderabad to Tirupati cab booking.',
+  'Hello SM Travels, I would like to chat about a Hyderabad to Tirupati cab booking.',
 )
 
 const heroHighlights = [
@@ -49,7 +49,7 @@ const bookingOptions = [
     alt: 'White cab travelling on an open highway towards a distant temple town',
     icon: RouteIcon,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a one-way cab from Hyderabad to Tirupati.',
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad to Tirupati.',
   },
   {
     title: 'Round-Trip Cab',
@@ -58,7 +58,7 @@ const bookingOptions = [
     alt: 'Cab on a highway with green fields on both sides on a return journey',
     icon: Car,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a round-trip cab from Hyderabad to Tirupati.',
+      'Hello SM Travels, I would like to enquire about a round-trip cab from Hyderabad to Tirupati.',
   },
   {
     title: 'Family Pilgrimage Travel',
@@ -67,7 +67,7 @@ const bookingOptions = [
     alt: 'Indian family in traditional clothes walking towards a temple entrance',
     icon: Users,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a family pilgrimage cab from Hyderabad to Tirupati.',
+      'Hello SM Travels, I would like to enquire about a family pilgrimage cab from Hyderabad to Tirupati.',
   },
   {
     title: 'Group Travel',
@@ -76,7 +76,7 @@ const bookingOptions = [
     alt: 'White tempo traveller minibus parked beside a tree-lined road',
     icon: Building2,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about group travel from Hyderabad to Tirupati.',
+      'Hello SM Travels, I would like to enquire about group travel from Hyderabad to Tirupati.',
   },
   {
     title: 'Tirupati and Tirumala Visit',
@@ -85,7 +85,7 @@ const bookingOptions = [
     alt: 'South Indian temple gopuram against a blue sky near Tirupati',
     icon: MapPin,
     message:
-      'Hello SM Cabs and Tours, I would like to enquire about a Tirupati and Tirumala visit by cab from Hyderabad.',
+      'Hello SM Travels, I would like to enquire about a Tirupati and Tirumala visit by cab from Hyderabad.',
   },
 ]
 
@@ -258,7 +258,7 @@ const faqs = [
   },
   {
     q: 'Can I book through WhatsApp?',
-    a: `Yes. Use the WhatsApp booking button to send your trip enquiry directly to SM Cabs & Tours, or call ${company.phoneDisplay}.`,
+    a: `Yes. Use the WhatsApp booking button to send your trip enquiry directly to SM Travels, or call ${company.phoneDisplay}.`,
   },
 ]
 
@@ -267,7 +267,7 @@ const relatedDestinations = [
   { name: 'Hyderabad to Araku Cab Service', href: '/hyderabad-to-araku-cab' },
 ]
 
-const baseMessage = 'Hello SM Cabs and Tours, I would like to enquire about a Hyderabad to Tirupati cab.'
+const baseMessage = 'Hello SM Travels, I would like to enquire about a Hyderabad to Tirupati cab.'
 
 function errorText(id, errors, field) {
   if (!errors[field]) return null
@@ -730,7 +730,7 @@ export default function TirupatiCab() {
                 className="animate-fade-up text-[11px] font-semibold uppercase tracking-[0.22em] text-orange"
                 style={{ animationDelay: '60ms' }}
               >
-                SM Cabs &amp; Tours – Pilgrimage Cab Services
+                SM Travels – Pilgrimage Cab Services
               </p>
 
               <h1
@@ -749,7 +749,7 @@ export default function TirupatiCab() {
                 className="animate-fade-up mt-6 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]"
                 style={{ animationDelay: '260ms' }}
               >
-                Planning a pilgrimage from Hyderabad to Tirupati? Travel with SM Cabs &amp; Tours and
+                Planning a pilgrimage from Hyderabad to Tirupati? Travel with SM Travels and
                 enquire about convenient cab options for your Tirupati and Tirumala journey. Whether you
                 are travelling with family, friends or a group, explore suitable vehicle options for
                 your trip.
@@ -761,7 +761,7 @@ export default function TirupatiCab() {
               >
                 <a
                   href={waLink(
-                    'Hello SM Cabs and Tours, I would like to book a Hyderabad to Tirupati cab.',
+                    'Hello SM Travels, I would like to book a Hyderabad to Tirupati cab.',
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1016,7 +1016,7 @@ export default function TirupatiCab() {
                     <p className="mt-2 flex-1 text-[13px] leading-relaxed text-slate">{item.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to include ${item.name} in my Hyderabad to Tirupati cab trip.`,
+                        `Hello SM Travels, I would like to include ${item.name} in my Hyderabad to Tirupati cab trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1070,7 +1070,7 @@ export default function TirupatiCab() {
                     <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate">{vehicle.text}</p>
                     <a
                       href={waLink(
-                        `Hello SM Cabs and Tours, I would like to enquire about the ${vehicle.name} for a Hyderabad to Tirupati trip.`,
+                        `Hello SM Travels, I would like to enquire about the ${vehicle.name} for a Hyderabad to Tirupati trip.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1112,9 +1112,9 @@ export default function TirupatiCab() {
       <section id="why-us" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Why Choose SM Cabs &amp; Tours</p>
+            <p className="section-label">Why Choose SM Travels</p>
             <h2 className="mt-3 display-title">
-              Why Book Your Hyderabad to Tirupati Cab with SM Cabs &amp; Tours?
+              Why Book Your Hyderabad to Tirupati Cab with SM Travels?
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
               Tell us how you plan the pilgrimage. Our team discusses the details with you before you
@@ -1244,7 +1244,7 @@ export default function TirupatiCab() {
             </p>
             <a
               href={waLink(
-                'Hello SM Cabs and Tours, I have a question about a Hyderabad to Tirupati cab booking.',
+                'Hello SM Travels, I have a question about a Hyderabad to Tirupati cab booking.',
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1283,7 +1283,7 @@ export default function TirupatiCab() {
             <p className="section-label">Related Destinations</p>
             <h2 className="mt-3 display-title">Explore More Pilgrimage Cab Services from Hyderabad</h2>
             <p className="mt-4 text-[15px] leading-relaxed text-slate sm:text-base">
-              Planning more temple journeys? Explore these destinations with SM Cabs &amp; Tours.
+              Planning more temple journeys? Explore these destinations with SM Travels.
             </p>
           </Reveal>
 
@@ -1348,7 +1348,7 @@ export default function TirupatiCab() {
               Planning Your Tirupati Trip from Hyderabad?
             </h2>
             <p className="mt-5 text-[15px] leading-relaxed text-white/80 sm:text-base">
-              Enquire with SM Cabs &amp; Tours for suitable cab options for your next Tirupati
+              Enquire with SM Travels for suitable cab options for your next Tirupati
               pilgrimage. Share your travel details and discuss your journey with our team.
             </p>
 

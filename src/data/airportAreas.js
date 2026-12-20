@@ -3,7 +3,7 @@ const base = '/airport-cab-services-hyderabad'
 const areaFaqs = (name) => [
   {
     q: `Do you provide airport cab services in ${name}?`,
-    a: `SM Cabs & Tours accepts airport transfer enquiries for ${name}. Share your pickup point, travel date and flight time to confirm whether your journey can be accommodated.`,
+    a: `SM Travels accepts airport transfer enquiries for ${name}. Share your pickup point, travel date and flight time to confirm whether your journey can be accommodated.`,
   },
   {
     q: `Can I book an airport pickup cab to ${name}?`,
@@ -115,7 +115,7 @@ const areas = [
     descriptor: 'commercial area in east Hyderabad',
     sentence:
       'LB Nagar is a commercial area in east Hyderabad, and airport transfers from here need a longer travel window.',
-    image: '/images/sm-cabs-and-tours-hyderabad-outstation-cab.webp',
+    image: '/images/sm-travels-hyderabad-outstation-cab.webp',
     imageAlt: 'White SUV cab on a highway through green hills at sunrise',
   },
   {
@@ -205,8 +205,8 @@ export const airportAreas = areas.map((area) => ({
   ...area,
   href: `${base}/${area.slug}`,
   path: `${base}/${area.slug}`,
-  title: `Airport Cab Services in ${area.name} | SM Cabs & Tours`,
-  description: `Airport cab services in ${area.name}, Hyderabad by SM Cabs & Tours. Enquire about pickup, drop and city-to-airport transfers with your flight details.`,
+  title: `Airport Cab Services in ${area.name} | SM Travels`,
+  description: `Airport cab services in ${area.name}, Hyderabad by SM Travels. Enquire about pickup, drop and city-to-airport transfers with your flight details.`,
   keywords: [
     `Airport Cab Services in ${area.name}`,
     `Airport Taxi ${area.name}`,
@@ -219,7 +219,7 @@ export const airportAreas = areas.map((area) => ({
     `Shamshabad Airport Cab ${area.name}`,
     `Cab Booking ${area.name} Airport`,
   ],
-  intro: `SM Cabs & Tours accepts airport cab enquiries for ${area.name}. ${area.sentence}`,
+  intro: `SM Travels accepts airport cab enquiries for ${area.name}. ${area.sentence}`,
   second: `Share your pickup point in ${area.name}, the date, your flight time and your preferred vehicle category. Our team will discuss the transfer type, vehicle availability and applicable fare with you.`,
   faqs: areaFaqs(area.name),
 }))

@@ -34,7 +34,7 @@ const buildPage = (vehicle, area, areaIndex) => {
   const faqs = [
     {
       q: `Do you take ${lowerLabel} enquiries in ${area.name}?`,
-      a: `Yes. SM Cabs & Tours accepts ${lowerLabel} enquiries for pickups in ${area.name} and nearby areas. Share your pickup point and travel date to confirm the arrangement with the team.`,
+      a: `Yes. SM Travels accepts ${lowerLabel} enquiries for pickups in ${area.name} and nearby areas. Share your pickup point and travel date to confirm the arrangement with the team.`,
     },
     {
       q: `Can I get the ${vehicle.name} pickup at my address in ${area.name}?`,
@@ -63,7 +63,7 @@ const buildPage = (vehicle, area, areaIndex) => {
     nearby: nearbyFor(vehicle, areaIndex),
     eyebrow: `${label} in ${area.name}`,
     h1: vehicle.h1.replace('Hyderabad', area.name),
-    title: `${titleLabelFor(vehicle)} in ${area.name}, Hyderabad | SM Cabs & Tours`,
+    title: `${titleLabelFor(vehicle)} in ${area.name}, Hyderabad | SM Travels`,
     description: `${label} enquiries in ${area.name}, Hyderabad. Ask about ${use} on WhatsApp.`,
     keywords: [
       `${label} ${area.name}`,

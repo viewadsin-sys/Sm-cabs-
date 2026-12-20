@@ -73,7 +73,7 @@ export const statePages = {
 
     introTitle: 'Discover the Beauty of Telangana',
     heroText:
-      'Discover the cultural heritage, spiritual destinations and scenic attractions of Telangana. Plan your journey from Hyderabad with SM Cabs & Tours and enquire about convenient outstation cab services.',
+      'Discover the cultural heritage, spiritual destinations and scenic attractions of Telangana. Plan your journey from Hyderabad with SM Travels and enquire about convenient outstation cab services.',
     whyTitle: 'Discover Telangana Your Way',
     gridClass: 'lg:grid-cols-3 xl:grid-cols-4',
     destinationsNote:
@@ -198,7 +198,7 @@ export const statePages = {
       {
         name: 'Hyderabad city',
         title: 'Hyderabad Local Sightseeing Cab Service',
-        text: "Discover Hyderabad's popular attractions and plan local sightseeing with SM Cabs & Tours.",
+        text: "Discover Hyderabad's popular attractions and plan local sightseeing with SM Travels.",
         image: '/images/charminar-hyderabad.webp',
         alt: 'Charminar in the old city of Hyderabad with its four arches and minarets',
         href: '/hyderabad-sightseeing-cab',
@@ -262,7 +262,7 @@ export const statePages = {
 
     introTitle: 'Discover the Beauty of Andhra Pradesh',
     heroText:
-      'Discover the spiritual destinations, historic landmarks, beautiful beaches and scenic hill stations of Andhra Pradesh. Start your journey from Hyderabad with SM Cabs & Tours and enquire about convenient outstation cab services.',
+      'Discover the spiritual destinations, historic landmarks, beautiful beaches and scenic hill stations of Andhra Pradesh. Start your journey from Hyderabad with SM Travels and enquire about convenient outstation cab services.',
     whyTitle: 'Explore Andhra Pradesh Your Way',
     gridClass: 'lg:grid-cols-3 xl:grid-cols-4',
     destinationsNote:
@@ -438,7 +438,7 @@ export const statePages = {
 
     introTitle: 'Discover the Beauty of Karnataka',
     heroText:
-      "Discover Karnataka's historic monuments, spiritual destinations, beautiful beaches and scenic hill stations. Start your journey from Hyderabad with SM Cabs & Tours and enquire about convenient outstation cab services.",
+      "Discover Karnataka's historic monuments, spiritual destinations, beautiful beaches and scenic hill stations. Start your journey from Hyderabad with SM Travels and enquire about convenient outstation cab services.",
     whyTitle: 'Explore Karnataka Your Way',
     gridClass: 'lg:grid-cols-3',
     destinationsNote:
@@ -605,7 +605,7 @@ export const statePages = {
 
     introTitle: 'Discover the Beauty of Tamil Nadu',
     heroText:
-      "Discover Tamil Nadu's magnificent temples, historic destinations, beautiful coastal locations and scenic hill stations. Start your journey from Hyderabad with SM Cabs & Tours and enquire about convenient outstation cab services.",
+      "Discover Tamil Nadu's magnificent temples, historic destinations, beautiful coastal locations and scenic hill stations. Start your journey from Hyderabad with SM Travels and enquire about convenient outstation cab services.",
     whyTitle: 'Explore Tamil Nadu Your Way',
     gridClass: 'lg:grid-cols-3',
     destinationsNote:
@@ -765,7 +765,7 @@ export const statePages = {
 
     introTitle: 'Discover the Beauty of Kerala',
     heroText:
-      "Discover Kerala's scenic hill stations, peaceful backwaters, cultural attractions and spiritual destinations. Start your journey from Hyderabad with SM Cabs & Tours and enquire about convenient outstation cab services.",
+      "Discover Kerala's scenic hill stations, peaceful backwaters, cultural attractions and spiritual destinations. Start your journey from Hyderabad with SM Travels and enquire about convenient outstation cab services.",
     whyTitle: 'Explore Kerala Your Way',
     gridClass: 'lg:grid-cols-2',
     destinationsNote:

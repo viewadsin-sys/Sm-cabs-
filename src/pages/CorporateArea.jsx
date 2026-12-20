@@ -72,7 +72,7 @@ const steps = [
   },
   {
     title: 'Confirm the Details',
-    text: 'Finalize the arrangement directly with SM Cabs & Tours.',
+    text: 'Finalize the arrangement directly with SM Travels.',
   },
 ]
 
@@ -150,7 +150,7 @@ export default function CorporateArea({ area }) {
             >
               <a
                 href={waLink(
-                  `Hello SM Cabs and Tours, I would like to request a corporate cab enquiry for our office in ${area.name}, Hyderabad.`,
+                  `Hello SM Travels, I would like to request a corporate cab enquiry for our office in ${area.name}, Hyderabad.`,
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -212,7 +212,7 @@ export default function CorporateArea({ area }) {
 
             <a
               href={waLink(
-                `Hello SM Cabs and Tours, I would like to discuss corporate transportation for our office in ${area.name}.`,
+                `Hello SM Travels, I would like to discuss corporate transportation for our office in ${area.name}.`,
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -365,7 +365,7 @@ export default function CorporateArea({ area }) {
             </p>
             <a
               href={waLink(
-                `Hello SM Cabs and Tours, I have a question about corporate cab services in ${area.name}.`,
+                `Hello SM Travels, I have a question about corporate cab services in ${area.name}.`,
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -435,7 +435,7 @@ export default function CorporateArea({ area }) {
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <a
                 href={waLink(
-                  `Hello SM Cabs and Tours, I would like to request a corporate cab enquiry for our office in ${area.name}, Hyderabad.`,
+                  `Hello SM Travels, I would like to request a corporate cab enquiry for our office in ${area.name}, Hyderabad.`,
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
