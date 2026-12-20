@@ -1,0 +1,2 @@
+# Serve the site's own 404 page for unknown URLs, with a 404 status.
+ErrorDocument 404 /404.html
