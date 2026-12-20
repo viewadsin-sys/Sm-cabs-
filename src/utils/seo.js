@@ -4808,6 +4808,7 @@ export function buildSeo(path = '/') {
     `<meta name="twitter:description" content="${escapeAttr(page.description)}" />`,
     `<meta name="twitter:image" content="${escapeAttr(image)}" />`,
     `<meta name="theme-color" content="#02225A" />`,
+    `<meta name="google-site-verification" content="byNI7a57p2fbIiImRdHafKn53AdKmNyTE4dhLnSO4Vg" />`,
     `<script type="application/ld+json">${JSON.stringify(organization)}</script>`,
     `<script type="application/ld+json">${JSON.stringify(localBusiness)}</script>`,
     `<script type="application/ld+json">${JSON.stringify(website)}</script>`,
