@@ -3657,7 +3657,7 @@ export const pages = {
     faqs: [
       {
         q: 'What are the popular tourist destinations in Tamil Nadu?',
-        a: 'Travellers often ask about Madurai, Kanyakumari, Kanchipuram, Tiruvannamalai, Kumbakonam, Ooty and Kodaikanal. Our team can discuss the route and the time needed for each one.',
+        a: 'Travellers often ask about Madurai, Kanyakumari, Kanchipuram, Tiruvannamalai, Kumbakonam, Ooty, Kodaikanal and Thanjavur. Our team can discuss the route and the time needed for each one.',
       },
       {
         q: 'Can I book a cab from Hyderabad to Madurai?',
@@ -4426,7 +4426,7 @@ export const pages = {
       },
       {
         q: 'Can I book through WhatsApp?',
-        a: 'Yes. Use the WhatsApp booking button to send your trip enquiry directly to SM Cabs & Tours. You can also call +91 80082 38450.',
+        a: 'Yes. Use the WhatsApp booking button to send your trip enquiry directly to SM Cabs & Tours, or call +91 80082 38450.',
       },
     ],
   },
