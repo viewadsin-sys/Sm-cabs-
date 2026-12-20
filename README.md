@@ -3,7 +3,7 @@
 A marketing site for SM Cabs & Tours, a cab and tour operator in Hyderabad. Every page is
 prerendered to static HTML, so it works without JavaScript and is easy for search engines to read.
 
-Live site: https://sm-tours-and-cabs-26eso7.freebuff.site
+Live site: https://smtravels.org (also reachable at https://sm-tours-and-cabs-26eso7.freebuff.site)
 Enquiries open WhatsApp on +91 80082 38450. An enquiry is never a confirmed booking.
 
 ## Stack
@@ -88,7 +88,7 @@ Change it there, not in each page.
 
 ## Before you publish
 
-- `baseUrl` must be the real domain. The current value is `https://smcabsandtours.com`.
+- `baseUrl` must be the real domain. The current value is `https://smtravels.org`.
 - Do not publish fares, seat counts, travel times or facilities that the owner has not confirmed.
 - Check the phone number and the WhatsApp number in `src/config/company.js`. Both are
   `+91 80082 38450`.

@@ -4,7 +4,7 @@ export const company = {
   phoneDisplay: '+91 80082 38450',
   phoneHref: 'tel:+918008238450',
   whatsappNumber: '918008238450',
-  baseUrl: 'https://smcabsandtours.com',
+  baseUrl: 'https://smtravels.org',
   serviceArea: 'Hyderabad, Telangana, Andhra Pradesh and South India',
 }
 
