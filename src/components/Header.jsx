@@ -106,7 +106,7 @@ export default function Header({ currentPath = '/' }) {
               SM Travels
             </span>
             <span className="block whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.14em] text-blue sm:text-[10px] sm:tracking-[0.16em]">
-              Your travel partner
+              {company.tagline}
             </span>
           </span>
         </a>
