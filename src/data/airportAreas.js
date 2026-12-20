@@ -206,7 +206,7 @@ export const airportAreas = areas.map((area) => ({
   href: `${base}/${area.slug}`,
   path: `${base}/${area.slug}`,
   title: `Airport Cab Services in ${area.name} | SM Cabs & Tours`,
-  description: `Airport cab services in ${area.name}, Hyderabad with SM Cabs & Tours. Enquire about airport pickup, airport drop and city-to-airport transfers with flight details.`,
+  description: `Airport cab services in ${area.name}, Hyderabad by SM Cabs & Tours. Enquire about pickup, drop and city-to-airport transfers with your flight details.`,
   keywords: [
     `Airport Cab Services in ${area.name}`,
     `Airport Taxi ${area.name}`,

@@ -20,7 +20,7 @@ export const vehiclePages = [
       'Mini Car Rental Hyderabad',
       'Mini for Local Travel',
     ],
-    image: '/images/Mini-cab-vehicle.webp',
+    image: '/images/hatchback-cab-vehicle.webp',
     imageAlt: 'White Mini cab on a city street with shops and trees behind',
     intro: [
       'A Mini is the compact choice for travel inside Hyderabad. It suits a short city ride, a shopping trip, an appointment or a single traveller with light luggage.',

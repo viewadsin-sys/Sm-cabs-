@@ -184,7 +184,7 @@ export const localCabAreas = areas.map((area) => ({
   image: '/images/local-cab-hero-hyderabad-city.webp',
   imageAlt: 'White sedan cab on a Hyderabad city road at dusk with office towers behind',
   title: `Local Cab Services in ${area.name} | SM Cabs & Tours`,
-  description: `Local cab services in ${area.name}, Hyderabad with SM Cabs & Tours. Enquire about point-to-point rides, hourly rentals, full-day cabs and city travel arrangements.`,
+  description: `Local cab services in ${area.name}, Hyderabad with SM Cabs & Tours. Enquire about point-to-point rides, hourly rentals and full-day cabs.`,
   keywords: [
     `Local Cab Services in ${area.name}`,
     `Cab Service ${area.name}`,

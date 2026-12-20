@@ -83,7 +83,7 @@ export const oneWayService = {
     'WhatsApp Enquiry',
   ],
   seoTitle:
-    'One-Way Cab Services from Hyderabad | Single Journey Taxi – SM Cabs & Tours',
+    'One-Way Cab Services from Hyderabad | SM Cabs & Tours',
   seoDescription:
     'Book a one-way cab from Hyderabad with SM Cabs & Tours. Enquire about single-journey taxis to Tirupati, Srisailam, Vijayawada, Bangalore and other cities.',
   keywords: [
@@ -267,7 +267,7 @@ export const roundTripService = {
     'WhatsApp Enquiry',
   ],
   seoTitle:
-    'Round-Trip Cab Services from Hyderabad | Return Journey Taxi – SM Cabs & Tours',
+    'Round-Trip Cab Services from Hyderabad | SM Cabs & Tours',
   seoDescription:
     'Book a round-trip cab from Hyderabad with SM Cabs & Tours. Enquire about return journeys to Tirupati, Srisailam, Goa, Ooty and other destinations.',
   keywords: [
@@ -436,7 +436,7 @@ export const multiDayService = {
     'WhatsApp Enquiry',
   ],
   seoTitle:
-    'Multi-Day Tour Packages from Hyderabad | Multi-City Cab Trips – SM Cabs & Tours',
+    'Multi-Day Tour Packages from Hyderabad | SM Cabs & Tours',
   seoDescription:
     'Plan a multi-day tour from Hyderabad with SM Cabs & Tours. Enquire about multi-city cab travel for temple tours, family holidays and South India trips.',
   keywords: [

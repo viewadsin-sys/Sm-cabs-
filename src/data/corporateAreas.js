@@ -124,7 +124,7 @@ export const corporateAreas = areas.map((area) => ({
   image: areaImage,
   imageAlt: areaImageAlt,
   title: `Corporate Cab Services in ${area.name} | SM Cabs & Tours`,
-  description: `Corporate cab services in ${area.name}, Hyderabad with SM Cabs & Tours. Enquire about employee pickup and drop, office transportation and business travel arrangements.`,
+  description: `Corporate cab services in ${area.name}, Hyderabad with SM Cabs & Tours. Enquire about employee pickup and drop and office travel arrangements.`,
   keywords: [
     `Corporate Cab Services in ${area.name}`,
     `Employee Transportation ${area.name}`,
