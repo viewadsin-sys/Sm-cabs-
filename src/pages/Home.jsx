@@ -358,11 +358,11 @@ export default function Home() {
           <div className="max-w-2xl">
             <p className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-white sm:text-[11px]">
               <Sparkles className="h-3.5 w-3.5 text-orange" aria-hidden="true" />
-              SM Travels | Your Travel Partner
+              SM Travels | Cab &amp; Tour Enquiries
             </p>
 
             <h1 className="mt-5 text-[34px] font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[56px]">
-              Your Journey Begins With Us.
+              Your Journey, Our Responsibility.
             </h1>
 
             <p className="mt-5 text-base leading-relaxed text-white/85 sm:text-[17px]">
@@ -903,7 +903,9 @@ export default function Home() {
           <div className="relative overflow-hidden rounded-3xl border border-white/12 bg-white/[0.05] px-6 py-12 sm:px-12">
             <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-orange/15 blur-3xl" />
             <div className="relative max-w-2xl">
-              <p className="eyebrow text-orange">Your Next Journey Starts Here</p>
+              <p className="text-[11px] font-semibold tracking-[0.1em] text-orange">
+                {company.tagline}
+              </p>
               <h2 className="mt-3 text-2xl font-extrabold leading-tight text-white sm:text-3xl lg:text-[34px]">
                 Ready to Explore Somewhere New?
               </h2>

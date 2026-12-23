@@ -1,4 +1,5 @@
 import { company } from '../config/company.js'
+import { blogPosts } from '../data/blogPosts.js'
 import { corporateAreas } from '../data/corporateAreas.js'
 import { localCabAreas } from '../data/localCabAreas.js'
 import { airportAreas } from '../data/airportAreas.js'
@@ -4648,6 +4649,49 @@ for (const page of vehicleLocationPages) {
   }
 }
 
+pages['/blogs'] = {
+  title: 'Hyderabad Cab Services & Travel Guides | SM Travels Blog',
+  description:
+    'Explore travel guides, cab booking tips, pilgrimage travel information and destination guides from SM Travels. Plan your journey from Hyderabad to popular destinations.',
+  keywords: [
+    'Hyderabad travel blog',
+    'Hyderabad cab services',
+    'Outstation cab service Hyderabad',
+    'Hyderabad travel guide',
+    'Hyderabad to Srisailam cab',
+  ],
+  image: blogPosts[0].featuredImage,
+  imageAlt: blogPosts[0].imageAlt,
+  breadcrumb: [
+    { name: 'Home', path: '/' },
+    { name: 'Blogs', path: '/blogs' },
+  ],
+}
+
+for (const post of blogPosts) {
+  pages[`/blogs/${post.slug}`] = {
+    title: post.seoTitle,
+    description: post.seoDescription,
+    keywords: post.keywords,
+    image: post.featuredImage,
+    imageAlt: post.imageAlt,
+    breadcrumb: [
+      { name: 'Home', path: '/' },
+      { name: 'Blogs', path: '/blogs' },
+      { name: post.title, path: `/blogs/${post.slug}` },
+    ],
+    faqs: post.faqs,
+    article: {
+      headline: post.title,
+      description: post.seoDescription,
+      datePublished: post.publishedAt,
+      dateModified: post.publishedAt,
+      author: post.author,
+      section: post.category,
+    },
+  }
+}
+
 // The 404 page is not indexed and is not in the sitemap.
 pages['/404'] = {
   title: 'Page Not Found | SM Travels',
@@ -4787,6 +4831,39 @@ export function buildSeo(path = '/') {
         }
       : null
 
+  const articleNode = page.article
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BlogPosting',
+        '@id': `${url}#article`,
+        headline: page.article.headline,
+        description: page.article.description,
+        image: [image],
+        datePublished: page.article.datePublished,
+        dateModified: page.article.dateModified,
+        author: {
+          '@type': 'Organization',
+          name: page.article.author,
+          url: `${company.baseUrl}/`,
+        },
+        publisher: {
+          '@type': 'Organization',
+          '@id': `${company.baseUrl}/#organization`,
+          name: company.name,
+          url: `${company.baseUrl}/`,
+          logo: {
+            '@type': 'ImageObject',
+            url: `${company.baseUrl}/favicon.svg`,
+          },
+        },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+        articleSection: page.article.section,
+        keywords: page.keywords.join(', '),
+        inLanguage: 'en-IN',
+        isPartOf: { '@id': `${company.baseUrl}/#website` },
+      }
+    : null
+
   const tags = [
     `<title>${escapeAttr(page.title)}</title>`,
     `<meta name="description" content="${escapeAttr(page.description)}" />`,
@@ -4795,7 +4872,7 @@ export function buildSeo(path = '/') {
       page.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'
     }" />`,
     ...(page.noindex ? [] : [`<link rel="canonical" href="${escapeAttr(url)}" />`]),
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${page.article ? 'article' : 'website'}" />`,
     `<meta property="og:site_name" content="${escapeAttr(company.name)}" />`,
     `<meta property="og:locale" content="en_IN" />`,
     `<meta property="og:title" content="${escapeAttr(page.title)}" />`,
@@ -4803,6 +4880,14 @@ export function buildSeo(path = '/') {
     `<meta property="og:url" content="${escapeAttr(url)}" />`,
     `<meta property="og:image" content="${escapeAttr(image)}" />`,
     `<meta property="og:image:alt" content="${escapeAttr(page.imageAlt)}" />`,
+    ...(page.article
+      ? [
+          `<meta property="article:published_time" content="${escapeAttr(page.article.datePublished)}" />`,
+          `<meta property="article:modified_time" content="${escapeAttr(page.article.dateModified)}" />`,
+          `<meta property="article:author" content="${escapeAttr(page.article.author)}" />`,
+          `<meta property="article:section" content="${escapeAttr(page.article.section)}" />`,
+        ]
+      : []),
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${escapeAttr(page.title)}" />`,
     `<meta name="twitter:description" content="${escapeAttr(page.description)}" />`,
@@ -4832,6 +4917,9 @@ export function buildSeo(path = '/') {
       : []),
     ...(serviceNode
       ? [`<script type="application/ld+json">${JSON.stringify(serviceNode)}</script>`]
+      : []),
+    ...(articleNode
+      ? [`<script type="application/ld+json">${JSON.stringify(articleNode)}</script>`]
       : []),
     ...(page.aboutPage
       ? [

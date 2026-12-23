@@ -506,7 +506,7 @@ export default function ContactUs() {
               className="animate-fade-up mt-6 font-display text-xl font-semibold text-sky sm:text-2xl"
               style={{ animationDelay: '240ms' }}
             >
-              Let&apos;s Plan Your Next Journey
+              {company.tagline}
             </p>
 
             <p
@@ -871,7 +871,9 @@ export default function ContactUs() {
 
         <div className="container-x py-16 sm:py-20 lg:py-24">
           <Reveal className="max-w-2xl">
-            <p className="section-label">Start Here</p>
+            <p className="text-[11px] font-semibold tracking-[0.1em] text-orange">
+              {company.tagline}
+            </p>
             <h2 className="mt-3 font-display text-[28px] font-extrabold leading-tight text-white sm:text-[36px] lg:text-[42px]">
               Your Journey Starts with a Conversation
             </h2>

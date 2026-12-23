@@ -14,6 +14,7 @@ const quickLinks = [
   { label: 'Corporate Cab Services', href: '/corporate-cab-services-hyderabad' },
   { label: 'Our Services', href: '/services' },
   { label: 'Destinations', href: '/destinations' },
+  { label: 'Blogs', href: '/blogs' },
   { label: 'Contact Us', href: '/contact-us' },
 ]
 
@@ -36,8 +37,8 @@ export default function Footer() {
             </span>
             <span className="font-display text-base font-extrabold">SM Travels</span>
           </div>
-          <p className="mt-2 text-[12px] font-semibold uppercase tracking-[0.14em] text-orange">
-            Your Journey, Our Responsibility.
+          <p className="mt-2 text-[12px] font-semibold tracking-[0.06em] text-orange">
+            {company.tagline}
           </p>
           <p className="mt-4 text-sm leading-relaxed text-white/70">
             SM Travels helps travellers enquire about local cabs, outstation trips, airport

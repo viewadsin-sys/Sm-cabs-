@@ -3,6 +3,7 @@ import { localCabAreaBySlug } from './data/localCabAreas.js'
 import { airportAreaBySlug } from './data/airportAreas.js'
 import { vehiclePageByPath } from './data/vehiclePages.js'
 import { vehicleLocationByPath } from './data/vehicleLocationPages.js'
+import { blogPostBySlug } from './data/blogPosts.js'
 
 // Each page loads only when its route opens, so the first load stays small.
 const pageLoaders = {
@@ -23,6 +24,7 @@ const pageLoaders = {
   '/holiday-packages-from-hyderabad': () => import('./pages/HolidayPackages.jsx'),
   '/corporate-cab-services-hyderabad': () => import('./pages/CorporateCabs.jsx'),
   '/contact-us': () => import('./pages/ContactUs.jsx'),
+  '/blogs': () => import('./pages/BlogsPage.jsx'),
   '/one-way-cab-services-hyderabad': () => import('./pages/OneWayCabServicesPage.jsx'),
   '/round-trip-cab-services-hyderabad': () => import('./pages/RoundTripCabServicesPage.jsx'),
   '/multi-day-tour-packages-hyderabad': () => import('./pages/MultiDayTourPage.jsx'),
@@ -81,6 +83,8 @@ const pageLoaders = {
   '/hyderabad-to-vikarabad-cab': () => import('./pages/HyderabadToVikarabadCab.jsx'),
 }
 
+const blogPostLoader = () => import('./pages/BlogPostPage.jsx')
+
 const areaLoaders = {
   corporate: () => import('./pages/CorporateArea.jsx'),
   local: () => import('./pages/LocalCabArea.jsx'),
@@ -119,6 +123,12 @@ export function resolveRoute(path = '/') {
   const vehicle = vehiclePageByPath[normalized]
   if (vehicle) return { loader: areaLoaders.vehicle, props: { vehicle } }
 
+  const blogPrefix = '/blogs/'
+  if (normalized.startsWith(blogPrefix)) {
+    const post = blogPostBySlug[normalized.slice(blogPrefix.length)]
+    if (post) return { loader: blogPostLoader, props: { post } }
+  }
+
   const loader = normalized === '/' ? homeLoader : pageLoaders[normalized] || notFoundLoader
   return { loader, props: {} }
 }
@@ -128,6 +138,7 @@ export function preloadRoutes() {
   const loaders = new Set([
     homeLoader,
     notFoundLoader,
+    blogPostLoader,
     ...Object.values(pageLoaders),
     ...Object.values(areaLoaders),
   ])

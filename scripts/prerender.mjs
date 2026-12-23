@@ -3,6 +3,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { buildSeo, seoForPath } from '../src/utils/seo.js'
 import { company } from '../src/config/company.js'
+import { blogPosts } from '../src/data/blogPosts.js'
 import { corporateAreas } from '../src/data/corporateAreas.js'
 import { localCabAreas } from '../src/data/localCabAreas.js'
 import { airportAreas } from '../src/data/airportAreas.js'
@@ -436,6 +437,7 @@ const routes = [
     out: 'multi-day-tour-packages-hyderabad/index.html',
     priority: '0.8',
   },
+  { path: '/blogs', out: 'blogs/index.html', priority: '0.8' },
   { path: '/contact-us', out: 'contact-us/index.html', priority: '0.7' },
   { path: '/404', out: '404.html', priority: '0.1', noindex: true },
 ]
@@ -477,6 +479,14 @@ for (const page of vehicleLocationPages) {
     path: page.path,
     out: `${page.parentPath.slice(1)}/${page.areaSlug}/index.html`,
     priority: '0.6',
+  })
+}
+
+for (const post of blogPosts) {
+  routes.push({
+    path: `/blogs/${post.slug}`,
+    out: `blogs/${post.slug}/index.html`,
+    priority: '0.7',
   })
 }
 

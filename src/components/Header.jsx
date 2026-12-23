@@ -50,6 +50,7 @@ const plainNavItems = [
 
 const tailNavItems = [
   { label: 'Destinations', href: '/destinations', path: '/destinations' },
+  { label: 'Blogs', href: '/blogs', path: '/blogs' },
   { label: 'Contact Us', href: '/contact-us', path: '/contact-us' },
 ]
 
@@ -105,7 +106,7 @@ export default function Header({ currentPath = '/' }) {
             <span className="block whitespace-nowrap font-display text-[14px] font-extrabold tracking-tight text-navy sm:text-[15px]">
               SM Travels
             </span>
-            <span className="block whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.14em] text-blue sm:text-[10px] sm:tracking-[0.16em]">
+            <span className="block whitespace-nowrap text-[9px] font-semibold tracking-[0.04em] text-blue sm:text-[10px]">
               {company.tagline}
             </span>
           </span>

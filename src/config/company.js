@@ -1,6 +1,6 @@
 export const company = {
   name: 'SM Travels',
-  tagline: 'One Stop Solution for Your Destinations',
+  tagline: 'Your Journey, Our Responsibility.',
   phoneDisplay: '+91 80082 38450',
   phoneHref: 'tel:+918008238450',
   whatsappNumber: '918008238450',
