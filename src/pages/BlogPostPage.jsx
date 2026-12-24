@@ -90,8 +90,11 @@ export default function BlogPostPage({ post }) {
       <RelatedBlogs currentPost={post} />
 
       <BlogCta
-        heading="Plan Your Srisailam Trip with SM Travels"
-        text="Send your pickup location, travel date and group size. The team will share vehicle options and fare details for your journey."
+        heading={post.ctaHeading || 'Plan Your Srisailam Trip with SM Travels'}
+        text={
+          post.ctaText ||
+          'Send your pickup location, travel date and group size. The team will share vehicle options and fare details for your journey.'
+        }
         label={post.ctaLabel}
         message={post.whatsappMessage}
       />

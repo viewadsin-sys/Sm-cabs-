@@ -85,11 +85,11 @@ function InlineCta({ post }) {
     <div className="my-10 overflow-hidden rounded-3xl bg-navy px-6 py-8 text-white sm:px-8">
       <p className="text-[11px] font-semibold tracking-[0.12em] text-orange">{company.tagline}</p>
       <h2 className="mt-3 font-display text-[24px] font-extrabold leading-tight text-white sm:text-[28px]">
-        Plan your Srisailam trip with SM Travels
+        {post.ctaHeading || 'Plan your Srisailam trip with SM Travels'}
       </h2>
       <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-white/80">
-        Send your pickup location, travel date and group size. The team will share available vehicle
-        options and fare details for your journey.
+        {post.ctaText ||
+          'Send your pickup location, travel date and group size. The team will share available vehicle options and fare details for your journey.'}
       </p>
       <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
         <a

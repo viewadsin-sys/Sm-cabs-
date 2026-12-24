@@ -20,7 +20,8 @@ export default function BlogsPage() {
 
   const filteredPosts = useMemo(() => {
     const term = query.trim().toLowerCase()
-    return blogPosts.filter((post) => {
+    const newestFirst = [...blogPosts].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+    return newestFirst.filter((post) => {
       if (category !== 'All' && post.category !== category) return false
       if (!term) return true
       const haystack = [
