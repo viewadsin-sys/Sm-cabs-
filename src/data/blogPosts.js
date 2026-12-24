@@ -812,6 +812,452 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'outstation-cab-service-in-hyderabad-guide',
+    slug: 'outstation-cab-service-in-hyderabad',
+    title: 'Outstation Cab Services in Hyderabad – Complete Booking Guide',
+    category: 'Outstation Cab Services',
+    excerpt:
+      'Planning a trip outside the city? Learn how outstation cab services in Hyderabad work, compare one-way and round-trip options, and send an enquiry to SM Travels.',
+    featuredImage: '/images/outstation-cab-service-in-hyderabad.webp',
+    imageAlt:
+      'White passenger cab travelling on a scenic Indian highway through green countryside',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-24',
+    readTime: '7 min read',
+    seoTitle: 'Outstation Cab Service in Hyderabad | Taxi Booking Guide – SM Travels',
+    seoDescription:
+      'Looking for an outstation cab service in Hyderabad? Explore one-way taxis, round-trip cab bookings, family travel and outstation taxi options with SM Travels.',
+    keywords: [
+      'Outstation cab service in Hyderabad',
+      'Hyderabad outstation taxi',
+      'Outstation car rental Hyderabad',
+      'Hyderabad to outstation cab',
+      'Long distance cab service Hyderabad',
+      'Outstation taxi booking',
+      'Hyderabad family trip cab',
+      'Hyderabad private cab service',
+      'Outstation travel from Hyderabad',
+    ],
+    ctaLabel: 'Enquire About Outstation Cab',
+    ctaHeading: 'Plan Your Outstation Trip with SM Travels',
+    ctaText:
+      'Share your destination, travel date, pickup location and group size. The team will discuss available vehicle options and fare details for your journey.',
+    whatsappMessage:
+      'Hello SM Travels, I need an outstation cab from Hyderabad. Please share available vehicle options and fare details.',
+    relatedLinks: [
+      { label: 'Outstation cabs from Hyderabad', href: '/outstation-cabs-hyderabad' },
+      { label: 'One-way cab services from Hyderabad', href: '/one-way-cab-services-hyderabad' },
+      { label: 'Round-trip cab services from Hyderabad', href: '/round-trip-cab-services-hyderabad' },
+      { label: 'Hyderabad to Srisailam cab service', href: '/hyderabad-to-srisailam-cab' },
+      { label: 'One way cab from Hyderabad guide', href: '/blogs/one-way-cab-from-hyderabad' },
+      { label: 'SM Travels home', href: '/' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+    ],
+    content: [
+      p(
+        'An outstation cab service in Hyderabad helps you travel beyond the city without the stress of driving or changing buses and trains. Whether the plan is a temple visit, a family function, a holiday or a work trip, a private cab lets your group travel together and keep the schedule flexible.',
+      ),
+      p(
+        'This guide explains how outstation travel from Hyderabad works. It covers one-way and round-trip options, popular destinations such as Srisailam, Tirupati, Vijayawada, Warangal, Bangalore, Goa, Araku and Munnar, vehicle choices, fare factors and the details to confirm before you book.',
+      ),
+      h2('what-is-an-outstation-cab-service', 'What Is an Outstation Cab Service in Hyderabad?'),
+      p(
+        'An outstation cab is a private vehicle booked for a journey from Hyderabad to a destination outside the city. The plan is built around your trip: pickup from your home, hotel or office, the route and the stops you want to make.',
+      ),
+      p(
+        'Outstation taxi booking can be arranged as a one-way journey or a round trip. The team discusses the route, vehicle and fare with you before confirming. See the [outstation cabs from Hyderabad](/outstation-cabs-hyderabad) page.',
+      ),
+      h2('benefits-of-booking-a-private-outstation-taxi', 'Benefits of Booking a Private Outstation Taxi'),
+      p(
+        'The main benefits of an outstation car rental in Hyderabad with a driver are practical.',
+      ),
+      ul([
+        'You travel in a vehicle arranged for your group only, not a shared ride.',
+        'Pickup is from your address in Hyderabad at a time you agree with the team.',
+        'You can pause for meals, rest and photos on the way.',
+        'Children and senior citizens can travel at a comfortable pace.',
+        'Luggage and offerings stay with you in the same vehicle.',
+        'One booking covers your route, with no change of vehicle midway.',
+      ]),
+      p(
+        'These points matter on a long distance cab service in Hyderabad, especially for temple visits or family functions. Share your needs early so the team can suggest a suitable vehicle.',
+      ),
+      h2('one-way-and-round-trip-outstation-cab-options', 'One-Way and Round-Trip Outstation Cab Options'),
+      p(
+        'Most outstation trips follow one of two plans.',
+      ),
+      h3('one-way-outstation-cab', 'One-Way Outstation Cab'),
+      p(
+        'A one-way trip covers the journey from Hyderabad to your destination and does not include a return journey. It suits travellers who return by train, bus or flight, or continue from another city. See the [one-way cab services page](/one-way-cab-services-hyderabad) and the [one way cab guide](/blogs/one-way-cab-from-hyderabad).',
+      ),
+      h3('round-trip-outstation-cab', 'Round-Trip Outstation Cab'),
+      p(
+        'A round-trip booking covers the onward journey and the return to Hyderabad. It suits families and pilgrimage groups who want the same vehicle for the whole trip. Share your return date and time. See [round-trip cab services](/round-trip-cab-services-hyderabad).',
+      ),
+      p(
+        'If your journey includes several stops across more than one day, mention them in the enquiry. The team will discuss whether a multi-day plan suits your route and schedule.',
+      ),
+      h2('popular-outstation-destinations-from-hyderabad', 'Popular Outstation Destinations from Hyderabad'),
+      p(
+        'These destinations have route pages on the SM Travels website. Local access and timings can change, so check current information before you travel.',
+      ),
+      h3('srisailam', 'Srisailam'),
+      p(
+        'Srisailam is a major pilgrimage town in the Nallamala hills, known for the Sri Bhramaramba Mallikarjuna Swamy Temple. See the [Hyderabad to Srisailam cab](/hyderabad-to-srisailam-cab) page and [Srisailam travel guide](/blogs/hyderabad-to-srisailam-cab-service).',
+      ),
+      h3('tirupati', 'Tirupati'),
+      p(
+        'Tirupati is a well-known pilgrimage destination for the Tirumala temple. See the [Hyderabad to Tirupati cab](/hyderabad-to-tirupati-cab) page.',
+      ),
+      h3('vijayawada', 'Vijayawada'),
+      p(
+        'Vijayawada sits beside the Krishna River and is known for the Kanaka Durga Temple. Check the [Hyderabad to Vijayawada cab](/hyderabad-to-vijayawada-cab) page.',
+      ),
+      h3('warangal', 'Warangal'),
+      p(
+        'Warangal is known for its Kakatiya-era heritage, forts and temples. See the [Hyderabad to Warangal cab](/hyderabad-to-warangal-cab) page.',
+      ),
+      h3('bangalore', 'Bangalore'),
+      p(
+        'Many travellers go to Bangalore for work, family visits or a city break. Visit the [Hyderabad to Bangalore cab](/hyderabad-to-bangalore-cab) page.',
+      ),
+      h3('goa', 'Goa'),
+      p(
+        'Goa is a popular holiday destination with beaches and a relaxed pace. See the [Hyderabad to Goa cab](/hyderabad-to-goa-cab) page and [Goa destination guide](/destinations/goa).',
+      ),
+      h3('araku', 'Araku'),
+      p(
+        'Araku, in the Eastern Ghats, is known for its valley views, coffee plantations and hill scenery. See the [Hyderabad to Araku cab](/hyderabad-to-araku-cab) page.',
+      ),
+      h3('munnar', 'Munnar'),
+      p(
+        'Munnar in Kerala is known for its tea-covered hills. See the [Hyderabad to Munnar cab](/hyderabad-to-munnar-cab) page and [Kerala destination guides](/destinations/kerala).',
+      ),
+      h2('outstation-cab-booking-for-families-and-pilgrimage-trips', 'Outstation Cab Booking for Families and Pilgrimage Trips'),
+      p(
+        'A Hyderabad family trip cab is often planned around children, senior citizens and luggage. For pilgrimage groups, the day may also include temple timings and queues. A private vehicle helps the group stay together and move at a comfortable pace.',
+      ),
+      p('Share these details in your enquiry:'),
+      ul([
+        'The number of adults, children and senior citizens.',
+        'Your pickup address, planned stops and drop point.',
+        'Luggage, offerings and any mobility or seating needs.',
+        'Preferred departure time and return date, if any.',
+        'Temple or event timings your group needs to keep.',
+      ]),
+      p(
+        'For Srisailam or Tirupati, read the destination guides on the [SM Travels blog](/blogs). Temple timings and entry rules are set by the authorities, so check official updates before you travel.',
+      ),
+      h2('how-to-select-a-suitable-vehicle', 'How to Select a Suitable Vehicle'),
+      p(
+        'The right vehicle depends on your group size, luggage, comfort needs and journey length. SM Travels lists several vehicle categories:',
+      ),
+      ul([
+        '[Mini](/hatchback-cab-hyderabad) for a smaller group and lighter luggage.',
+        '[Sedan](/sedan-cab-hyderabad) for a smaller group that prefers a sedan.',
+        '[SUV Ertiga](/suv-cab-hyderabad) for a family or small group that needs more space.',
+        '[Innova Crysta](/innova-cab-hyderabad) for a roomier option on longer trips.',
+        '[Tempo Traveller](/tempo-traveller-cab-hyderabad) for larger groups travelling together.',
+        '[Bus](/bus-hire-hyderabad) for group travel, functions and events.',
+      ]),
+      p(
+        'Ask the team about seating and luggage space. Vehicle availability is confirmed for your travel date before booking.',
+      ),
+      h2('factors-affecting-outstation-taxi-fares', 'Factors Affecting Outstation Taxi Fares'),
+      p(
+        'Outstation cab fares are not fixed on the website because every journey is different. The main factors that affect the fare are:',
+      ),
+      ul([
+        'The destination, route and type of roads.',
+        'One-way or round trip, and the number of days.',
+        'The vehicle category you choose.',
+        'Pickup and drop points, extra stops and route changes.',
+        'Tolls, parking, state permits and entry charges, where applicable.',
+        'The travel date and any waiting or extra running time.',
+      ]),
+      p(
+        'Ask what is included and what is extra. The team shares fare details in writing before you confirm the trip.',
+      ),
+      h2('what-to-check-before-confirming-a-cab', 'What to Check Before Confirming a Cab'),
+      p('Check these points before you confirm the trip.'),
+      ul([
+        'Confirm the trip type: one-way or round trip, with the return date and time.',
+        'Check the pickup address, drop point and planned stops.',
+        'Confirm the vehicle, seating and luggage space for your group.',
+        'Ask what the fare includes and which charges are extra.',
+        'Ask about cancellation and change terms before you pay.',
+        'Note the pickup time and how to contact the driver or team.',
+        'Get the key booking details in writing on WhatsApp.',
+      ]),
+      p(
+        'Keep a buffer for traffic, weather and festival crowds. Message the team early if your plan changes.',
+      ),
+      h2('how-to-enquire-with-sm-travels', 'How to Enquire with SM Travels'),
+      p(
+        'Send your outstation cab enquiry to SM Travels on WhatsApp or phone. Your pickup point in Hyderabad may be in Gachibowli, Hitech City, Madhapur, Kondapur, Kukatpally, Miyapur, Banjara Hills, Jubilee Hills or Secunderabad. Send the full address or a clear landmark so the plan is clear.',
+      ),
+      ol([
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number.',
+        'Share your destination, travel date and return date, if any.',
+        'Give your pickup address, drop point and any stops.',
+        'Mention passengers, children or senior citizens and luggage.',
+        'Tell the team your preferred vehicle category and trip type.',
+        'Ask for available vehicle options and fare details.',
+      ]),
+      p(
+        'An enquiry is not a confirmed booking. The team confirms vehicle availability, pickup time and fare before booking. Visit the [outstation cabs page](/outstation-cabs-hyderabad), [services page](/services), [contact page](/contact-us), [SM Travels homepage](/) and [SM Travels blog](/blogs).',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How do I book an outstation cab service in Hyderabad with SM Travels?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your destination, travel dates, pickup address, group size and trip type. The team will share available options and fare details.',
+      },
+      {
+        q: 'What is the difference between one-way and round-trip outstation booking?',
+        a: 'A one-way booking covers the journey from Hyderabad to your destination without a return trip in the same booking. A round-trip booking includes the onward journey and the return to Hyderabad.',
+      },
+      {
+        q: 'Which vehicles can I enquire about for an outstation trip?',
+        a: 'You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus. The team confirms availability and suggests a suitable option based on your group size, luggage and route.',
+      },
+      {
+        q: 'Are outstation cab fares listed on the website?',
+        a: 'No. The fare depends on the route, vehicle category, trip type, number of days and extras such as tolls or parking. The team shares clear fare details before you confirm.',
+      },
+      {
+        q: 'Can I plan a family or pilgrimage trip with multiple stops?',
+        a: 'Yes. Share the places you want to visit, travel dates, group details and any temple or event timings. The team will discuss the route and vehicle plan, subject to availability and local conditions.',
+      },
+      {
+        q: 'What details should I share for an outstation cab enquiry?',
+        a: 'Send your pickup address, destination, travel date, return plan if any, passenger count, luggage, vehicle preference and any stops. Add a contact number so the team can reach you.',
+      },
+    ],
+  },
+  {
+    id: 'one-way-cab-from-hyderabad-guide',
+    slug: 'one-way-cab-from-hyderabad',
+    title: 'One Way Cab from Hyderabad – Taxi Booking and Travel Guide',
+    category: 'Outstation Cab Services',
+    excerpt:
+      'Planning a single-direction trip? This guide explains one way cab booking from Hyderabad, how it differs from a round trip, and how to enquire with SM Travels.',
+    featuredImage: '/images/one-way-cab-from-hyderabad.webp',
+    imageAlt:
+      'Silver sedan taxi with a blank roof sign on an open highway at sunset heading away from a distant city skyline',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-24',
+    readTime: '7 min read',
+    seoTitle: 'One Way Cab from Hyderabad | One Way Taxi Booking – SM Travels',
+    seoDescription:
+      'Looking for a one way cab from Hyderabad? Explore one-way taxi booking, destination travel options, vehicle enquiries and booking tips with SM Travels.',
+    keywords: [
+      'One way cab from Hyderabad',
+      'Hyderabad one way taxi',
+      'One way cab booking Hyderabad',
+      'Hyderabad to destination taxi',
+      'One way outstation cab',
+      'Hyderabad one way car rental',
+      'Hyderabad to Srisailam one way cab',
+      'Hyderabad to Tirupati one way cab',
+      'Hyderabad to Vijayawada taxi',
+      'Hyderabad round trip cab',
+    ],
+    ctaLabel: 'Enquire About One-Way Cab',
+    ctaHeading: 'Plan Your One-Way Journey with SM Travels',
+    ctaText:
+      'Share your destination, travel date, pickup location and group size. The team will discuss available vehicle options and fare details for your journey.',
+    whatsappMessage:
+      'Hello SM Travels, I would like to enquire about a one-way cab from Hyderabad. Please share available destinations, vehicle options and fare details.',
+    relatedLinks: [
+      { label: 'One-way cab services from Hyderabad', href: '/one-way-cab-services-hyderabad' },
+      { label: 'Outstation cabs from Hyderabad', href: '/outstation-cabs-hyderabad' },
+      { label: 'Round-trip cab services from Hyderabad', href: '/round-trip-cab-services-hyderabad' },
+      { label: 'Hyderabad to Srisailam cab service', href: '/hyderabad-to-srisailam-cab' },
+      { label: 'Outstation cab service in Hyderabad guide', href: '/blogs/outstation-cab-service-in-hyderabad' },
+      { label: 'SM Travels home', href: '/' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+    ],
+    content: [
+      p(
+        'A one way cab from Hyderabad is a practical choice when your journey goes in one direction. You may be travelling to a temple town, a family function or another city, and planning to return by train, bus or flight, or continue onward from your destination.',
+      ),
+      p(
+        'This guide explains one-way taxi booking, how it differs from a round-trip cab, popular one-way destinations such as Srisailam, Tirupati, Vijayawada, Warangal, Kurnool, Bangalore and Goa, and the details to confirm before you book with SM Travels. Use it as a practical checklist before you send your enquiry.',
+      ),
+      h2('what-is-a-one-way-taxi-booking', 'What Is a One-Way Taxi Booking from Hyderabad?'),
+      p(
+        'A one-way cab booking covers a single journey from Hyderabad to a destination you choose. The vehicle is arranged for that trip, and no return journey is included in the same booking. This suits travellers who do not need a cab for the way back.',
+      ),
+      p(
+        'The booking can start from your home, hotel or office in Hyderabad and end at your drop point in the destination city. Ask what the fare includes, such as tolls, parking or permits.',
+      ),
+      h2('how-one-way-cab-bookings-work', 'How One-Way Cab Bookings Work'),
+      p(
+        'A one-way outstation cab booking starts with an enquiry. Share your destination, travel date, pickup address, passenger count and luggage. The team discusses the route, suitable vehicles and fare details with you before confirming the trip.',
+      ),
+      p(
+        'On the travel day, the cab reaches your pickup point at the agreed time. You travel in the same vehicle until your drop point. If you want a stop for a meal or rest, mention it in the enquiry.',
+      ),
+      p(
+        'Keep your booking details in writing. If your pickup time or destination changes, message the team as early as you can. Visit the [one-way cab services](/one-way-cab-services-hyderabad) page for the full service overview.',
+      ),
+      h2('one-way-cab-versus-round-trip-cab', 'One-Way Cab versus Round-Trip Cab'),
+      p('Both options can work well. The right choice depends on how you plan to return.'),
+      h3('one-way-cab', 'One-Way Cab'),
+      p(
+        'A one-way cab covers only the journey from Hyderabad to your destination. It is also called a one way outstation cab or Hyderabad one way car rental. It suits people who return by another mode of travel or continue from another city.',
+      ),
+      h3('round-trip-cab', 'Round-Trip Cab'),
+      p(
+        'A [round-trip cab](/round-trip-cab-services-hyderabad) covers the onward journey and the return to Hyderabad. Families and pilgrimage groups often choose it when the same group travels back together. Share your return date and time.',
+      ),
+      p(
+        'Share your full plan so the team can explain the correct booking type and fare details.',
+      ),
+      h2('popular-one-way-destinations-from-hyderabad', 'Popular One-Way Destinations from Hyderabad'),
+      p(
+        'These destinations have route pages on the SM Travels website and can be planned as a one-way trip from Hyderabad. Local access, temple timings and road conditions can change, so check current information before travel.',
+      ),
+      h3('srisailam', 'Srisailam'),
+      p(
+        'Srisailam, home to the Sri Bhramaramba Mallikarjuna Swamy Temple in the Nallamala hills, is a popular pilgrimage destination. See the [Hyderabad to Srisailam one way cab](/hyderabad-to-srisailam-cab) page.',
+      ),
+      h3('tirupati', 'Tirupati'),
+      p(
+        'Tirupati is a well-known pilgrimage centre for the Tirumala temple. Visit the [Hyderabad to Tirupati cab](/hyderabad-to-tirupati-cab) page.',
+      ),
+      h3('vijayawada', 'Vijayawada'),
+      p(
+        'Vijayawada lies beside the Krishna River and is known for the Kanaka Durga Temple and Prakasam Barrage. Check the [Hyderabad to Vijayawada taxi](/hyderabad-to-vijayawada-cab) page.',
+      ),
+      h3('warangal', 'Warangal'),
+      p(
+        'Warangal is known for its Kakatiya heritage, forts and temples. A one-way cab can take your group directly to the city. See the [Hyderabad to Warangal cab](/hyderabad-to-warangal-cab) page.',
+      ),
+      h3('kurnool', 'Kurnool'),
+      p(
+        'Kurnool is a common stop for travellers heading toward destinations in Andhra Pradesh and beyond. See the [Hyderabad to Kurnool cab](/hyderabad-to-kurnool-cab) page.',
+      ),
+      h3('bangalore', 'Bangalore'),
+      p(
+        'Many travellers from Hyderabad go to Bangalore for work, family visits or a short break. A one-way cab suits a single-direction trip. Visit the [Hyderabad to Bangalore cab](/hyderabad-to-bangalore-cab) page.',
+      ),
+      h3('goa', 'Goa'),
+      p(
+        'Goa is a popular holiday destination, and a one-way cab can fit a plan where you return by train, flight or bus. See the [Hyderabad to Goa cab](/hyderabad-to-goa-cab) page and [Goa destination guide](/destinations/goa).',
+      ),
+      h2('benefits-of-one-way-taxi-travel', 'Benefits of One-Way Taxi Travel'),
+      p('A one-way booking keeps the travel plan simple. The main benefits are:'),
+      ul([
+        'Your booking matches a single-direction journey, without a return trip you do not need.',
+        'You travel directly to your destination without changing vehicles midway.',
+        'You can choose a pickup time that suits your plan.',
+        'The vehicle is for your group, with space for luggage and family needs.',
+        'You can ask for short breaks for meals and rest on the way.',
+        'One point of contact handles your trip from pickup to drop.',
+      ]),
+      p(
+        'A Hyderabad to destination taxi booking can suit a family, a group of friends or pilgrims who want a clear, single-direction plan. Share your destination and travel date so the team can guide you.',
+      ),
+      h2('factors-affecting-one-way-taxi-fares', 'Factors Affecting One-Way Taxi Fares'),
+      p(
+        'One-way taxi fares are not listed as fixed prices on the website. The factors that affect the fare include:',
+      ),
+      ul([
+        'The destination and route, and the type of roads along the way.',
+        'The vehicle category and the number of passengers and bags.',
+        'Exact pickup and drop addresses, and any extra stops.',
+        'Tolls, parking, permits and state entry charges, where applicable.',
+        'The travel date and timing you prefer.',
+        'Any extra running or waiting that is added to the plan.',
+      ]),
+      p(
+        'Ask what is included and what is payable separately. See the fare details in writing before you confirm the booking.',
+      ),
+      h2('how-to-choose-the-right-vehicle', 'How to Choose the Right Vehicle'),
+      p(
+        'Choose a vehicle based on your group size, luggage and comfort. The vehicle categories on the SM Travels website are a good starting point:',
+      ),
+      ul([
+        '[Mini](/hatchback-cab-hyderabad) for a small group with light luggage.',
+        '[Sedan](/sedan-cab-hyderabad) for a smaller group that prefers a sedan.',
+        '[SUV Ertiga](/suv-cab-hyderabad) for a family that needs more room.',
+        '[Innova Crysta](/innova-cab-hyderabad) for a roomier option on a longer drive.',
+        '[Tempo Traveller](/tempo-traveller-cab-hyderabad) for a larger group travelling together.',
+        '[Bus](/bus-hire-hyderabad) for group travel and events.',
+      ]),
+      p(
+        'Tell the team how many people are travelling and how much luggage you have. The team will confirm a suitable vehicle and availability for your date.',
+      ),
+      h2('important-things-to-confirm-before-booking', 'Important Things to Confirm Before Booking'),
+      p('Check these points before you confirm the trip.'),
+      ul([
+        'Confirm that the booking is one-way and does not include a return journey.',
+        'Check the pickup address, destination and exact drop point.',
+        'Ask what the fare includes and which charges are extra.',
+        'Confirm the vehicle category and luggage space for your group.',
+        'Get the fare, pickup time and booking details in writing on WhatsApp.',
+        'Ask about cancellation and change terms.',
+        'Keep the driver or team contact handy for travel day.',
+      ]),
+      p(
+        'An enquiry is not a confirmed booking until the team confirms the vehicle, pickup details and fare with you.',
+      ),
+      h2('how-to-enquire-with-sm-travels', 'How to Enquire with SM Travels'),
+      p(
+        'Send your one-way cab enquiry on WhatsApp or by phone. Your pickup point in Hyderabad may be in Gachibowli, Hitech City, Madhapur, Kondapur, Kukatpally, Miyapur, Banjara Hills, Jubilee Hills or Secunderabad. Share the full address or a clear landmark.',
+      ),
+      ol([
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number.',
+        'Share your destination, travel date and preferred pickup time.',
+        'Give your pickup address and drop point.',
+        'Mention the number of passengers, children or senior citizens, and your luggage.',
+        'Tell the team your vehicle preference and any stops on the way.',
+        'Ask for available destinations, vehicle options and fare details.',
+      ]),
+      p(
+        'Read our guide to [outstation cab services in Hyderabad](/blogs/outstation-cab-service-in-hyderabad). Visit the [outstation cabs page](/outstation-cabs-hyderabad), [services page](/services), [contact page](/contact-us), [SM Travels homepage](/) and [SM Travels blog](/blogs).',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How can I book a one-way cab from Hyderabad with SM Travels?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your destination, travel date, pickup address, passenger count, luggage and vehicle preference. The team will share vehicle options and fare details.',
+      },
+      {
+        q: 'What is a one-way cab booking?',
+        a: 'A one-way cab booking covers a single journey from Hyderabad to your destination. It does not include a return trip in the same booking. It suits travellers who return by train, bus or flight, or who continue onward from another city.',
+      },
+      {
+        q: 'How is a one-way cab different from a round-trip cab?',
+        a: 'A one-way cab covers only the journey from Hyderabad to your destination. A round-trip cab covers the onward journey and the return to Hyderabad. Share your plan so the team can confirm the correct option and fare details.',
+      },
+      {
+        q: 'Can I choose a vehicle for my one-way trip?',
+        a: 'Yes. You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or Bus, subject to availability. Share your group size and luggage so the team can suggest a suitable option.',
+      },
+      {
+        q: 'Are one-way taxi fares fixed on the website?',
+        a: 'No. The fare depends on the destination, route, vehicle category, pickup and drop points and extras. The team shares clear fare details before you confirm.',
+      },
+      {
+        q: 'Which destinations can I enquire about for a one-way cab?',
+        a: 'You can enquire about destinations such as Srisailam, Tirupati, Vijayawada, Warangal, Kurnool, Bangalore and Goa. Send your destination, travel date and group details so the team can discuss the route and options.',
+      },
+    ],
+  },
 ]
 
 export const blogPostBySlug = Object.fromEntries(blogPosts.map((post) => [post.slug, post]))
