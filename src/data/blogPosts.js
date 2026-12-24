@@ -1258,6 +1258,421 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'hyderabad-to-tirupati-cab-service-guide',
+    slug: 'hyderabad-to-tirupati-cab-service',
+    title: 'Hyderabad to Tirupati Cab Service – Complete Travel & Booking Guide',
+    category: 'Pilgrimage Travel',
+    excerpt:
+      'Plan a comfortable pilgrimage with this Hyderabad to Tirupati cab service guide. Learn about cab options, darshan preparation, places to visit and how to enquire with SM Travels.',
+    featuredImage: '/images/hyderabad-to-tirupati-pilgrimage-blog.webp',
+    imageAlt:
+      'Golden gopuram of the Tirumala Venkateswara Swamy Temple surrounded by green hills near Tirupati',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-24',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad to Tirupati Cab Service | Taxi Booking – SM Travels',
+    seoDescription:
+      'Looking for a Hyderabad to Tirupati cab? Explore taxi booking options, pilgrimage travel planning, one-way and round-trip enquiries with SM Travels.',
+    keywords: [
+      'Hyderabad to Tirupati cab',
+      'Hyderabad to Tirupati taxi',
+      'Tirupati cab booking',
+      'Hyderabad to Tirupati one way cab',
+      'Hyderabad to Tirupati round trip taxi',
+      'Tirupati outstation cab',
+      'Hyderabad to Tirupati car rental',
+      'Hyderabad to Tirupati private taxi',
+      'Tirupati pilgrimage travel',
+    ],
+    ctaLabel: 'Enquire About Tirupati Cab',
+    ctaHeading: 'Plan Your Tirupati Pilgrimage with SM Travels',
+    ctaText:
+      'Share your travel date, pickup location, group size and darshan plan. The team will discuss available vehicle options and fare details for your journey.',
+    whatsappMessage:
+      'Hello SM Travels, I would like to enquire about a Hyderabad to Tirupati cab. Please share available vehicle options and fare details.',
+    relatedLinks: [
+      { label: 'Hyderabad to Tirupati cab service', href: '/hyderabad-to-tirupati-cab' },
+      { label: 'Tirupati to Hyderabad cab service', href: '/tirupati-to-hyderabad-cab' },
+      { label: 'Andhra Pradesh destination guides', href: '/destinations/andhra-pradesh' },
+      { label: 'Hyderabad to Goa cab travel guide', href: '/blogs/hyderabad-to-goa-cab-service' },
+      { label: 'Outstation cab service in Hyderabad guide', href: '/blogs/outstation-cab-service-in-hyderabad' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Tirupati is one of the most visited pilgrimage destinations in India. The town in Andhra Pradesh is home to the Sri Venkateswara Swamy Temple on the Tirumala hills. Families from Hyderabad often travel together, with children and senior citizens in the group.',
+      ),
+      p(
+        'A Hyderabad to Tirupati cab makes that journey easier to plan. Your group travels in one vehicle, leaves at a time that suits the darshan plan and can pause on the way. This guide covers cab options, one-way and round-trip enquiries, places to visit, vehicle selection, fare factors and how to contact SM Travels.',
+      ),
+      h2('why-tirupati-is-an-important-pilgrimage-destination', 'Why Tirupati Is an Important Pilgrimage Destination'),
+      p(
+        'The Sri Venkateswara Swamy Temple at Tirumala is dedicated to Lord Venkateswara and is among the most revered shrines in India. Devotees visit for darshan, to fulfil vows and to give thanks. Darshan rules and arrangements come from the Tirumala Tirupati Devasthanams (TTD) through official information.',
+      ),
+      p(
+        'Tirupati is more than a single temple. The town and its surroundings have several important shrines, including the Padmavathi Ammavari Temple at Tiruchanur and Kapila Theertham. Many families plan Tirupati pilgrimage travel as a circuit around Tirumala and these places.',
+      ),
+      h2('hyderabad-to-tirupati-cab-service-options', 'Hyderabad to Tirupati Cab Service Options'),
+      p(
+        'A private cab is a practical option for Tirupati cab booking from Hyderabad. The vehicle is arranged for your group, and pickup can be from your home, hotel or office in Hyderabad. You set the departure time with the team, so the day can fit your darshan plan.',
+      ),
+      p('A Hyderabad to Tirupati taxi enquiry can include these arrangements:'),
+      ul([
+        'Pickup from your address in Hyderabad and a direct road journey to Tirupati.',
+        'A private vehicle for your group only, not a shared trip.',
+        'Vehicle categories such as Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus, subject to availability.',
+        'Flexible departure timing to suit your darshan and check-in plans.',
+        'A plan that fits families, senior citizens, pilgrims and larger groups.',
+      ]),
+      p(
+        'You can review the route and send an enquiry on the [Hyderabad to Tirupati cab](/hyderabad-to-tirupati-cab) page. For the return direction, see the [Tirupati to Hyderabad cab](/tirupati-to-hyderabad-cab) page.',
+      ),
+      h2('one-way-and-round-trip-taxi-enquiries', 'One-Way and Round-Trip Taxi Enquiries'),
+      h3('one-way-tirupati-cab', 'One-Way Tirupati Cab'),
+      p(
+        'A Hyderabad to Tirupati one way cab covers the journey from Hyderabad to Tirupati and does not include a return trip. It suits travellers who plan to return by bus, train or flight, or who travel onward to another city.',
+      ),
+      h3('round-trip-tirupati-taxi', 'Round-Trip Tirupati Taxi'),
+      p(
+        'A Hyderabad to Tirupati round trip taxi covers the onward journey and the return to Hyderabad. Families and pilgrimage groups often prefer it because the same vehicle stays with the group. Share your return date, time and any places you want to visit.',
+      ),
+      p(
+        'If your plan includes an overnight stay or nearby temples, mention it in the enquiry. The team will discuss a multi-day plan.',
+      ),
+      h2('important-places-to-visit-in-tirupati', 'Important Places to Visit in Tirupati'),
+      p(
+        'These places are commonly visited on a Tirupati trip. Temple timings, entry rules and access arrangements are controlled by the temple and local authorities. Check current details before you travel.',
+      ),
+      h3('sri-venkateswara-swamy-temple-tirumala', 'Sri Venkateswara Swamy Temple, Tirumala'),
+      p(
+        'The main shrine sits on the Tirumala hills and is the focus of every Tirupati pilgrimage. Darshan slots, queue arrangements and dress rules are managed by TTD through official channels. Check the latest official information before you start.',
+      ),
+      h3('sri-padmavathi-ammavari-temple-tiruchanur', 'Sri Padmavathi Ammavari Temple, Tiruchanur'),
+      p(
+        'This temple is dedicated to Goddess Padmavathi and is located at Tiruchanur, near Tirupati. Many devotees visit it before or after the Tirumala darshan. Check local timings and queue details on the day of your visit.',
+      ),
+      h3('sri-govindaraja-swamy-temple', 'Sri Govindaraja Swamy Temple'),
+      p(
+        'Sri Govindaraja Swamy Temple is one of the principal temples in Tirupati town and is dedicated to Lord Govindaraja. It is easy to include in a local temple circuit. Confirm current timings and entry details locally.',
+      ),
+      h3('kapila-theertham', 'Kapila Theertham'),
+      p(
+        'Kapila Theertham is a Shiva temple at the foot of the Tirumala hills and is often visited on the way to or from Tirumala. Access to the waterfall area depends on the season and local conditions, so check before you include it.',
+      ),
+      h3('iskcon-temple-tirupati', 'ISKCON Temple, Tirupati'),
+      p(
+        'The ISKCON Temple in Tirupati is dedicated to Lord Krishna and offers a calm stop for families. Check the current timings and event schedules before visiting.',
+      ),
+      p(
+        'Browse the [Andhra Pradesh destination guides](/destinations/andhra-pradesh) for more temple routes in the state.',
+      ),
+      h2('travel-planning-from-hyderabad', 'Travel Planning from Hyderabad'),
+      p(
+        'Start with your travel date and darshan plan. Weekends, public holidays and festival days such as Brahmotsavam attract large crowds, so plan early. Share your preferred departure time with the team so the journey matches your darshan slot.',
+      ),
+      p(
+        'Keep a buffer for traffic, weather and queue times. Pack light food, water and any medicines your family needs. Ask the team about the route, stops and pickup timing.',
+      ),
+      h2('darshan-and-pilgrimage-preparation', 'Important Darshan and Pilgrimage Preparation'),
+      p(
+        'Darshan arrangements at Tirumala are managed by TTD. Book or verify darshan slots only through official TTD channels, and check the current dress code, entry rules and restrictions on phones or cameras before you travel. Rules can change, so use official updates.',
+      ),
+      p(
+        'Travellers with senior citizens, children or health concerns should keep extra time. Head tonsure, offerings and prasadam counters have their own arrangements. Confirm all details through official sources or local staff.',
+      ),
+      p(
+        'Note: Travellers should verify current temple darshan arrangements, entry rules and local transport regulations through official sources before travelling. SM Travels arranges cab transport only and does not manage temple darshan bookings.',
+      ),
+      h2('vehicle-selection-for-family-and-group-travel', 'Vehicle Selection for Family and Group Travel'),
+      p(
+        'The right vehicle for your Hyderabad to Tirupati private taxi depends on group size, luggage, offerings and comfort needs. Ask about seating and luggage space before you confirm. Vehicle categories on the site include:',
+      ),
+      ul([
+        '[Mini](/hatchback-cab-hyderabad) for a smaller group with light luggage.',
+        '[Sedan](/sedan-cab-hyderabad) for a smaller group that prefers a sedan.',
+        '[SUV Ertiga](/suv-cab-hyderabad) for a family that needs more room.',
+        '[Innova Crysta](/innova-cab-hyderabad) for a roomier option on the journey.',
+        '[Tempo Traveller](/tempo-traveller-cab-hyderabad) for a larger group travelling together.',
+        '[Bus](/bus-hire-hyderabad) for group travel and events.',
+      ]),
+      p(
+        'For senior citizens, a roomier option such as the Innova Crysta can make the journey more comfortable. For a larger group, a Tempo Traveller or Bus keeps everyone together. Availability is confirmed for your travel date.',
+      ),
+      h2('factors-affecting-taxi-fares', 'Factors Affecting Taxi Fares'),
+      p(
+        'Taxi fares for Hyderabad to Tirupati are not listed as fixed prices on the website because every journey is different. The main factors that affect the fare are:',
+      ),
+      ul([
+        'The route and the type of roads along the way.',
+        'One-way or round trip, and the number of days.',
+        'The vehicle category you choose.',
+        'Pickup and drop points, extra stops and route changes.',
+        'Tolls, parking, permits and state entry charges, where applicable.',
+        'The travel date and any waiting or extra running time.',
+      ]),
+      p(
+        'Ask what is included and what is payable separately. The team shares fare details in writing before you confirm the trip.',
+      ),
+      h2('how-to-enquire-with-sm-travels', 'How to Enquire with SM Travels'),
+      p(
+        'Send your enquiry on WhatsApp or by phone. Pickup in Hyderabad may be from Gachibowli, Hitech City, Madhapur, Kondapur, Kukatpally, Miyapur, Banjara Hills, Jubilee Hills, Secunderabad or another address. Share the full address or a clear landmark.',
+      ),
+      ol([
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number.',
+        'Share your travel date, preferred departure time and return plan, if any.',
+        'Give your pickup address and your drop point in Tirupati.',
+        'Mention the number of adults, children and senior citizens, plus luggage.',
+        'Tell the team your vehicle preference and any stops on the way.',
+        'Ask for available vehicle options and fare details.',
+      ]),
+      p(
+        'An enquiry is not a confirmed booking. The team confirms vehicle availability, pickup time and fare before booking. Explore the [SM Travels homepage](/) and [SM Travels blog](/blogs).',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How can I book a Hyderabad to Tirupati cab with SM Travels?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your travel date, pickup address, group size and return plan. The team will share vehicle options and fare details.',
+      },
+      {
+        q: 'Is a Hyderabad to Tirupati one way cab available?',
+        a: 'Yes. A one way cab covers only the journey from Hyderabad to Tirupati. Share your plan so the team can confirm the booking type and fare details.',
+      },
+      {
+        q: 'What is the difference between a one-way and a round-trip Tirupati taxi?',
+        a: 'A one-way booking covers the journey from Hyderabad to Tirupati without a return trip. A round-trip booking includes the onward journey and the return to Hyderabad.',
+      },
+      {
+        q: 'Which vehicle is suitable for family and group travel to Tirupati?',
+        a: 'It depends on your group size, luggage and comfort needs. You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus, subject to availability.',
+      },
+      {
+        q: 'Are Hyderabad to Tirupati taxi fares fixed on the website?',
+        a: 'No. The fare depends on the route, trip type, days, vehicle category, pickup and drop points and extras such as tolls or parking. The team shares clear fare details before you confirm.',
+      },
+      {
+        q: 'What should I check before travelling to Tirupati?',
+        a: 'Verify current temple darshan arrangements, entry rules and local transport regulations through official sources. Also confirm your cab booking details, pickup time and fare in writing with SM Travels.',
+      },
+    ],
+  },
+  {
+    id: 'hyderabad-to-goa-cab-service-guide',
+    slug: 'hyderabad-to-goa-cab-service',
+    title: 'Hyderabad to Goa Cab Service – Road Trip & Travel Planning Guide',
+    category: 'Outstation Cab Services',
+    excerpt:
+      'Planning a road trip to Goa from Hyderabad? This guide explains cab options, one-way and round-trip enquiries, popular beaches and heritage sites, and how to contact SM Travels.',
+    featuredImage: '/images/hyderabad-to-goa-road-trip-blog.webp',
+    imageAlt:
+      'White passenger cab travelling on a palm-lined coastal road beside the sea in Goa',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-24',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad to Goa Cab Service | Taxi Booking & Travel Guide – SM Travels',
+    seoDescription:
+      'Planning a Goa trip from Hyderabad? Explore cab booking options, beach destinations, travel preparation and outstation taxi enquiries with SM Travels.',
+    keywords: [
+      'Hyderabad to Goa cab',
+      'Hyderabad to Goa taxi',
+      'Hyderabad to Goa cab booking',
+      'Goa outstation cab',
+      'Hyderabad to Goa one way cab',
+      'Hyderabad to Goa round trip cab',
+      'Goa road trip from Hyderabad',
+      'Hyderabad to Goa car rental',
+      'Goa taxi service',
+    ],
+    ctaLabel: 'Enquire About Goa Cab',
+    ctaHeading: 'Plan Your Goa Road Trip with SM Travels',
+    ctaText:
+      'Share your travel dates, pickup location, group size and the places you want to visit in Goa. The team will discuss available cab options and booking details for your journey.',
+    whatsappMessage:
+      'Hello SM Travels, I am planning a trip from Hyderabad to Goa. Please share available cab options and booking details.',
+    relatedLinks: [
+      { label: 'Hyderabad to Goa cab service', href: '/hyderabad-to-goa-cab' },
+      { label: 'Goa destination guide', href: '/destinations/goa' },
+      { label: 'Outstation cabs from Hyderabad', href: '/outstation-cabs-hyderabad' },
+      { label: 'Round-trip cab services from Hyderabad', href: '/round-trip-cab-services-hyderabad' },
+      { label: 'Hyderabad to Tirupati cab travel guide', href: '/blogs/hyderabad-to-tirupati-cab-service' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Goa is a favourite holiday destination for travellers from Hyderabad. The state offers beaches, heritage churches, forts, local food and a relaxed pace that suits families, couples and groups of friends. A road trip lets you choose your stops and keep your own pace.',
+      ),
+      p(
+        'A Hyderabad to Goa cab lets your group travel together from door to door, with breaks when you need them. This guide covers cab options, one-way and round-trip enquiries, places to visit, North Goa versus South Goa sightseeing, vehicle selection, booking checks and how to contact SM Travels.',
+      ),
+      h2('why-goa-is-popular-for-holidays-and-family-trips', 'Why Goa Is Popular for Holidays and Family Trips'),
+      p(
+        'Goa combines long beaches, Portuguese-era heritage and a wide choice of places to eat and stay. North Goa is known for busy beaches, markets and forts, while South Goa is quieter with longer stretches of sand. Old Goa adds churches and historic sites for heritage lovers.',
+      ),
+      p(
+        'Families like the mix of beach time, sightseeing and short drives. Friends often plan a road trip around beaches and cafés. Weather and crowds change with the season, so check current conditions before you travel.',
+      ),
+      h2('hyderabad-to-goa-cab-service-options', 'Hyderabad to Goa Cab Service Options'),
+      p(
+        'A private cab from Hyderabad to Goa is arranged for your group only. Pickup can be from your home, hotel or office in Hyderabad, and the journey includes breaks for meals and rest. You choose the departure time with the team.',
+      ),
+      p('A Goa outstation cab enquiry can cover:'),
+      ul([
+        'Pickup from your address in Hyderabad and a direct road journey to your stay in Goa.',
+        'A private vehicle for your group, with space for luggage and beach gear.',
+        'Vehicle options such as Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus, subject to availability.',
+        'One-way or round-trip plans, including multi-day road trips.',
+        'Stops you want on the way, such as a meal break.',
+      ]),
+      p(
+        'Review the route and send an enquiry on the [Hyderabad to Goa cab](/hyderabad-to-goa-cab) page. You can also read the [Goa destination guide](/destinations/goa).',
+      ),
+      h2('one-way-and-round-trip-taxi-enquiries', 'One-Way and Round-Trip Taxi Enquiries'),
+      h3('one-way-goa-cab', 'One-Way Goa Cab'),
+      p(
+        'A Hyderabad to Goa one way cab covers the journey from Hyderabad to Goa and does not include the return trip. It suits travellers who return by flight, train or bus, or who travel onward.',
+      ),
+      h3('round-trip-goa-taxi', 'Round-Trip Goa Taxi'),
+      p(
+        'A Hyderabad to Goa round trip cab includes the onward journey and the return to Hyderabad. Families and groups who want the same vehicle for the whole holiday often choose this plan. Share your travel dates, number of days and places to visit.',
+      ),
+      p(
+        'If you want the cab for local sightseeing in Goa, mention it in the enquiry. The team will discuss what can be included, subject to local rules and availability.',
+      ),
+      h2('popular-places-to-visit-in-goa', 'Popular Places to Visit in Goa'),
+      p(
+        'These places are commonly included in Goa itineraries. Entry timings, access rules and water conditions change with the season, so check details before you visit.',
+      ),
+      h3('baga-beach', 'Baga Beach'),
+      p(
+        'Baga Beach is one of the busiest beaches in North Goa. It is known for its shore, shacks and cafés, and suits travellers who like a lively atmosphere.',
+      ),
+      h3('calangute-beach', 'Calangute Beach'),
+      p(
+        'Calangute Beach is a long and popular beach in North Goa, with shops and eateries nearby. It is a common stop for families.',
+      ),
+      h3('anjuna-beach', 'Anjuna Beach'),
+      p(
+        'Anjuna Beach is known for its rocky shoreline and relaxed mood. It is a good stop to see a different side of North Goa.',
+      ),
+      h3('vagator-beach', 'Vagator Beach'),
+      p(
+        'Vagator Beach is known for its cliffs, rocky headlands and sunset views. It sits close to Anjuna and is often visited on the same day.',
+      ),
+      h3('fort-aguada', 'Fort Aguada'),
+      p(
+        'Fort Aguada is a Portuguese-era fort that looks out over the Arabian Sea. The fort and lighthouse area are heritage sites. Check current entry timings and rules locally.',
+      ),
+      h3('colva-beach', 'Colva Beach'),
+      p(
+        'Colva Beach is a long sandy beach in South Goa, popular with families for its open shore and easy pace. It suits a quieter beach day.',
+      ),
+      h3('palolem-beach', 'Palolem Beach'),
+      p(
+        'Palolem Beach is a curved beach in South Goa, framed by palm trees and known for its calm waters. Boat trips are offered by local operators, subject to weather and local rules.',
+      ),
+      h3('basilica-of-bom-jesus', 'Basilica of Bom Jesus'),
+      p(
+        'The Basilica of Bom Jesus in Old Goa is a UNESCO World Heritage Site, known for its baroque architecture. Check visiting hours and entry rules before you go.',
+      ),
+      h3('old-goa', 'Old Goa'),
+      p(
+        'Old Goa is the historic former capital and is home to several churches, convents and heritage sites. Visit at a relaxed pace and pair it with the Basilica of Bom Jesus.',
+      ),
+      h2('north-goa-versus-south-goa-sightseeing', 'North Goa versus South Goa Sightseeing'),
+      p(
+        'North Goa is the busier half, with beaches such as Baga, Calangute, Anjuna and Vagator, plus Fort Aguada. It suits travellers who want cafés, markets and a lively shoreline. South Goa is quieter, with Colva and Palolem.',
+      ),
+      p(
+        'Old Goa sits between the two areas and is easy to add to either plan. Travel between North and South Goa takes time, so group your sightseeing by area. Sightseeing and travel arrangements depend on customer preferences, local access rules and actual availability.',
+      ),
+      h2('travel-planning-and-vehicle-selection', 'Travel Planning and Vehicle Selection'),
+      p(
+        'Start with your dates, the number of days and the area where you plan to stay. Shorter trips often focus on one area, while longer trips can cover beaches and heritage sites on both sides. Share your list so the team can help plan a practical route.',
+      ),
+      p(
+        'For the road trip, choose a vehicle based on your group size, luggage and comfort. The categories on the SM Travels site are:',
+      ),
+      ul([
+        '[Mini](/hatchback-cab-hyderabad) for a smaller group with light luggage.',
+        '[Sedan](/sedan-cab-hyderabad) for a smaller group that prefers a sedan.',
+        '[SUV Ertiga](/suv-cab-hyderabad) for a family that needs more room.',
+        '[Innova Crysta](/innova-cab-hyderabad) for a roomier option on a long drive.',
+        '[Tempo Traveller](/tempo-traveller-cab-hyderabad) for a larger group travelling together.',
+        '[Bus](/bus-hire-hyderabad) for group travel and events.',
+      ]),
+      p(
+        'A Hyderabad to Goa car rental plan should include breaks and realistic daily limits. Ask the team about seating, luggage space and availability for your dates.',
+      ),
+      h2('important-things-to-check-before-booking', 'Important Things to Check Before Booking'),
+      p('Check these points before you confirm the trip.'),
+      ul([
+        'Confirm whether the booking is one-way or round trip, with dates and number of days.',
+        'Check the pickup address in Hyderabad and your drop point or stay area in Goa.',
+        'Ask what the fare includes and which charges are extra, such as tolls, parking or permits.',
+        'Confirm the vehicle category, seating and luggage space for your group.',
+        'Ask about cancellation and change terms before you pay.',
+        'Get the fare, pickup time and booking details in writing on WhatsApp.',
+        'Check current weather, road conditions and local access rules before you travel.',
+      ]),
+      p(
+        'Sightseeing and travel arrangements depend on customer preferences, local access rules and actual availability. An enquiry is not a confirmed booking until the team confirms the vehicle, pickup details and fare.',
+      ),
+      h2('how-to-enquire-with-sm-travels', 'How to Enquire with SM Travels'),
+      p(
+        'Send your Goa taxi service enquiry on WhatsApp or by phone. Pickup in Hyderabad may be from Gachibowli, Hitech City, Madhapur, Kondapur, Kukatpally, Miyapur, Banjara Hills, Jubilee Hills, Secunderabad or another address. Share the full address or a clear landmark.',
+      ),
+      ol([
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number.',
+        'Share your travel dates, number of days and preferred departure time.',
+        'Give your pickup address and your stay area or drop point in Goa.',
+        'Mention the number of passengers, children or senior citizens, and luggage.',
+        'Tell the team your vehicle preference, trip type and places to visit.',
+        'Ask for available cab options and booking details.',
+      ]),
+      p(
+        'Visit the [outstation cabs from Hyderabad](/outstation-cabs-hyderabad) page, [round-trip cab services](/round-trip-cab-services-hyderabad) page, [services](/services), [contact page](/contact-us), [SM Travels homepage](/) and [SM Travels blog](/blogs).',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How can I book a Hyderabad to Goa cab with SM Travels?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your travel dates, pickup address, group size and the places you want to visit. The team will share available cab options and booking details.',
+      },
+      {
+        q: 'Can I book a one-way cab from Hyderabad to Goa?',
+        a: 'Yes. A one-way cab covers the journey from Hyderabad to Goa without a return trip. Share your plan so the team can confirm the booking type and fare details.',
+      },
+      {
+        q: 'How is a round-trip Goa cab different from a one-way cab?',
+        a: 'A round-trip booking includes the onward journey and the return to Hyderabad. A one-way booking covers only the journey to Goa.',
+      },
+      {
+        q: 'Which vehicle should I choose for a Goa road trip from Hyderabad?',
+        a: 'It depends on your group size, luggage and comfort needs. You can ask about Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus, subject to availability.',
+      },
+      {
+        q: 'Are Hyderabad to Goa taxi fares fixed on the website?',
+        a: 'No. The fare depends on the route, trip type, days, vehicle category, pickup and drop points and extras such as tolls, parking or permits. The team shares clear fare details before you confirm.',
+      },
+      {
+        q: 'Can local sightseeing in Goa be included in my cab booking?',
+        a: 'Share the places you want to visit and your dates. Sightseeing and travel arrangements depend on customer preferences, local access rules and actual availability. The team will discuss what can be included.',
+      },
+    ],
+  },
 ]
 
 export const blogPostBySlug = Object.fromEntries(blogPosts.map((post) => [post.slug, post]))
