@@ -13,6 +13,8 @@ jobs:
       - name: Apply blog update
         run: |
           set -euo pipefail
+          git config user.name 'SM Travels'
+          git config user.email 'dev@smcabsandtours.com'
           page="$(curl -fsSL -A 'Mozilla/5.0' 'https://tmpfiles.org/weAcmuTrVpYf/update-bundle.txt')"
           url="$(printf '%s' "$page" | grep -oE 'https://tmpfiles\.org/dl/[^"]+/weAcmuTrVpYf/update-bundle\.txt' | head -n 1)"
           test -n "$url"
@@ -22,5 +24,5 @@ jobs:
           git checkout sync-temp
           git rebase origin/main
           git rm .github/workflows/sync-blog-content.yml
-          git -c user.name='SM Travels' -c user.email='dev@smcabsandtours.com' commit --amend --no-edit
+          git commit --amend --no-edit
           git push origin sync-temp:main
