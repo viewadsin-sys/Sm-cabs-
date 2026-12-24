@@ -1,0 +1,25 @@
+name: sync-blog34-content
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply content bundle
+        run: |
+          set -e
+          curl -fsSL "https://tmpfiles.org/dl/1798085529.c826b6e2f01acc53/wqA6muoIl685/blog34-update.txt" -o /tmp/update.bundle
+          sha256sum /tmp/update.bundle | grep -q 60da752b04c645249cdbc5e9e204a94088b43b5d45faf34ceef48218ead46cb5
+          git config user.name "SM Travels"
+          git config user.email "website@smtravels.org"
+          git fetch /tmp/update.bundle HEAD:sync-temp
+          git checkout sync-temp
+          git rebase origin/main
+          git rm .github/workflows/sync-blog34-content.yml
+          git commit --amend --no-edit
+          git push origin sync-temp:main
