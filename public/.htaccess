@@ -1,2 +1,20 @@
 # Serve the site's own 404 page for unknown URLs, with a 404 status.
 ErrorDocument 404 /404.html
+
+# Use one URL form per page, without a trailing slash, to match the canonical
+# tags, the internal links and the sitemap. Hostinger runs on LiteSpeed, which
+# applies these rewrite rules before its own folder-slash redirect.
+# DirectorySlash and AllowNoSlash are for Apache servers that read this file.
+DirectorySlash Off
+RewriteEngine On
+RewriteOptions AllowNoSlash
+
+# Send /page/ to /page with one 301 redirect, only for folders that hold a page.
+RewriteCond %{THE_REQUEST} ^[A-Z]+\s+/+(.+?)/+(?:\?[^\s]*)?\s
+RewriteCond %{DOCUMENT_ROOT}/%1/index.html -f
+RewriteRule ^ /%1 [R=301,L]
+
+# Serve /page from /page/index.html with no redirect.
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^.*[^/]$ $0/ [QSA,L]
