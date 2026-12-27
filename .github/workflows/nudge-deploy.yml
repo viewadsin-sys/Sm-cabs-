@@ -1,0 +1,8 @@
+name: Redeploy nudge
+on:
+  workflow_dispatch:
+jobs:
+  nudge:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "nudge"
