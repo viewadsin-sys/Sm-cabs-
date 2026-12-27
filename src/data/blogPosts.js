@@ -1673,6 +1673,838 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'hyderabad-airport-bus-service-guide',
+    slug: 'hyderabad-airport-bus-service-guide',
+    title: 'Hyderabad Airport Bus Service – Pushpak & Airport Liner Guide',
+    category: 'Airport Transfers',
+    excerpt:
+      'Planning a bus to Hyderabad airport? Learn how the Pushpak and Airport Liner services work, which city areas they connect and how to plan your airport journey.',
+    featuredImage: '/images/hyderabad-airport-bus-pushpak-blog.webp',
+    imageAlt:
+      'White air-conditioned Pushpak-style airport bus on the road to Hyderabad airport',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-27',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad Airport Bus Service | Pushpak & Airport Liner Guide – SM Travels',
+    seoDescription:
+      'Planning a bus to Hyderabad airport? Explore Pushpak and Airport Liner services, boarding areas, ticket tips and airport travel options with SM Travels.',
+    keywords: [
+      'Hyderabad airport bus service',
+      'airport bus Hyderabad',
+      'airport bus fare Hyderabad',
+      'airport bus Hyderabad Pushpak',
+      'airport liner Hyderabad',
+      'airport bus route Hyderabad',
+      'airport bus schedule Hyderabad',
+      'airport bus from LB Nagar',
+      'airport bus from Miyapur',
+      'airport bus from Secunderabad',
+      'airport bus from Uppal',
+      'airport shuttle bus Hyderabad',
+      'airport bus ticket price Hyderabad',
+      'airport liner Hyderabad online booking',
+    ],
+    ctaLabel: 'Enquire About Airport Travel',
+    ctaHeading: 'Plan Your Airport Journey with SM Travels',
+    ctaText:
+      'Share your flight time, pickup location and group size. The team will discuss available cab options and booking details for your airport transfer.',
+    whatsappMessage:
+      'Hello SM Travels, I am planning my journey to Hyderabad airport. Please share available airport cab options and booking details.',
+    relatedLinks: [
+      { label: 'Airport cab services in Hyderabad', href: '/airport-cab-services-hyderabad' },
+      { label: 'Hyderabad airport taxi service guide', href: '/blogs/hyderabad-airport-taxi-service' },
+      { label: 'Hyderabad airport taxi fare guide', href: '/blogs/hyderabad-airport-taxi-fare-booking-guide' },
+      { label: 'Local cab services in Hyderabad', href: '/local-cab-services-hyderabad' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Rajiv Gandhi International Airport (RGIA) is in Shamshabad, south of Hyderabad. Many travellers reach the airport by bus because it costs less than a private cab. The air-conditioned airport buses run by the Telangana State Road Transport Corporation (TGSRTC) are widely known as Pushpak and Airport Liner.',
+      ),
+      p(
+        'This guide explains how the Hyderabad airport bus service works, which parts of the city it connects, how tickets are handled and what to check before you travel. It also explains when a private airport cab is a better choice. To compare options, read our [Hyderabad airport taxi service guide](/blogs/hyderabad-airport-taxi-service).',
+      ),
+      h2('what-is-hyderabad-airport-bus-service', 'What Is the Hyderabad Airport Bus Service?'),
+      p(
+        'The Hyderabad airport bus service is a dedicated air-conditioned bus link between RGIA and several city areas. It is designed for air passengers, with space for cabin bags and check-in luggage. People search for it as Pushpak bus, Airport Liner or airport bus Hyderabad.',
+      ),
+      p(
+        'Pushpak buses are not the same as regular city buses. They run on fixed routes with selected stops, so they can be faster on some stretches. Route codes, boarding points, fares and timings are set by TGSRTC. Check the latest details on the official TGSRTC or RGIA airport website before your trip.',
+      ),
+      p(
+        'Pushpak buses are popular with IT employees, students and solo travellers. They are also a practical choice for people who work in the city and fly often.',
+      ),
+      h2('airport-bus-routes-and-boarding-areas', 'Airport Bus Routes and Boarding Areas'),
+      p(
+        'Airport buses in Hyderabad connect the airport with key city corridors. The most searched boarding areas are below. Route details and stops can change, so treat this list as a general guide only.',
+      ),
+      h3('lb-nagar-uppal-and-tarnaka', 'LB Nagar, Uppal and Tarnaka'),
+      p(
+        'One Pushpak route connects the airport with the eastern side of the city. It passes through areas such as LB Nagar, Uppal and Tarnaka before reaching the city bus station at JBS. Travellers from Dilsukhnagar, Nagole and nearby areas often ask about the airport bus from LB Nagar.',
+      ),
+      h3('secunderabad-begumpet-and-panjagutta', 'Secunderabad, Begumpet and Panjagutta'),
+      p(
+        'Another route links the airport with Secunderabad and central Hyderabad. It passes through areas such as Begumpet, Panjagutta, Banjara Hills and Mehdipatnam. This route is often used by travellers who search for the airport bus from Secunderabad.',
+      ),
+      h3('gachibowli-hitec-city-and-miyapur', 'Gachibowli, HITEC City and Miyapur'),
+      p(
+        'The western corridor route links the airport with Gachibowli, HITEC City, Kondapur, JNTU, Kukatpally and Miyapur. Many IT employees ask about the airport bus from Miyapur, Gachibowli or HITEC City because these areas have a large number of offices and homes.',
+      ),
+      h3('lingampally-and-kondapur', 'Lingampally and Kondapur'),
+      p(
+        'A shorter route serves Lingampally and parts of the Kondapur and Kothaguda area. This route is useful for travellers who live near the Outer Ring Road. It may not run through the full night, so check the schedule before a late or early flight.',
+      ),
+      h2('airport-bus-from-rgia-to-the-city', 'Airport Bus from RGIA to the City'),
+      p(
+        'When you land at RGIA, follow the signs for the airport bus boarding point inside the terminal area. Pushpak buses leave the airport for the city through the day and night on several routes. Ask the staff at the help desk which route goes closest to your address.',
+      ),
+      p(
+        'Check the last bus time for your route before you leave the terminal. If your flight lands late and your route has stopped for the night, a pre-booked cab is a safer option than waiting at the airport.',
+      ),
+      h2('how-to-book-hyderabad-airport-bus-tickets', 'How to Book Hyderabad Airport Bus Tickets'),
+      p(
+        'Pushpak tickets are usually sold on board the bus. Keep small change or use the payment method the conductor accepts. Ask the conductor about return-journey offers and monthly passes if you travel often.',
+      ),
+      p(
+        'Online booking options for the airport bus can change. Check the official TGSRTC website or the airport website for the current method. For ticket price and route details, confirm with the official source or the bus conductor.',
+      ),
+      p(
+        'If you search for airport liner Hyderabad online booking, use only official or trusted websites. Do not share personal details or payment information on unknown pages.',
+      ),
+      p(
+        'Keep your ticket safe until you leave the bus. If you travel often, save the official helpline number in your phone for quick schedule checks.',
+      ),
+      h2('airport-bus-fares-and-timings', 'Airport Bus Fares and Timings'),
+      p(
+        'Fares for the airport bus are set by TGSRTC. They have been revised more than once, and the fare differs by route and boarding point. Some fares were reduced in 2026, so old posts and screenshots may show wrong amounts.',
+      ),
+      p(
+        'Timings also vary by route. Some routes run through the night, while others stop in the evening. Frequency is high on busy routes and lower on shorter routes.',
+      ),
+      p(
+        'Do not rely on a fixed fare or timetable from a third-party page. Check the official TGSRTC website, the RGIA airport website or the bus stop notice board. A short call to the airport bus helpline can confirm the current schedule.',
+      ),
+      p(
+        'Monthly passes and return-journey offers can reduce the cost for frequent flyers. Ask the conductor or check the official TGSRTC website for the current plans and rules.',
+      ),
+      h2('airport-bus-vs-private-cab', 'Airport Bus vs Private Cab'),
+      p(
+        'Both options work well. The right choice depends on your budget, luggage, group size and flight time.',
+      ),
+      ul([
+        'Airport bus: lower cost, fixed boarding points and fixed routes.',
+        'Airport bus: good for solo travellers and people with light luggage.',
+        'Private cab: door-to-door pickup from your home, hotel or office.',
+        'Private cab: useful for families, senior citizens and late-night flights.',
+        'Private cab: more space for suitcases, cabin bags and children.',
+        'Private cab: your vehicle is booked for your group only.',
+      ]),
+      p(
+        'If you need a vehicle at your door, see our [airport cab services in Hyderabad](/airport-cab-services-hyderabad) page. You can also read the [Hyderabad airport taxi fare guide](/blogs/hyderabad-airport-taxi-fare-booking-guide) to understand what affects cost.',
+      ),
+      p(
+        'If you travel with a large family or many bags, compare the total bus tickets with a private cab. For three or more passengers, the difference can be small, and the cab saves time and effort.',
+      ),
+      h2('tips-for-taking-the-airport-bus', 'Tips for Taking the Airport Bus'),
+      ul([
+        'Reach the boarding point early. Pushpak buses stop for a short time.',
+        'Keep your ticket and luggage with you. Use the luggage area for large bags.',
+        'At the airport, follow the signs for the bus boarding point. It can change between pickup zones.',
+        'Keep drinking water and a light snack for the ride.',
+        'For a late-night or very early flight, confirm that the route runs during that time.',
+        'Share your live location with family when you travel at night.',
+      ]),
+      h2('when-a-private-airport-cab-makes-sense', 'When a Private Airport Cab Makes Sense'),
+      p(
+        'A private cab is easier in many situations. Families with children, senior citizens, groups with many bags and travellers with early morning or late-night flights often prefer a cab. A cab also helps when your home is far from the nearest bus stop.',
+      ),
+      p(
+        'SM Travels accepts enquiries for airport pickups and drops in Hyderabad. Share your flight details, pickup address, number of passengers and luggage count. The team will discuss vehicle options such as a sedan, SUV Ertiga or Innova Crysta, subject to availability.',
+      ),
+      p(
+        'For groups, you can ask about a Tempo Traveller or a larger vehicle. Share the number of suitcases and the pickup areas so the team can suggest the right size. Availability is confirmed before booking.',
+      ),
+      h2('how-to-enquire-about-airport-travel', 'How to Enquire About Airport Travel'),
+      p(
+        'Send a WhatsApp message or call +91 80082 38450. Share the date, flight time, pickup or drop location and group size. You can also visit the [airport cab services](/airport-cab-services-hyderabad) page or the [local cab services](/local-cab-services-hyderabad) page for more information.',
+      ),
+      p(
+        'Ask for available cab options and booking details. The team will reply with options that suit your plan.',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'What is the Hyderabad airport bus service?',
+        a: 'It is the air-conditioned TGSRTC airport bus service, commonly called Pushpak or Airport Liner. It connects Rajiv Gandhi International Airport with several city areas on fixed routes.',
+      },
+      {
+        q: 'Is Pushpak the same as Airport Liner?',
+        a: 'Travellers use both names for the TGSRTC airport bus. Route codes, stops and timings are set by the operator. Check the official TGSRTC or airport website for current details.',
+      },
+      {
+        q: 'Can I book Pushpak bus tickets online?',
+        a: 'Pushpak tickets are usually sold on board. Online options may change, so check the official TGSRTC website or the airport website before you travel.',
+      },
+      {
+        q: 'What is the airport bus fare in Hyderabad?',
+        a: 'The fare is set by TGSRTC and differs by route and boarding point. Fares are revised from time to time, so confirm the current fare on official sources or with the conductor.',
+      },
+      {
+        q: 'Do airport buses run at night in Hyderabad?',
+        a: 'Some Pushpak routes run through the night and some stop in the evening. Confirm the schedule for your route before a late-night or early-morning flight.',
+      },
+      {
+        q: 'How can I book a private airport cab?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your flight time, pickup or drop address, group size and luggage details. The team will discuss available options and booking details.',
+      },
+    ],
+  },
+  {
+    id: 'hyderabad-airport-taxi-fare-booking-guide',
+    slug: 'hyderabad-airport-taxi-fare-booking-guide',
+    title: 'Hyderabad Airport Taxi Fare & Booking Guide – Airport Cab Options Explained',
+    category: 'Airport Transfers',
+    excerpt:
+      'Understand what affects Hyderabad airport taxi fares, compare pickup and drop options and learn how to get a clear airport cab quote from SM Travels.',
+    featuredImage: '/images/hyderabad-airport-taxi-fare-blog.webp',
+    imageAlt:
+      'White airport sedan taxi with luggage at the departures kerb of an airport terminal in Hyderabad',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-27',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad Airport Taxi Fare & Booking Guide | Airport Cabs – SM Travels',
+    seoDescription:
+      'Want to know how Hyderabad airport taxi fares work? Explore fare factors, cab options for pickup and drop, booking tips and airport taxi enquiries with SM Travels.',
+    keywords: [
+      'Hyderabad airport taxi fare',
+      'airport taxi charges Hyderabad',
+      'airport taxi price Hyderabad',
+      'cost of taxi to airport',
+      'cheap airport taxi',
+      'prepaid taxi Hyderabad',
+      'airport taxi booking Hyderabad',
+      'book airport taxi Hyderabad',
+      'airport drop taxi Hyderabad',
+      'airport pickup cabs Hyderabad',
+      'airport taxi Innova',
+      'maxi cab to airport',
+      'airport taxi service Hyderabad',
+    ],
+    ctaLabel: 'Enquire About Airport Taxi Fare',
+    ctaHeading: 'Get Airport Taxi Details from SM Travels',
+    ctaText:
+      'Share your flight time, pickup or drop location, group size and luggage. The team will share available cab options and fare details.',
+    whatsappMessage:
+      'Hello SM Travels, I need a taxi to or from Hyderabad airport. Please share fare details and booking options.',
+    relatedLinks: [
+      { label: 'Airport cab services in Hyderabad', href: '/airport-cab-services-hyderabad' },
+      { label: 'Hyderabad airport taxi service guide', href: '/blogs/hyderabad-airport-taxi-service' },
+      { label: 'Hyderabad airport bus service guide', href: '/blogs/hyderabad-airport-bus-service-guide' },
+      { label: 'Outstation cabs from Hyderabad', href: '/outstation-cabs-hyderabad' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Flight times, traffic and luggage can all change the cost of an airport ride. If you search for Hyderabad airport taxi fare, you will see many different quotes.',
+      ),
+      p(
+        'This guide explains what affects an airport cab fare in Hyderabad, how pickup and drop bookings differ, and which vehicle suits your group. It also explains how to get a clear quote from SM Travels before you confirm. For pickup and drop planning, see our [Hyderabad airport taxi service guide](/blogs/hyderabad-airport-taxi-service).',
+      ),
+      p(
+        'A clear quote helps you compare options fairly. This guide does not list fixed prices, because rates change with distance, vehicle and demand. Use it to ask the right questions and get a quote that matches your trip.',
+      ),
+      h2('what-affects-hyderabad-airport-taxi-fare', 'What Affects a Hyderabad Airport Taxi Fare'),
+      p(
+        'An airport taxi fare in Hyderabad is based on your trip details, not just the distance. Ask for a written quote and check what it includes.',
+      ),
+      ul([
+        'Distance from your pickup area to RGIA and the route taken.',
+        'Vehicle type: hatchback, sedan, SUV Ertiga, Innova Crysta, Tempo Traveller or bus.',
+        'Pickup or drop: both may differ in charges and waiting time.',
+        'Time of day, including late-night or early-morning trips.',
+        'Tolls, airport entry charges and parking fees.',
+        'Waiting time after the flight lands or before departure.',
+        'Extra stops, large luggage or more passengers than planned.',
+      ]),
+      p(
+        'Ask if the quote includes all of these items. A low number that leaves out tolls, parking or night charges is not a useful comparison.',
+      ),
+      p(
+        'Traffic also matters. A route that is short on the map can take longer during office hours, festivals or rain. The driver may choose a longer but faster route, so ask how travel time affects the fare.',
+      ),
+      h2('airport-taxi-fare-from-different-city-areas', 'Airport Taxi Fare from Different City Areas'),
+      p(
+        'The fare changes with your location in the city. Common pickup areas include LB Nagar, Uppal, Secunderabad, Begumpet, Banjara Hills, Mehdipatnam, Gachibowli, HITEC City, Miyapur, Kukatpally, Kondapur and Lingampally.',
+      ),
+      p(
+        'Share your full address or the nearest landmark. That helps the team give a realistic quote and plan a route around traffic. If your area is far from the airport, a private cab booked in advance can cost less than a last-minute ride.',
+      ),
+      p(
+        'Ask the team to confirm the pickup point and the expected travel time. For early flights, a buffer of extra time is more useful than a tight plan.',
+      ),
+      h2('types-of-airport-cabs', 'Types of Airport Cabs'),
+      p(
+        'Pick the vehicle that fits your group and bags. You can ask about these options, subject to availability.',
+      ),
+      ul([
+        'Hatchback: good for one or two passengers with light luggage.',
+        'Sedan: fits a small family with a driver and air conditioning.',
+        'SUV Ertiga: more room for a family with extra bags.',
+        'Innova Crysta: a comfortable choice for families and business travel.',
+        'Tempo Traveller: useful for groups with many suitcases.',
+        'Bus: for large groups, events and company teams.',
+      ]),
+      p(
+        'An Innova Crysta or a maxi cab is a common choice for airport pickups with four to six passengers. For a couple with two large suitcases, a sedan usually works well. If you are unsure, share your passenger and bag count and ask the team for advice.',
+      ),
+      h2('airport-pickup-vs-airport-drop', 'Airport Pickup vs Airport Drop'),
+      p(
+        'An airport pickup needs some extra planning. Share your flight number so the driver can track arrival time. Delays can happen, so ask how waiting time is handled. Confirm the meeting point at the arrivals area and keep your phone on after landing.',
+      ),
+      p(
+        'An airport drop needs a buffer for traffic and time at the terminal. Leave earlier than usual during peak hours, festivals and rainy days. Keep luggage ready and confirm the pickup time the day before.',
+      ),
+      p(
+        'For a very late or early flight, reserve the cab in advance. Not every vehicle is available at short notice.',
+      ),
+      p(
+        'Keep your phone charged and share the cab details with a family member. If someone else receives you, send them the flight number and the expected pickup time. For drops, keep your ID and ticket ready for the terminal entry.',
+      ),
+      h2('prepaid-taxi-vs-app-cab-vs-private-cab', 'Prepaid Taxi vs App Cab vs Private Cab'),
+      p(
+        'At the airport, you can choose a prepaid taxi counter, an app-based cab or a cab booked in advance with a travel operator. Each option has pluses and minuses.',
+      ),
+      p(
+        'A prepaid taxi gives a counter receipt, but you still need to check the vehicle type, queue time and included charges. App-based cabs are easy to book, but availability and fares can change with demand, rain or odd hours.',
+      ),
+      p(
+        'A pre-booked private cab gives you one point of contact before the trip. You can confirm the vehicle, driver details and fare in advance. SM Travels takes booking enquiries by WhatsApp or phone, so you can ask questions before you travel.',
+      ),
+      p(
+        'Compare options on total cost and convenience, not only on the first number you see. A prepaid counter, an app cab and a private operator may each include different items. Ask the same questions to every option before you choose.',
+      ),
+      h2('how-to-get-a-clear-airport-taxi-quote', 'How to Get a Clear Airport Taxi Quote'),
+      p(
+        'Send complete details to get an accurate airport taxi quote. Missing information leads to guesses and surprises later.',
+      ),
+      ol([
+        'Travel date and flight time.',
+        'Flight number for pickups.',
+        'Pickup and drop address with a landmark.',
+        'Number of adults, children and suitcases.',
+        'Preferred vehicle type.',
+        'Any extra stop or special need, such as a child seat.',
+      ]),
+      p(
+        'Ask what is included in the quote. Confirm tolls, parking, waiting time, night charges and driver allowance. Ask about the cancellation and refund terms too.',
+      ),
+      h2('tips-to-keep-airport-cab-costs-sensible', 'Tips to Keep Airport Cab Costs Sensible'),
+      ul([
+        'Book early for late-night or festival travel.',
+        'Choose the right size instead of paying for unused space.',
+        'Share an accurate address to avoid waiting and extra kilometres.',
+        'Compare total inclusions, not just the headline price.',
+        'Keep flight details updated if your plan changes.',
+        'Confirm the cancellation terms before payment.',
+      ]),
+      p(
+        'If your plans change, tell the team as early as possible. Early updates help adjust the cab and avoid confusion. Ask about the advance amount and payment method before you confirm the trip.',
+      ),
+      h2('airport-taxi-for-corporate-and-family-travel', 'Airport Taxi for Corporate and Family Travel'),
+      p(
+        'Companies often need reliable airport transport for employees, clients and visiting teams. Share the flight details, the guest name and the billing requirement. A single point of contact makes it easy to plan multiple pickups on the same day.',
+      ),
+      p(
+        'Families travelling with children or senior citizens should ask for a vehicle with easy entry and enough boot space. Mention if you need a child seat, extra stop or help with luggage. Small details like these make the airport ride calmer for everyone.',
+      ),
+      h2('how-to-book-an-airport-taxi-with-sm-travels', 'How to Book an Airport Taxi with SM Travels'),
+      p(
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your flight details, location, group size and luggage. The team will discuss available cabs and fare details. You can also view the [airport cab services](/airport-cab-services-hyderabad) page and the [outstation cabs from Hyderabad](/outstation-cabs-hyderabad) page for more options.',
+      ),
+      p(
+        'Book in advance for festival days, late-night flights and peak travel seasons. Early booking gives more vehicle choices. Keep your phone reachable on the travel day so the driver can coordinate the pickup.',
+      ),
+      p(
+        'Plan your airport ride early. A clear quote and a confirmed vehicle make the journey calmer for you and your family.',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How is the Hyderabad airport taxi fare decided?',
+        a: 'The fare depends on distance, vehicle type, pickup or drop, time of day, tolls, parking, waiting time and luggage. There is no single fixed rate for every trip, so share your details for a clear quote.',
+      },
+      {
+        q: 'Can I get a cheap airport taxi in Hyderabad?',
+        a: 'Choose the right vehicle for your group, book in advance and share your exact address. Compare what each quote includes, such as tolls, parking and night charges, instead of looking at the price alone.',
+      },
+      {
+        q: 'Is a prepaid taxi at the airport cheaper than a pre-booked cab?',
+        a: 'It depends on the vehicle, queue time, waiting charges and inclusions. A pre-booked cab lets you confirm the vehicle and fare before you travel. Compare both options for your flight time and luggage.',
+      },
+      {
+        q: 'Which vehicle is best for an airport pickup with family?',
+        a: 'A sedan suits a small family with light luggage. An SUV Ertiga or Innova Crysta gives more room for extra bags. Share your passenger and luggage count so the team can suggest a suitable option, subject to availability.',
+      },
+      {
+        q: 'Does SM Travels provide airport pickup for late-night flights?',
+        a: 'SM Travels accepts airport pickup and drop enquiries for late-night and early-morning flights. Share your flight details and location. Availability and fare details are confirmed before booking.',
+      },
+      {
+        q: 'How do I book an airport taxi with SM Travels?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your flight time, pickup or drop location, group size and luggage. The team will reply with available options and booking details.',
+      },
+    ],
+  },
+  {
+    id: 'hyderabad-bus-ticket-booking-guide',
+    slug: 'hyderabad-bus-ticket-booking-guide',
+    title: 'Bus Services from Hyderabad – Online Bus Ticket Booking & Route Guide',
+    category: 'Travel Guides',
+    excerpt:
+      'Plan your intercity bus journey with this guide to bus services from Hyderabad, online ticket booking, popular routes and travel preparation.',
+    featuredImage: '/images/hyderabad-bus-ticket-booking-blog.webp',
+    imageAlt:
+      'Two white and blue long-distance buses with passengers and luggage at a clean Indian bus terminal in the morning',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-27',
+    readTime: '7 min read',
+    seoTitle:
+      'Bus Services from Hyderabad | Online Bus Ticket Booking Guide – SM Travels',
+    seoDescription:
+      'Planning a bus trip from Hyderabad? Explore bus operators, online ticket booking, popular routes and travel tips, plus cab options from SM Travels.',
+    keywords: [
+      'Bus services from Hyderabad',
+      'bus tickets Hyderabad',
+      'online bus ticket booking Hyderabad',
+      'bus booking Hyderabad',
+      'Hyderabad bus ticket price',
+      'buses from Hyderabad to Bangalore',
+      'Hyderabad to Mumbai bus',
+      'Hyderabad to Pune bus ticket price',
+      'Hyderabad to Goa bus ticket price',
+      'Hyderabad to Tirupati bus ticket price',
+      'Hyderabad to Srisailam bus',
+      'TSRTC bus booking',
+      'APSRTC bus booking Hyderabad',
+      'KSRTC Bangalore to Hyderabad',
+    ],
+    ctaLabel: 'Enquire About a Hyderabad Cab',
+    ctaHeading: 'Prefer a Private Cab for Your Trip?',
+    ctaText:
+      'Share your destination, travel date, pickup location and group size. The team will discuss available cab options and booking details.',
+    whatsappMessage:
+      'Hello SM Travels, I am planning a trip from Hyderabad. Please share available cab options and booking details.',
+    relatedLinks: [
+      { label: 'Outstation cabs from Hyderabad', href: '/outstation-cabs-hyderabad' },
+      { label: 'Hyderabad to Tirupati cab travel guide', href: '/blogs/hyderabad-to-tirupati-cab-service' },
+      { label: 'Hyderabad to Goa cab travel guide', href: '/blogs/hyderabad-to-goa-cab-service' },
+      { label: 'Goa destination guide', href: '/destinations/goa' },
+      { label: 'Karnataka destination guide', href: '/destinations/karnataka' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Hyderabad is a major travel hub in South India. Every day, buses leave the city for destinations in Telangana, Andhra Pradesh, Karnataka, Maharashtra, Goa, Tamil Nadu and beyond. Many travellers search for bus services from Hyderabad, bus tickets Hyderabad or online bus ticket booking Hyderabad to plan a trip.',
+      ),
+      p(
+        'This guide explains the types of buses available, how to book tickets online, popular routes from Hyderabad and what to check before you pay. It also explains when a private cab is a better option than a bus. For door-to-door options, see our [outstation cabs from Hyderabad](/outstation-cabs-hyderabad) page.',
+      ),
+      p(
+        'Online booking has made it easier to compare operators, timings and prices. It has also made it easier to make a mistake. This guide helps you check the details that matter before you pay.',
+      ),
+      h2('types-of-bus-services-from-hyderabad', 'Types of Bus Services from Hyderabad'),
+      p(
+        'Bus services from Hyderabad fall into a few broad groups. Each one suits a different budget, time and comfort level.',
+      ),
+      ul([
+        'State transport corporations: TGSRTC in Telangana, APSRTC in Andhra Pradesh and KSRTC in Karnataka.',
+        'Private bus operators: many private companies run AC, sleeper and semi-sleeper services.',
+        'Super-luxury and Volvo buses: higher comfort with fewer seats.',
+        'Sleeper and semi-sleeper coaches: useful for long overnight routes.',
+        'District and intercity buses: short and medium trips at lower cost.',
+      ]),
+      p(
+        'Each operator has its own cancellation rules, luggage limits, boarding points and seat layout. Read the details before booking.',
+      ),
+      p(
+        'Look at the bus type before you compare prices. A non-AC seater bus and an AC sleeper coach are not the same product. Match the bus type to the length of your journey and your comfort needs.',
+      ),
+      h2('popular-bus-routes-from-hyderabad', 'Popular Bus Routes from Hyderabad'),
+      p(
+        'Several routes from Hyderabad are popular with families, workers, students and pilgrims. Availability and operators change from season to season, so check the current options before you plan.',
+      ),
+      h3('hyderabad-to-bangalore-bus', 'Hyderabad to Bangalore Bus'),
+      p(
+        'The Hyderabad to Bangalore route is one of the busiest. You can search for buses from Hyderabad to Bangalore on official corporation websites, authorised counters and bus booking apps. Sleeper and AC coaches are common on this route. Ticket prices vary by operator, coach type and travel date.',
+      ),
+      h3('hyderabad-to-mumbai-pune-and-goa-buses', 'Hyderabad to Mumbai, Pune and Goa Buses'),
+      p(
+        'Long routes to Mumbai, Pune and Goa attract holidaymakers and workers. Many buses on these routes are sleeper or semi-sleeper. Check the travel time and the rest stops before you book. For a Goa trip, compare bus timings with a [Hyderabad to Goa cab](/hyderabad-to-goa-cab).',
+      ),
+      h3('hyderabad-to-tirupati-and-srisailam-buses', 'Hyderabad to Tirupati and Srisailam Buses'),
+      p(
+        'Pilgrim routes to Tirupati and Srisailam have regular services from state corporations. Demand rises during festivals and weekends. Book early if you travel on a festival day. For temple planning, read our [Hyderabad to Tirupati cab guide](/blogs/hyderabad-to-tirupati-cab-service).',
+      ),
+      h3('other-popular-routes', 'Other Popular Routes'),
+      p(
+        'Other common routes include Vijayawada, Warangal, Chennai, Anantapur, Kurnool, Shirdi and Pune. Search by your exact destination and date to see current options.',
+      ),
+      p(
+        'For long routes, check the arrival time at the destination, not only the duration. A late-night arrival may need extra transport from the bus stand. Plan that last step before you book.',
+      ),
+      h2('how-to-book-bus-tickets-online-from-hyderabad', 'How to Book Bus Tickets Online from Hyderabad'),
+      p(
+        'You can book bus tickets from Hyderabad in several ways. Use the official TGSRTC, APSRTC or KSRTC website, visit an authorised booking counter, or use a trusted bus booking app or website.',
+      ),
+      p(
+        'Keep the passenger name, age, gender and ID proof ready. Choose your boarding point carefully. Pay through a secure page and save the ticket on your phone. Reach the boarding point early, as buses may not wait.',
+      ),
+      p(
+        'Avoid unknown agents who ask for payment to a personal account. Check the ticket for the operator name, bus type, seat number and boarding time.',
+      ),
+      p(
+        'Read the cancellation policy before payment. Some tickets allow free cancellation up to a certain time, while others charge a fee. If your travel dates are not fixed, choose a flexible option where possible.',
+      ),
+      h2('boarding-points-in-hyderabad', 'Boarding Points in Hyderabad'),
+      p(
+        'Buses from Hyderabad start from several points. Common areas include MGBS at Imlibun, JBS at Secunderabad, LB Nagar, Miyapur, Kukatpally, Ameerpet, Sangeeth and Uppal.',
+      ),
+      p(
+        'Some private operators use their own pickup points. Check the exact location, landmark and reporting time on your ticket. A wrong boarding point can make you miss the bus.',
+      ),
+      p(
+        'Reach your boarding point at least a little before the reporting time. City traffic can delay you, and the bus may leave on schedule. Keep your e-ticket ready and your phone charged.',
+      ),
+      h2('what-affects-bus-ticket-prices', 'What Affects Bus Ticket Prices'),
+      p(
+        'Bus ticket prices from Hyderabad change with demand, season and coach type. The price shown at the time of booking is final for that trip.',
+      ),
+      p(
+        'Prices may be higher during festivals, long weekends and holiday seasons. If your travel dates are flexible, compare nearby dates to find a better fare.',
+      ),
+      ul([
+        'Distance and route.',
+        'Bus type: non-AC, AC, sleeper, semi-sleeper or super luxury.',
+        'Operator and seat selection.',
+        'Travel date, festival season and demand.',
+        'Booking timing: early bookings may cost less.',
+      ]),
+      h2('things-to-check-before-you-book-a-bus', 'Things to Check Before You Book a Bus'),
+      ul([
+        'Operator name and customer reviews.',
+        'Exact boarding point and departure time.',
+        'Estimated arrival time at the destination.',
+        'AC, sleeper or seating type and seat location.',
+        'Luggage allowance and extra charges.',
+        'Cancellation and refund policy.',
+        'ID proof and any travel restrictions on the route.',
+      ]),
+      h2('bus-ticket-booking-tips-for-festival-travel', 'Bus Ticket Booking Tips for Festival Travel'),
+      p(
+        'Buses fill up fast during festivals, school holidays and long weekends. A little planning helps you avoid last-minute stress.',
+      ),
+      ul([
+        'Book tickets well in advance for festival dates.',
+        'Keep a screenshot of the ticket and the operator helpline.',
+        'Confirm the boarding point a day before travel.',
+        'Check the weather forecast and add buffer time.',
+        'Reach early, as extra traffic is common on festival days.',
+      ]),
+      h2('bus-or-private-cab-for-intercity-travel', 'Bus or Private Cab for Intercity Travel?'),
+      p(
+        'A bus is a good choice for solo travellers, budget trips and routes with frequent services. A private cab is better for families, senior citizens, groups with luggage and night travel. A cab picks you up from your door, stops when you need and takes you to the exact destination.',
+      ),
+      p(
+        'For cab options, see the [outstation cabs from Hyderabad](/outstation-cabs-hyderabad) page and the [one-way cab guide](/blogs/one-way-cab-from-hyderabad).',
+      ),
+      p(
+        'The right choice also depends on your arrival time. If a bus reaches early in the morning, a cab from your home can be easier than arranging a ride from the bus stand. For groups of four or more, a cab often costs less per person.',
+      ),
+      h2('bus-travel-tips-for-a-comfortable-journey', 'Bus Travel Tips for a Comfortable Journey'),
+      p(
+        'A little preparation makes a long bus ride more comfortable.',
+      ),
+      ul([
+        'Carry water, snacks and a light blanket for overnight trips.',
+        'Wear comfortable clothes and shoes.',
+        'Use a neck pillow for long-distance travel.',
+        'Keep valuables and documents close to you.',
+        'Take short walks at rest stops if the stop is long enough.',
+        'Share your live location with family when you travel at night.',
+      ]),
+      h2('how-to-enquire-about-a-private-cab', 'How to Enquire About a Private Cab'),
+      p(
+        'If a private cab fits your plan, message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your destination, travel date, pickup address and group size. The team will discuss available cab options and booking details. You can also browse our [destination guides](/destinations).',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'Where can I book bus tickets from Hyderabad online?',
+        a: 'Use the official TGSRTC, APSRTC or KSRTC website or app, an authorised booking counter, or a trusted bus booking platform. Keep your ID proof ready and save the ticket after payment.',
+      },
+      {
+        q: 'How much is a bus ticket from Hyderabad to Bangalore?',
+        a: 'The ticket price differs by operator, coach type, seat selection and travel date. Check the current price on the booking page before you pay.',
+      },
+      {
+        q: 'Which bus operators run services from Hyderabad?',
+        a: 'State corporations such as TGSRTC, APSRTC and KSRTC run services from Hyderabad, along with many private operators. Availability changes by route and season, so check current options.',
+      },
+      {
+        q: 'Do buses run from Hyderabad to Tirupati and Srisailam?',
+        a: 'Yes, state corporation buses serve both routes. Demand is high during festivals and weekends. Check current timings and book early on busy dates.',
+      },
+      {
+        q: 'Can SM Travels book my bus ticket?',
+        a: 'SM Travels handles cab enquiries and not bus ticket booking. For bus tickets, use official operator channels. If you prefer a private cab for your trip, contact SM Travels on WhatsApp or phone.',
+      },
+      {
+        q: 'How much luggage can I carry on a bus from Hyderabad?',
+        a: 'Luggage limits differ by operator and bus type. Check the allowance on your ticket before travel. Keep valuables with you and ask about extra charges for large bags.',
+      },
+      {
+        q: 'When should I reach my boarding point?',
+        a: 'Reach the boarding point well before the reporting time printed on your ticket. Buses may not wait, and city traffic can cause delays.',
+      },
+    ],
+  },
+  {
+    id: 'bus-hire-in-hyderabad-guide',
+    slug: 'bus-hire-in-hyderabad-guide',
+    title: 'Bus Hire in Hyderabad – Mini Bus, 30, 40 & 50 Seater Rental Guide',
+    category: 'Travel Guides',
+    excerpt:
+      'Need a bus for a group event, wedding or trip? Learn how bus hire in Hyderabad works, which bus size fits your group and how to enquire with SM Travels.',
+    featuredImage: '/images/bus-hire-in-hyderabad-blog.webp',
+    imageAlt:
+      'White mini bus hired for a group trip with travellers and luggage on a tree-lined road in Hyderabad',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-27',
+    readTime: '7 min read',
+    seoTitle: 'Bus Hire in Hyderabad | Mini Bus, 30, 40 & 50 Seater Guide – SM Travels',
+    seoDescription:
+      'Need a bus for a group event? Explore mini bus, 30, 40 and 50 seater bus hire in Hyderabad, price factors and group booking enquiries with SM Travels.',
+    keywords: [
+      'Bus hire Hyderabad',
+      'bus rental Hyderabad',
+      'mini bus hire Hyderabad',
+      '25 seater mini bus price in Hyderabad',
+      '30 seater bus hire in Hyderabad',
+      '40 seater bus hire in Hyderabad',
+      '50 seater bus hire in Hyderabad',
+      'bus cost in Hyderabad',
+      'bus hire for wedding Hyderabad',
+      'group bus hire Hyderabad',
+    ],
+    ctaLabel: 'Enquire About Bus Hire',
+    ctaHeading: 'Plan Your Group Trip with SM Travels',
+    ctaText:
+      'Share your date, pickup location, group size and travel plan. The team will discuss available bus options and rental details.',
+    whatsappMessage:
+      'Hello SM Travels, I need a bus for a group trip. Please share available bus options and rental details.',
+    relatedLinks: [
+      { label: 'Bus hire in Hyderabad', href: '/bus-hire-hyderabad' },
+      { label: 'Outstation cab service in Hyderabad guide', href: '/blogs/outstation-cab-service-in-hyderabad' },
+      { label: 'Local cab services in Hyderabad', href: '/local-cab-services-hyderabad' },
+      { label: 'Contact SM Travels', href: '/contact-us' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Planning a wedding, a company outing, a college trip or a family function needs more than one car. A bus keeps the whole group together and avoids the cost and parking trouble of many vehicles. This is why many people search for bus hire in Hyderabad or bus rental Hyderabad.',
+      ),
+      p(
+        'This guide explains the bus sizes available, what affects bus rental prices, and how to plan group travel with less stress. It also covers the details to check before you confirm a booking with SM Travels.',
+      ),
+      p(
+        'Group travel needs planning. A bus hired on time, with clear terms and a right-sized vehicle, gives the whole group a comfortable trip at a predictable cost.',
+      ),
+      h2('when-you-need-bus-hire-in-hyderabad', 'When You Need Bus Hire in Hyderabad'),
+      p(
+        'Bus hire in Hyderabad works for many events and trips. Some common uses are listed below.',
+      ),
+      ul([
+        'Weddings and family functions, including guest pickups.',
+        'Corporate outings, team events and company transport.',
+        'School, college and coaching trips.',
+        'Pilgrimage groups to Tirupati, Srisailam and other temples.',
+        'Group airport or railway station transfers.',
+        'City sightseeing and heritage tours.',
+        'Outstation and multi-day group tours.',
+      ]),
+      p(
+        'For weddings, families often need several trips over the same day. For corporate outings, the bus may need to wait at the venue. Tell the team the full plan so the quote covers the real use.',
+      ),
+      h2('bus-sizes-and-seating-options', 'Bus Sizes and Seating Options'),
+      p(
+        'Group buses come in several sizes. In Hyderabad, travellers commonly ask for mini bus hire, 30 seater bus hire, 40 seater bus hire and 50 seater bus hire. Larger coaches and smaller vehicles like Tempo Traveller are also available.',
+      ),
+      p(
+        'A mini bus is often called a 25 seater bus and suits small groups. A 30 to 50 seater bus suits larger groups, weddings and corporate trips. Seating layout, luggage space and AC options differ by vehicle. Always confirm the exact seat count, not just the model name.',
+      ),
+      p(
+        'Ask for photos of the bus and its seating arrangement before you pay. This helps you choose a vehicle that fits both the group and the luggage.',
+      ),
+      p(
+        'Check whether the bus is suitable for outstation travel or only for local use. Not every vehicle has the permit or comfort level for a long trip. Share your route so the team can suggest a bus that fits the journey.',
+      ),
+      p(
+        'If the group is close to the bus capacity, ask for the next larger size. Extra space for bags and movement makes a long trip more comfortable.',
+      ),
+      h2('how-to-choose-the-right-bus-size', 'How to Choose the Right Bus Size'),
+      ul([
+        'Count adults and children separately, then add the crew.',
+        'Add space for suitcases, boxes and wedding items.',
+        'Consider the duration. More comfort matters on long trips.',
+        'Check leg room and knee room if senior citizens travel.',
+        'Confirm luggage space, especially for airport or outstation trips.',
+        'Ask if the bus has working AC and charging points.',
+      ]),
+      h2('how-bus-hire-works-step-by-step', 'How Bus Hire Works Step by Step'),
+      ol([
+        'Share your travel date, route, group size and bus preference.',
+        'Review the available bus options and rental details.',
+        'Confirm the vehicle, pickup time and terms in writing.',
+        'Pay the advance amount as agreed.',
+        'Receive the driver details and vehicle number before pickup.',
+        'Check the bus at pickup and confirm the plan with the driver.',
+      ]),
+      h2('what-affects-bus-hire-price-in-hyderabad', 'What Affects Bus Hire Price in Hyderabad'),
+      p(
+        'Bus hire charges in Hyderabad are not fixed. The final quote depends on several details. A clear quote will list what is included.',
+      ),
+      ul([
+        'Bus size and seating capacity.',
+        'AC or non-AC vehicle.',
+        'Local, outstation or multi-day travel.',
+        'Total kilometres and days of use.',
+        'Driver allowance and night charges.',
+        'Tolls, parking fees, permits and interstate taxes.',
+        'Season, festival dates and demand.',
+        'Pickup and drop locations in the city.',
+      ]),
+      p(
+        'Ask what is included in the quote. Confirm tolls, parking, driver allowance and taxes in writing before you confirm the trip.',
+      ),
+      p(
+        'Ask if there is a minimum number of hours or kilometres for a local booking. Extra hours or kilometres are usually charged at an agreed rate. Knowing these limits helps you plan the budget and avoid overruns.',
+      ),
+      h2('local-vs-outstation-and-multi-day-bus-hire', 'Local vs Outstation and Multi-Day Bus Hire'),
+      p(
+        'A local booking covers trips within Hyderabad city or nearby areas. These are common for weddings, meetings and city sightseeing. The charge is usually based on hours or kilometres, with a minimum usage limit.',
+      ),
+      p(
+        'An outstation booking goes to another city or state, such as Vijayawada, Tirupati, Srisailam or Goa. For outstation trips, operators may apply a minimum daily kilometre limit and a driver allowance. Multi-day tours also need the stay and food arrangements for the driver clarified in advance.',
+      ),
+      p(
+        'Share your full itinerary and the number of days. That helps the team suggest the right vehicle and a realistic plan.',
+      ),
+      p(
+        'For outstation trips, confirm the route, rest stops and the time needed at each destination. A realistic schedule keeps the trip comfortable for the driver and passengers.',
+      ),
+      h2('bus-hire-for-weddings-and-corporate-trips', 'Bus Hire for Weddings and Corporate Trips'),
+      p(
+        'Wedding bus hire in Hyderabad often involves multiple pickup points, guest arrivals at different times and a buffer for traffic. Share the venue locations, the guest count and the hours you need. A smart plan can use one bus for guest transfers and a second vehicle for the family.',
+      ),
+      p(
+        'Corporate trips need the right vehicle and a clear billing process. Share the pickup point, reporting time and billing details. Keep a contact person at the venue so changes in timing can be shared with the driver quickly.',
+      ),
+      h2('tips-for-a-comfortable-group-journey', 'Tips for a Comfortable Group Journey'),
+      p(
+        'A few simple steps keep a group trip smooth.',
+      ),
+      ul([
+        'Share the itinerary with all passengers in advance.',
+        'Set one meeting time at each stop.',
+        'Keep the bus cool or ventilated as the group prefers.',
+        'Pack luggage neatly so aisles stay clear.',
+        'Carry first-aid basics and drinking water.',
+        'Keep the driver informed about any change in plan.',
+      ]),
+      h2('what-to-check-before-booking-a-bus', 'What to Check Before Booking a Bus'),
+      ul([
+        'Bus registration number, fitness and permits.',
+        'Insurance details and permit for the route.',
+        'Driver details and driving experience.',
+        'AC, seats, fans and charging points in working order.',
+        'Luggage space and drinking water storage.',
+        'Pickup time, location and reporting contact.',
+        'Inclusions, exclusions and cancellation terms.',
+        'A proper bill with the agreed terms.',
+      ]),
+      p(
+        'Good planning avoids surprises. Make sure the driver knows the route and the main stops in advance.',
+      ),
+      p(
+        'Confirm the payment terms, advance amount and cancellation rules before you pay. Ask for the final quote in writing. Keep a copy of the vehicle number and driver contact for the travel day.',
+      ),
+      h2('how-to-enquire-about-bus-hire', 'How to Enquire About Bus Hire'),
+      p(
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share the travel date, pickup location, drop location, group size, number of days and preferred bus size. You can also visit the [bus hire in Hyderabad](/bus-hire-hyderabad) page.',
+      ),
+      p(
+        'The team will discuss available bus options and rental details. Ask your questions early so the group can travel comfortably.',
+      ),
+      p(
+        'For large groups, ask about bus hire for a wedding or a corporate event as early as possible. Good vehicles are booked quickly in the wedding season and during holidays.',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How do I book a mini bus in Hyderabad?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share the date, pickup location, group size, duration and vehicle preference. The team will share available options, subject to availability.',
+      },
+      {
+        q: 'What does a 30, 40 or 50 seater bus cost in Hyderabad?',
+        a: 'The cost depends on bus size, AC or non-AC, total kilometres, days, tolls, permits, driver allowance and season. Share your trip details for a clear quote.',
+      },
+      {
+        q: 'What is a 25 seater mini bus suitable for?',
+        a: 'A mini bus suits small group outings, weddings, airport group transfers and short trips. Ask for the seat layout and luggage space before you confirm.',
+      },
+      {
+        q: 'Can I hire a bus for a wedding in Hyderabad?',
+        a: 'Yes, you can enquire about bus hire for weddings and family functions. Share the date, guest count, pickup and drop venues, and the hours you need. Availability is confirmed before booking.',
+      },
+      {
+        q: 'Do you offer AC buses for group trips?',
+        a: 'AC and non-AC bus options are available subject to availability. Tell the team your comfort needs, group size and route so they can suggest a suitable vehicle.',
+      },
+      {
+        q: 'Can I hire a bus for an outstation trip from Hyderabad?',
+        a: 'Yes, you can enquire about outstation bus hire for pilgrimages, family trips and group tours. Share the route, dates and group size so the team can discuss available options and rental details.',
+      },
+      {
+        q: 'Are bus hire charges fixed on the website?',
+        a: 'No. Bus hire charges depend on the vehicle, route, days and extras. The team shares clear rental details before you confirm the booking.',
+      },
+    ],
+  },
 ]
 
 export const blogPostBySlug = Object.fromEntries(blogPosts.map((post) => [post.slug, post]))
