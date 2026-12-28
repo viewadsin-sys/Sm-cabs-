@@ -3168,6 +3168,687 @@ export const blogPosts = [
       },
     ],
   },
+  {
+    id: 'hyderabad-to-hampi-cab-service-guide',
+    slug: 'hyderabad-to-hampi-cab-service',
+    title: 'Hyderabad to Hampi Cab Service – Hampi Heritage Travel Guide',
+    category: 'Destination Guides',
+    excerpt:
+      'Plan a Hyderabad to Hampi cab trip with this heritage travel guide. Learn about the Hampi monuments, route planning, cab options and how to enquire with SM Travels.',
+    featuredImage: '/images/hyderabad-to-hampi-cab-blog.webp',
+    imageAlt:
+      'White private cab on a road beside the ancient stone temples and boulder hills of Hampi in Karnataka',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-28',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad to Hampi Cab Service | Heritage Travel Guide – SM Travels',
+    seoDescription:
+      'Planning a Hyderabad to Hampi cab? Explore Hampi monuments, route planning tips, cab options and booking guidance with SM Travels.',
+    keywords: [
+      'Hyderabad to Hampi cab',
+      'Hyderabad to Hampi taxi',
+      'Hyderabad to Hampi cab service',
+      'Hampi cab from Hyderabad',
+      'Hyderabad to Hampi one way cab',
+      'Hyderabad to Hampi round trip cab',
+      'Hampi heritage tour from Hyderabad',
+      'Hampi road trip from Hyderabad',
+      'Hampi taxi fare',
+      'Hyderabad to Hampi cab price',
+      'Hampi outstation cab',
+      'Vijayanagara heritage travel',
+    ],
+    ctaLabel: 'Enquire About Hampi Cab',
+    ctaHeading: 'Plan Your Hampi Trip with SM Travels',
+    ctaText:
+      'Share your travel date, pickup address and group size. The team will discuss available cab options and booking details for your Hampi heritage trip.',
+    whatsappMessage:
+      'Hello SM Travels, I want to plan a Hyderabad to Hampi cab trip. Please share available cab options and booking details.',
+    relatedLinks: [
+      { label: 'Hyderabad to Hampi cab service', href: '/hyderabad-to-hampi-cab' },
+      { label: 'Karnataka destination guides', href: '/destinations/karnataka' },
+      { label: 'Holiday packages from Hyderabad', href: '/holiday-packages-from-hyderabad' },
+      { label: 'Multi-day tour packages from Hyderabad', href: '/multi-day-tour-packages-hyderabad' },
+      { label: 'Hyderabad to Bangalore cab guide', href: '/blogs/hyderabad-to-bangalore-cab-service' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Hampi is a historic destination in Karnataka, on the bank of the Tungabhadra river. It was the capital of the Vijayanagara Empire, and the ruins of that city now spread across a wide area of temples, bazaars, royal buildings and granite boulder hills. The site is recognised as a UNESCO World Heritage Site and is one of the best known heritage destinations in South India.',
+      ),
+      p(
+        'This guide explains how a Hyderabad to Hampi cab service can help your heritage trip, which monuments to plan for, how to think about the route and how to send an enquiry to SM Travels. For service details, visit the [Hyderabad to Hampi cab](/hyderabad-to-hampi-cab) page.',
+      ),
+      h2('why-visit-hampi-from-hyderabad', 'Why Visit Hampi from Hyderabad?'),
+      p(
+        'Hampi brings together history, architecture and landscape in one place. The monuments of the Vijayanagara period stand among huge boulders, with the Tungabhadra river running beside the temple area. The Virupaksha Temple is still an active place of worship, while the Vittala Temple and its Stone Chariot are among the best known monuments of the site.',
+      ),
+      p(
+        'The heritage area is spread out, so a private cab helps you move between the monuments without looking for local transport at each stop. Families, senior citizens and photography lovers can set their own pace, carry water and bags in the vehicle and take breaks when needed.',
+      ),
+      p(
+        'Hampi is a long drive from Hyderabad. The road distance is roughly 380 km, and the route crosses into Karnataka through towns such as Kurnool, Raichur or Guntakal. Ask the team for current route advice when you enquire and plan an early start.',
+      ),
+      h2('hampi-monuments-and-places-to-visit', 'Hampi Monuments and Places to Visit'),
+      p(
+        'The places below are the most commonly visited attractions in Hampi. Timings, entry tickets and visitor rules for the monuments are managed by the Archaeological Survey of India and local authorities, so check official sources before your visit.',
+      ),
+      h3('virupaksha-temple', 'Virupaksha Temple'),
+      p(
+        'Virupaksha Temple stands near the Hampi Bazaar and is dedicated to Lord Virupaksha, a form of Lord Shiva. It is one of the oldest and most important temples at Hampi and is still used by devotees. Follow temple rules and local instructions inside the complex.',
+      ),
+      h3('vittala-temple-and-stone-chariot', 'Vittala Temple and the Stone Chariot'),
+      p(
+        'Vittala Temple is known for its carved pillars, stone mandapas and the Stone Chariot that stands in the courtyard. It is one of the major monuments of Hampi. The temple is at some distance from the main bazaar area, so plan the stop with your driver in advance.',
+      ),
+      h3('royal-centre-monuments', 'Royal Centre: Lotus Mahal and Elephant Stables'),
+      p(
+        'The Royal Centre area holds palace and court structures, including the Lotus Mahal and the Elephant Stables. The buildings show a different side of Vijayanagara architecture from the temples. They are usually visited together.',
+      ),
+      h3('hemakuta-hill-and-matanga-hill', 'Hemakuta Hill and Matanga Hill'),
+      p(
+        'Hemakuta Hill is close to the Virupaksha Temple and gives a wide view of the temple towers and the boulders. Matanga Hill is one of the highest points in the area and is linked in local tradition with the sage Matanga. The paths involve rough rock and steps in places, so wear good shoes and carry water.',
+      ),
+      h3('hampi-bazaar-and-queens-bath', 'Hampi Bazaar and Queen’s Bath'),
+      p(
+        'Hampi Bazaar is the long street in front of the Virupaksha Temple and is a good place to begin or end the visit. Queen’s Bath is a separate monument in the royal area, known for its arched walls and interior design. Add these stops only if your schedule has enough time.',
+      ),
+      h2('hyderabad-to-hampi-cab-service', 'Hyderabad to Hampi Cab Service'),
+      p(
+        'A private cab gives you direct control over pickup timing and your daily schedule. Instead of adjusting to fixed bus timings, you can share your preferred departure time, pickup address and the monuments you want to see. The team can then discuss a suitable vehicle and plan for your journey.',
+      ),
+      ul([
+        'Pickup coordination from your home, hotel or another address in Hyderabad.',
+        'Personal travel arrangements for your group only, not a shared trip.',
+        'Vehicle options such as Mini, Sedan, SUV Ertiga, Innova Crysta, Tempo Traveller and Bus, subject to availability.',
+        'Flexible planning for one-way, round-trip and multi-stop heritage journeys.',
+        'Extra space for luggage, water, cameras and family needs.',
+      ]),
+      p(
+        'You can review the route and send an enquiry on the [Hyderabad to Hampi cab service](/hyderabad-to-hampi-cab) page. For other trips in the state, browse our [Karnataka destination guides](/destinations/karnataka). Hampi can also be combined with a longer South India itinerary.',
+      ),
+      h2('route-and-trip-planning', 'Route and Trip Planning Tips'),
+      p(
+        'Hampi needs time. Many travellers keep two to three days for the round trip so the monuments can be seen without rushing. Tell the team the number of days you have and the monuments that matter most.'
+      ),
+      ul([
+        'Start from Hyderabad early so you reach Hampi with time to settle in.',
+        'Break the journey when needed for tea, meals and rest.',
+        'Visit the major temples in the morning when the weather is cooler.',
+        'Keep a full day for the Vittala Temple and the royal area if you can.',
+        'Carry water, a hat and sunscreen, especially outside the winter months.',
+        'Ask the driver about parking areas and walking distance at each monument.',
+        'Check official timings and entry rules before fixing the order of stops.',
+      ]),
+      p(
+        'If you want to add a day for nearby places or plan a longer route, tell the team in advance so the vehicle and schedule include the extra time. You can also see our [multi-day tour packages from Hyderabad](/multi-day-tour-packages-hyderabad) for longer plans.',
+      ),
+      h2('one-way-vs-round-trip-cab', 'One-Way vs Round-Trip Cab'),
+      p(
+        'A round-trip cab keeps the vehicle with you in Hampi and brings you back to Hyderabad. This is the most common choice for a heritage trip because you can set your own pace across the monuments. You can also ask for a one-way drop if someone else will bring you back or you are continuing another route.',
+      ),
+      p(
+        'If you are continuing to another destination after Hampi, read our [Hyderabad to Bangalore cab service guide](/blogs/hyderabad-to-bangalore-cab-service) for planning tips. For longer holidays, see the [holiday packages from Hyderabad](/holiday-packages-from-hyderabad) page and our [Karnataka destination guides](/destinations/karnataka).',
+      ),
+      h2('best-time-to-visit-hampi', 'Best Time to Visit Hampi'),
+      p(
+        'The winter months from November to February are generally cooler and more comfortable for walking around the monuments. Summer can be very hot, so carry water and plan outdoor stops for the morning or evening. The monsoon adds greenery to the boulder hills, though paths and rocks can be wet.',
+      ),
+      p(
+        'Festival days and holiday weekends can be busier. Check the current weather, official monument timings and travel advisories before you leave Hyderabad.',
+      ),
+      h2('how-to-enquire-about-hampi-travel', 'How to Enquire About Hampi Travel'),
+      p(
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your date, pickup address, number of passengers and whether you want a one-way drop or a round trip. You can also see the [Karnataka destination guides](/destinations/karnataka) for more trips.',
+      ),
+      p(
+        'The team will discuss available cab options and booking details for your Hampi trip. Ask your questions early so the plan is clear before the travel day.',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How do I book a Hyderabad to Hampi cab?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your travel date, pickup address and group size. The team will share available options and booking details.',
+      },
+      {
+        q: 'What is the Hyderabad to Hampi taxi fare?',
+        a: 'The fare depends on the vehicle, one-way or round trip, waiting time, tolls, permits and date. Share your trip details so the team can give you a clear quote.',
+      },
+      {
+        q: 'How far is Hampi from Hyderabad and how long does the drive take?',
+        a: 'The road distance is roughly 380 km. Travel time depends on the route, traffic, weather and breaks. The team can share current route advice and trip planning tips when you enquire.',
+      },
+      {
+        q: 'How many days should I plan for Hampi?',
+        a: 'Many travellers keep two to three days for the round trip so they can see the main monuments without rushing. Share the number of days you have so the plan can be arranged around your schedule.',
+      },
+      {
+        q: 'Which vehicle is best for a family trip to Hampi?',
+        a: 'A sedan suits a small family. An SUV Ertiga or Innova Crysta gives more room for luggage. Larger groups can ask about a Tempo Traveller or bus, subject to availability.',
+      },
+      {
+        q: 'Are monument tickets or guide fees included in the cab quote?',
+        a: 'No. Entry tickets, guide fees and any offerings are paid separately by the traveller. The cab quote covers transport as per the agreed plan.',
+      },
+      {
+        q: 'What is the best time to visit Hampi?',
+        a: 'The winter months from November to February are generally cooler and more comfortable. Summer can be very hot, and the monsoon makes rocks and paths wet. Check the current weather before you travel.',
+      },
+      {
+        q: 'Can I add nearby places to my Hampi trip?',
+        a: 'Yes, tell the team in advance about any extra stops you want. Extra places add time to the trip. Check the venue timings and entry rules before you go.',
+      },
+    ],
+  },
+  {
+    id: 'hyderabad-to-annavaram-cab-service-guide',
+    slug: 'hyderabad-to-annavaram-cab-service',
+    title: 'Hyderabad to Annavaram Cab Service – Satyanarayana Swamy Temple Guide',
+    category: 'Pilgrimage Travel',
+    excerpt:
+      'Plan a Hyderabad to Annavaram cab trip with this temple travel guide. Learn about the Satyanarayana Swamy Temple, Ratnagiri hill, nearby stops and how to enquire with SM Travels.',
+    featuredImage: '/images/hyderabad-to-annavaram-cab-blog.webp',
+    imageAlt:
+      'White private cab on a ghat road through green hills towards the hilltop temple at Annavaram in Andhra Pradesh',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-28',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad to Annavaram Cab Service | Temple Guide – SM Travels',
+    seoDescription:
+      'Planning a Hyderabad to Annavaram cab? Explore the Satyanarayana Swamy Temple, darshan tips, nearby places, cab options and booking with SM Travels.',
+    keywords: [
+      'Hyderabad to Annavaram cab',
+      'Hyderabad to Annavaram taxi',
+      'Hyderabad to Annavaram cab service',
+      'Annavaram cab from Hyderabad',
+      'Annavaram Satyanarayana Swamy temple cab',
+      'Annavaram temple taxi',
+      'Hyderabad to Annavaram one way cab',
+      'Hyderabad to Annavaram round trip cab',
+      'Annavaram taxi fare',
+      'Hyderabad to Annavaram cab price',
+      'Annavaram pilgrimage cab',
+      'Satyanarayana Vratam Annavaram trip',
+    ],
+    ctaLabel: 'Enquire About Annavaram Cab',
+    ctaHeading: 'Plan Your Annavaram Trip with SM Travels',
+    ctaText:
+      'Share your travel date, pickup address and group size. The team will discuss available cab options and booking details for your Annavaram temple trip.',
+    whatsappMessage:
+      'Hello SM Travels, I want to plan a Hyderabad to Annavaram cab trip. Please share available cab options and booking details.',
+    relatedLinks: [
+      { label: 'Hyderabad to Annavaram cab service', href: '/hyderabad-to-annavaram-cab' },
+      { label: 'Pilgrimage tour packages from Hyderabad', href: '/pilgrimage-tour-packages-hyderabad' },
+      { label: 'Andhra Pradesh destination guides', href: '/destinations/andhra-pradesh' },
+      { label: 'Hyderabad to Mantralayam cab guide', href: '/blogs/hyderabad-to-mantralayam-cab-service' },
+      { label: 'Hyderabad to Tirupati cab guide', href: '/blogs/hyderabad-to-tirupati-cab-service' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Annavaram is a well known pilgrimage town in coastal Andhra Pradesh, on the road between Rajahmundry and Visakhapatnam near Tuni. The hill shrine of Sri Veera Venkata Satyanarayana Swamy sits on Ratnagiri hill and draws devotees through the year, especially for Satyanarayana Vratam and family prayers.',
+      ),
+      p(
+        'This guide explains how a Hyderabad to Annavaram cab service can help your temple visit, what to know about darshan, nearby places and how to send an enquiry to SM Travels. For service details, visit the [Hyderabad to Annavaram cab](/hyderabad-to-annavaram-cab) page.',
+      ),
+      h2('why-visit-annavaram', 'Why Visit Annavaram?'),
+      p(
+        'The temple is dedicated to Lord Veera Venkata Satyanarayana Swamy, a form of Lord Vishnu, and stands on Ratnagiri hill. Devotees come for regular darshan, for Satyanarayana Vratam and for family prayers. The hill setting, the temple tower and the wide views over the green countryside give the visit a calm pace.',
+      ),
+      p(
+        'Annavaram is also linked with the Pampa river, which is part of the temple surroundings and local tradition. Many families combine darshan with a walk near the river bank or a stop at the viewpoints around the hill. Access and timings at these spots depend on weather and local instructions.',
+      ),
+      p(
+        'The journey from Hyderabad is a long one, so an early start helps. A private cab makes the trip easier for children, senior citizens and devotees carrying prasadam, flowers or luggage. You can leave when it suits your group and avoid looking for buses or autos on the return.',
+      ),
+      h2('annavaram-temple-darshan-basics', 'Annavaram Temple Darshan Basics'),
+      p(
+        'Darshan timings, queue rules, dress code, prasadam counters and any special tickets are managed by the temple authorities. They can change on festival days and weekends. Check the official temple website or official announcements before you travel. Wear clean, simple clothes and follow the staff instructions inside the complex.',
+      ),
+      p(
+        'The temple sits on Ratnagiri hill, and steps and a road lead up to the shrine. Ask locally or check official information about the route that suits your group, especially if you travel with senior citizens or small children. Keep mobile phones and valuables safe, and follow the rules for photos and offerings.',
+      ),
+      p(
+        'Vratam bookings, prasadam and special darshan arrangements are handled by the temple authorities and local priests. Confirm details through official sources. Big crowds are common on festival days and holiday weekends, so plan extra time for queues and parking.',
+      ),
+      h2('cab-service-and-pickup', 'Cab Service and Pickup'),
+      p(
+        'Your cab can pick you up from your home, hotel or another address in Hyderabad and drop you at the temple area. Share the exact address and a landmark so the driver reaches on time. On the return, agree on a clear meeting point near the temple or your parked vehicle.',
+      ),
+      p(
+        'For small families, a Sedan or SUV Ertiga works well. For bigger families and groups, ask about an Innova Crysta, Tempo Traveller or larger vehicle, subject to availability. Tell the team the number of passengers and whether you need a round trip or a single drop.',
+      ),
+      h2('nearby-places-to-visit', 'Nearby Places to Visit'),
+      h3('ratnagiri-hill', 'Ratnagiri Hill'),
+      p(
+        'Ratnagiri Hill is the setting of the Annavaram temple and gives wide views over the fields and palm groves below. The temple area has viewpoints that visitors often stop at after darshan. Views depend on the weather, so keep time for the hill only if your schedule allows.',
+      ),
+      h3('pampa-river', 'Pampa River'),
+      p(
+        'The Pampa river flows near Annavaram and is part of the temple surroundings. Devotees often spend a little time near the river bank during the visit. Water levels and access can change with the season and local rules, so follow instructions and take care near the water.',
+      ),
+      h3('tuni-and-pithapuram', 'Tuni and Pithapuram'),
+      p(
+        'Tuni is a nearby town on the same route and can be a short stop for tea or snacks. Pithapuram lies further along the highway and is known for its old temple and tank. If you want to add either stop, tell the team in advance so the plan includes the extra time.',
+      ),
+      p(
+        'Other options along the route may suit your group depending on the time of day. Check the current timings and local rules at each venue before you include it in the plan.',
+      ),
+      h2('what-to-carry-for-the-trip', 'What to Carry for the Trip'),
+      p(
+        'Keep the trip simple. Carry a valid photo ID, a small bag with water and light snacks, and a towel or napkin for the temple visit. Wear footwear that is easy to remove at the shrine. Avoid heavy jewellery and extra cash, and keep your phone in a pocket or bag with the screen locked.',
+      ),
+      p(
+        'If you travel with children or senior citizens, carry their regular medicines and a simple first-aid kit. Share any medical need with the driver so the journey can be planned with extra breaks.',
+      ),
+      h2('one-way-vs-round-trip', 'One-Way vs Round-Trip Cab'),
+      p(
+        'A round-trip cab keeps the vehicle with you during the temple visit and brings you back to Hyderabad. This is the most common choice for pilgrimage trips. You can also ask for a one-way drop if someone else will bring you back. For more ideas, see our [pilgrimage tour packages from Hyderabad](/pilgrimage-tour-packages-hyderabad) page.',
+      ),
+      p(
+        'If you plan to visit another temple town on the same trip, read our [Hyderabad to Mantralayam cab service guide](/blogs/hyderabad-to-mantralayam-cab-service) or the [Hyderabad to Tirupati cab service guide](/blogs/hyderabad-to-tirupati-cab-service). For more options in the state, browse the [Andhra Pradesh destination guides](/destinations/andhra-pradesh).',
+      ),
+      h2('tips-for-the-temple-visit', 'Tips for the Temple Visit'),
+      ul([
+        'Start early from Hyderabad to reach before the busiest queue hours.',
+        'Wear comfortable clothes and simple footwear for the temple.',
+        'Carry water and a light snack for children and senior citizens.',
+        'Follow the dress rules and queue instructions of the temple.',
+        'Do not carry valuables or extra jewellery to the shrine.',
+        'Check festival and crowd advisories before festival days.',
+        'Confirm the pickup point and waiting time with the driver early.',
+      ]),
+      p(
+        'Ask your driver about the parking area and the walk from the parking spot to the temple entrance. On busy days, the walk can take more time, so plan your return accordingly.',
+      ),
+      h2('how-to-enquire-about-annavaram-travel', 'How to Enquire About Annavaram Travel'),
+      p(
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your date, pickup address, number of passengers and whether you want a one-way or round trip. You can also see the [Andhra Pradesh destination guides](/destinations/andhra-pradesh) for more trips.',
+      ),
+      p(
+        'The team will discuss available cab options and booking details for your Annavaram trip. Ask your questions early so the plan is clear before the travel day.',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How do I book a Hyderabad to Annavaram cab?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your travel date, pickup address and group size. The team will share available options and booking details.',
+      },
+      {
+        q: 'What is the Hyderabad to Annavaram taxi fare?',
+        a: 'The fare depends on the vehicle, one-way or round trip, waiting time, tolls, permits and date. Share your trip details so the team can give you a clear quote.',
+      },
+      {
+        q: 'What are the Annavaram temple darshan timings?',
+        a: 'Darshan timings are set by the temple authorities and can change on festivals and weekends. Check the official temple website or official announcements before your visit.',
+      },
+      {
+        q: 'Can I book a Satyanarayana Vratam at Annavaram?',
+        a: 'Vratam bookings and prasadam arrangements are handled by the temple authorities and local priests. Confirm the current process and charges through official temple sources before you travel.',
+      },
+      {
+        q: 'Can I include Tuni or Pithapuram in my trip?',
+        a: 'Yes, tell the team in advance if you want to add these stops. Extra places add time to the trip. Check the venue timings and entry rules before you go.',
+      },
+      {
+        q: 'Which vehicle is best for a family trip to Annavaram?',
+        a: 'A sedan suits a small family. An SUV Ertiga or Innova Crysta gives more room for luggage. Larger groups can ask about a Tempo Traveller or bus, subject to availability.',
+      },
+      {
+        q: 'Is a round-trip cab available for the temple visit?',
+        a: 'Yes, a round-trip cab can wait during your darshan and bring you back to Hyderabad. Waiting time and charges are discussed in your quote before booking.',
+      },
+      {
+        q: 'What is the best time to start for Annavaram?',
+        a: 'Many devotees start early in the morning to reach before the busiest queue hours. Weekends and festival days are busier, so start earlier and keep a buffer for parking and the walk to the temple.',
+      },
+    ],
+  },
+  {
+    id: 'hyderabad-to-mantralayam-cab-service-guide',
+    slug: 'hyderabad-to-mantralayam-cab-service',
+    title: 'Hyderabad to Mantralayam Cab Service – Raghavendra Swamy Temple Guide',
+    category: 'Pilgrimage Travel',
+    excerpt:
+      'Plan a Hyderabad to Mantralayam cab trip with this temple travel guide. Learn about the Raghavendra Swamy Mutt, darshan tips, nearby places and how to enquire with SM Travels.',
+    featuredImage: '/images/hyderabad-to-mantralayam-cab-blog.webp',
+    imageAlt:
+      'White private cab on a highway past coconut palms towards the temple tower near Mantralayam in Andhra Pradesh',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-28',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad to Mantralayam Cab Service | Temple Guide – SM Travels',
+    seoDescription:
+      'Planning a Hyderabad to Mantralayam cab? Explore the Raghavendra Swamy Mutt, darshan tips, nearby places, cab options and booking with SM Travels.',
+    keywords: [
+      'Hyderabad to Mantralayam cab',
+      'Hyderabad to Mantralayam taxi',
+      'Hyderabad to Mantralayam cab service',
+      'Mantralayam cab from Hyderabad',
+      'Mantralayam Raghavendra Swamy temple cab',
+      'Mantralayam temple taxi',
+      'Hyderabad to Mantralayam one way cab',
+      'Hyderabad to Mantralayam round trip cab',
+      'Mantralayam taxi fare',
+      'Hyderabad to Mantralayam cab price',
+      'Mantralayam pilgrimage cab',
+      'Raghavendra Swamy Mutt trip',
+    ],
+    ctaLabel: 'Enquire About Mantralayam Cab',
+    ctaHeading: 'Plan Your Mantralayam Trip with SM Travels',
+    ctaText:
+      'Share your travel date, pickup address and group size. The team will discuss available cab options and booking details for your Mantralayam pilgrimage.',
+    whatsappMessage:
+      'Hello SM Travels, I want to plan a Hyderabad to Mantralayam cab trip. Please share available cab options and booking details.',
+    relatedLinks: [
+      { label: 'Hyderabad to Mantralayam cab service', href: '/hyderabad-to-mantralayam-cab' },
+      { label: 'Pilgrimage tour packages from Hyderabad', href: '/pilgrimage-tour-packages-hyderabad' },
+      { label: 'Andhra Pradesh destination guides', href: '/destinations/andhra-pradesh' },
+      { label: 'Hyderabad to Annavaram cab guide', href: '/blogs/hyderabad-to-annavaram-cab-service' },
+      { label: 'Hyderabad to Yadagirigutta cab guide', href: '/blogs/hyderabad-to-yadagirigutta-cab-service' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Mantralayam is a pilgrimage town in Kurnool district of Andhra Pradesh, beside the Tungabhadra river. It is the home of the Sri Raghavendra Swamy Mutt, where devotees come for darshan of the Brindavana of Sri Raghavendra Swamy. Many families and groups from Hyderabad plan the trip as a one-day or two-day pilgrimage.',
+      ),
+      p(
+        'This guide explains how a Hyderabad to Mantralayam cab service can help your temple visit, what to know about darshan, nearby places and how to send an enquiry to SM Travels. For service details, visit the [Hyderabad to Mantralayam cab](/hyderabad-to-mantralayam-cab) page.',
+      ),
+      h2('why-visit-mantralayam', 'Why Visit Mantralayam?'),
+      p(
+        'Mantralayam is closely associated with Sri Raghavendra Swamy, the saint and scholar of the Madhva tradition. The mutt and the Brindavana draw devotees from across India and abroad. Sevas, darshan and prasadam arrangements are managed by the mutt, and the town has a calm, prayerful atmosphere through the year.',
+      ),
+      p(
+        'The town sits on the banks of the Tungabhadra river, and the river bank and nearby temples are part of many pilgrims’ plans. Families often combine darshan with a visit to the Manchalamma Temple and the Panchamukhi Anjaneya Temple. Bichali, linked with the spiritual history of Sri Raghavendra Swamy, is sometimes added on an extended itinerary.',
+      ),
+      p(
+        'A private cab is helpful for families travelling with children or senior citizens. You can leave Hyderabad at a time that suits your group, take breaks on the way and keep the day flexible. Groups can also plan a round trip that covers nearby places without rushing back.',
+      ),
+      h2('mantralayam-darshan-basics', 'Mantralayam Darshan Basics'),
+      p(
+        'Darshan timings, queue rules, dress code and prasadam arrangements are managed by the mutt authorities. They can change on festival days and weekends. Check the official mutt website or official announcements before you travel. Wear clean, simple clothes and follow the staff instructions inside the complex.',
+      ),
+      p(
+        'Sevas and special darshan arrangements are handled by the mutt. Confirm the current process and charges through official sources before you plan them. Festival days draw large crowds, so keep extra time for queues and parking. Keep mobile phones and valuables safe and follow the rules for photos and offerings.',
+      ),
+      h2('cab-service-and-pickup', 'Cab Service and Pickup'),
+      p(
+        'Your cab can pick you up from your home, hotel or another address in Hyderabad and drop you at the mutt area. Share the exact address and a landmark so the driver reaches on time. On the return, agree on a clear meeting point near the mutt or your parked vehicle.',
+      ),
+      p(
+        'For small families, a Sedan or SUV Ertiga works well. For bigger families and groups, ask about an Innova Crysta, Tempo Traveller or larger vehicle, subject to availability. Tell the team the number of passengers and whether you need a round trip or a single drop.',
+      ),
+      h2('places-to-visit-near-mantralayam', 'Places to Visit Near Mantralayam'),
+      h3('sri-raghavendra-swamy-mutt', 'Sri Raghavendra Swamy Mutt'),
+      p(
+        'The mutt is the heart of every Mantralayam visit. Devotees come for darshan of the Brindavana and to take part in the sevas and prayers of the mutt. Seva and darshan arrangements are managed by the mutt, so check official announcements before your visit.',
+      ),
+      h3('panchamukhi-anjaneya-temple', 'Panchamukhi Anjaneya Temple'),
+      p(
+        'Panchamukhi Anjaneya Temple is a popular Hanuman temple near Mantralayam, linked with the traditional story of Sri Raghavendra Swamy. Many pilgrims add it to the same journey. Check the current timings and local rules before you plan the stop.',
+      ),
+      h3('manchalamma-temple', 'Manchalamma Temple'),
+      p(
+        'Manchalamma Temple is an important temple associated with the religious traditions of Mantralayam. It is usually visited along with the mutt. Check local timings and access on the day of your visit.',
+      ),
+      h3('tungabhadra-river-and-bichali', 'Tungabhadra River and Bichali'),
+      p(
+        'The Tungabhadra river flows near the town and the river bank is often part of the visit. Bichali lies a little further away and is associated with the spiritual history of Sri Raghavendra Swamy. Both can be discussed as extra stops when you plan the trip.',
+      ),
+      p(
+        'For a longer pilgrimage route, read our guide to the [Hyderabad to Annavaram cab service](/blogs/hyderabad-to-annavaram-cab-service) or the [Hyderabad to Yadagirigutta cab service](/blogs/hyderabad-to-yadagirigutta-cab-service). You can also see the [Andhra Pradesh destination guides](/destinations/andhra-pradesh) for more places.',
+      ),
+      h2('route-and-trip-planning', 'Route and Trip Planning Tips'),
+      p(
+        'Mantralayam is a long drive from Hyderabad, so an early start helps. Many travellers plan the trip as a single day with an early start and a late return, while others stay overnight to attend morning or evening sevas. Tell the team your group size, the day you want to travel and the time you want to reach.',
+      ),
+      ul([
+        'Start from Hyderabad early if you plan a same-day return.',
+        'Break the journey when needed for tea, meals and rest.',
+        'Check mutt timings and seva schedules through official sources.',
+        'Carry water, a hat and sunscreen for the walk around the town.',
+        'Keep a buffer for parking and queues on festival days.',
+        'Confirm the pickup point and waiting time with the driver early.',
+      ]),
+      p(
+        'If you want to add Panchamukhi Anjaneya Temple or Bichali, tell the team in advance so the plan includes the extra time. You can also see our [pilgrimage tour packages from Hyderabad](/pilgrimage-tour-packages-hyderabad) for more temple trips.',
+      ),
+      h2('one-way-vs-round-trip', 'One-Way vs Round-Trip Cab'),
+      p(
+        'A round-trip cab keeps the vehicle with you during the temple visit and brings you back to Hyderabad. This is the most common choice for pilgrimage trips. You can also ask for a one-way drop if someone else will bring you back.',
+      ),
+      p(
+        'If you plan to visit another temple town on the same trip, read our [Hyderabad to Annavaram cab service guide](/blogs/hyderabad-to-annavaram-cab-service). For more outstation options, browse the [Andhra Pradesh destination guides](/destinations/andhra-pradesh). A private cab can also be planned as part of a longer South India itinerary.',
+      ),
+      h2('how-to-enquire-about-mantralayam-travel', 'How to Enquire About Mantralayam Travel'),
+      p(
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your date, pickup address, number of passengers and whether you want a one-way or round trip. You can also see the [Andhra Pradesh destination guides](/destinations/andhra-pradesh) for more trips.',
+      ),
+      p(
+        'The team will discuss available cab options and booking details for your Mantralayam trip. Ask your questions early so the plan is clear before the travel day.',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How do I book a Hyderabad to Mantralayam cab?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your travel date, pickup address and group size. The team will share available options and booking details.',
+      },
+      {
+        q: 'What is the Hyderabad to Mantralayam taxi fare?',
+        a: 'The fare depends on the vehicle, one-way or round trip, waiting time, tolls, permits and date. Share your trip details so the team can give you a clear quote.',
+      },
+      {
+        q: 'What are the Mantralayam mutt darshan timings?',
+        a: 'Darshan timings and seva schedules are set by the mutt authorities and can change on festivals and weekends. Check the official mutt website or official announcements before your visit.',
+      },
+      {
+        q: 'Can I visit Panchamukhi Anjaneya Temple during my trip?',
+        a: 'Yes, tell the team in advance if you want to add this stop. Extra places add time to the trip. Check the current timings and local rules before you go.',
+      },
+      {
+        q: 'Which vehicle is best for a family trip to Mantralayam?',
+        a: 'A sedan suits a small family. An SUV Ertiga or Innova Crysta gives more room for luggage. Larger groups can ask about a Tempo Traveller or bus, subject to availability.',
+      },
+      {
+        q: 'Is a same-day return trip possible?',
+        a: 'Many travellers plan a same-day return with an early start from Hyderabad. Tell the team your preferred timings so the plan and waiting time can be discussed before booking.',
+      },
+      {
+        q: 'Are seva or prasadam charges included in the cab quote?',
+        a: 'No. Sevas, prasadam and offerings are paid at the mutt. The cab quote covers transport as per the agreed plan.',
+      },
+      {
+        q: 'Is a round-trip cab available for the temple visit?',
+        a: 'Yes, a round-trip cab can wait during your darshan and bring you back to Hyderabad. Waiting time and charges are discussed in your quote before booking.',
+      },
+    ],
+  },
+  {
+    id: 'hyderabad-sightseeing-cab-service-guide',
+    slug: 'hyderabad-sightseeing-cab-service',
+    title: 'Hyderabad Sightseeing Cab Service – Complete City Tour Guide',
+    category: 'Local Cab Services',
+    excerpt:
+      'Plan a Hyderabad sightseeing cab with this city tour guide. Learn about heritage places, temple visits, family attractions and how to enquire with SM Travels.',
+    featuredImage: '/images/hyderabad-sightseeing-cab-blog.webp',
+    imageAlt:
+      'White private cab on a street in the old city of Hyderabad with the Charminar lit up in the background at dusk',
+    imageWidth: 1200,
+    imageHeight: 675,
+    author: 'SM Travels',
+    publishedAt: '2026-12-28',
+    readTime: '7 min read',
+    seoTitle: 'Hyderabad Sightseeing Cab Service | City Tour Guide – SM Travels',
+    seoDescription:
+      'Planning a Hyderabad sightseeing cab? Explore Charminar, Golconda Fort, temples, family attractions, cab options and booking guidance with SM Travels.',
+    keywords: [
+      'Hyderabad sightseeing cab',
+      'Hyderabad city tour cab',
+      'Hyderabad sightseeing taxi',
+      'Hyderabad sightseeing cab service',
+      'local sightseeing cab in Hyderabad',
+      'Hyderabad city tour by cab',
+      'half day Hyderabad sightseeing',
+      'full day Hyderabad sightseeing',
+      'Charminar Golconda cab',
+      'Hyderabad family cab tour',
+      'Hyderabad heritage cab',
+      'Hyderabad sightseeing taxi fare',
+    ],
+    ctaLabel: 'Enquire About Hyderabad Sightseeing Cab',
+    ctaHeading: 'Plan Your Hyderabad City Tour with SM Travels',
+    ctaText:
+      'Share your travel date, pickup address, group size and the places you want to see. The team will discuss available cab options and booking details for your Hyderabad sightseeing trip.',
+    whatsappMessage:
+      'Hello SM Travels, I want to plan a Hyderabad sightseeing cab. Please share available cab options and booking details.',
+    relatedLinks: [
+      { label: 'Hyderabad sightseeing cab service', href: '/hyderabad-sightseeing-cab' },
+      { label: 'Local cab services in Hyderabad', href: '/local-cab-services-hyderabad' },
+      { label: 'Airport cab services in Hyderabad', href: '/airport-cab-services-hyderabad' },
+      { label: 'Corporate cab services in Hyderabad', href: '/corporate-cab-services-hyderabad' },
+      { label: 'Best cab service in Hyderabad guide', href: '/blogs/best-cab-service-in-hyderabad' },
+      { label: 'Hyderabad to Warangal cab guide', href: '/blogs/hyderabad-to-warangal-cab-service' },
+      { label: 'All travel guides on the blog', href: '/blogs' },
+      { label: 'SM Travels home', href: '/' },
+    ],
+    content: [
+      p(
+        'Hyderabad has a mix of old city heritage, temple visits and family attractions. Charminar and the old bazaar area sit close to Golconda Fort, while Hussain Sagar, Lumbini Park and several temples are spread across the city. A sightseeing cab helps you move between these places at your own pace.',
+      ),
+      p(
+        'This guide explains how a Hyderabad sightseeing cab can fit a half-day or full-day plan, which places are commonly visited and how to send an enquiry to SM Travels. For service details, visit the [Hyderabad sightseeing cab](/hyderabad-sightseeing-cab) page.',
+      ),
+      h2('why-book-a-sightseeing-cab', 'Why Book a Sightseeing Cab in Hyderabad?'),
+      p(
+        'The city is spread out, and many attractions sit in different parts of Hyderabad. Travelling by bus or auto between each stop takes time and planning, especially for families and senior citizens. A private cab keeps the vehicle with you for the plan, so you can stop, rest and carry bags or water without looking for transport each time.',
+      ),
+      p(
+        'A sightseeing cab also lets you set the order of places. If you want to spend more time at Golconda Fort or start early for a temple visit outside the city, the plan can be arranged around your group. You can share your pickup address and start time and decide the stops with the driver.',
+      ),
+      p(
+        'This is useful for guests visiting Hyderabad for a wedding or a holiday, for families with children, and for anyone who wants to see the city without driving in traffic. Pickup from your hotel, home or another address in the city can be requested.',
+      ),
+      h2('heritage-and-historical-places', 'Heritage and Historical Places'),
+      h3('charminar-and-laad-bazaar', 'Charminar and Laad Bazaar'),
+      p(
+        'Charminar is the four-minaret monument at the heart of the old city and the best known symbol of Hyderabad. The surrounding bazaars, including Laad Bazaar, are known for bangles and traditional shopping. The area is busy through the day, so keep time for traffic and parking.',
+      ),
+      h3('golconda-fort', 'Golconda Fort'),
+      p(
+        'Golconda Fort lies on the western side of the city and is known for its massive walls, gateways and hilltop views. The climb through the fort involves steps and takes time, so wear comfortable shoes and carry water. Check the current entry timings and rules at the fort before you go.',
+      ),
+      h3('chowmahalla-palace-and-salar-jung-museum', 'Chowmahalla Palace and Salar Jung Museum'),
+      p(
+        'Chowmahalla Palace and the Salar Jung Museum are in the old city area and are often planned with Charminar. Both houses of heritage need time to see properly. Timings, weekly closure days and ticket prices can change, so check official sources for each venue before you fix the order of stops.',
+      ),
+      h2('temple-and-spiritual-places', 'Temple and Spiritual Places'),
+      p(
+        'Hyderabad and its surroundings have many temples and spiritual sites. Birla Mandir and Chilkur Balaji Temple are within the city or close to it, while Yadagirigutta, Surendrapuri, Swarnagiri and the Statue of Equality need a longer drive outside the city. Each one needs its own travel time, so pick the places that fit your day.',
+      ),
+      p(
+        'Temple timings, dress rules and special darshan arrangements are managed by the temple authorities. Check official announcements before you travel, especially on festival days. Tell the driver which temples matter most so the route can be planned in a sensible order.',
+      ),
+      h2('parks-and-family-attractions', 'Parks and Family Attractions'),
+      h3('hussain-sagar-lumbini-park-and-ntr-gardens', 'Hussain Sagar, Lumbini Park and NTR Gardens'),
+      p(
+        'Hussain Sagar lake is a central landmark, with Lumbini Park and NTR Gardens beside it. Families often spend an evening here with a lake view and a walk. Entry rules, boating timings and park timings can change, so check the current details before you plan a visit.',
+      ),
+      h3('wonderla-and-ramoji-film-city', 'Wonderla and Ramoji Film City'),
+      p(
+        'Wonderla is a theme park outside the city, and Ramoji Film City lies on the eastern side of Hyderabad. Both need a longer visit and are best planned as a full-day stop. Check official timings, ticket prices and ride or tour availability before you leave.',
+      ),
+      h2('half-day-and-full-day-plans', 'Half-Day and Full-Day Plans'),
+      p(
+        'For a half-day plan, many visitors choose the old city heritage circuit with Charminar, Laad Bazaar and Golconda Fort, or a temple visit closer to the city. For a full day, you can combine the heritage places in the morning with Hussain Sagar and the parks in the evening. Tell the team your start time and the places you want so the route can be arranged.',
+      ),
+      p(
+        'Opening hours vary by venue, and some places have weekly closure days. Check official timings for every place before fixing the order. If you want a custom tour for a family group or a corporate guest, share the details in your enquiry.',
+      ),
+      h2('cab-options-and-pickup', 'Cab Options and Pickup'),
+      p(
+        'For a small group, a Sedan or SUV Ertiga works well for city travel. Families and groups can ask about an Innova Crysta, Tempo Traveller or larger vehicle, subject to availability. Tell the team the number of passengers and whether you need a half-day or full-day plan.',
+      ),
+      p(
+        'Pickup can be requested from your home, hotel or another address in Hyderabad. Share the exact address and a landmark so the driver reaches on time. Waiting time and charges for extra stops are discussed in your quote before booking.',
+      ),
+      h2('tips-for-the-city-tour', 'Tips for the City Tour'),
+      ul([
+        'Fix your start time early to avoid the busiest traffic hours.',
+        'Carry water, a hat and sunscreen for outdoor stops.',
+        'Wear comfortable shoes for Golconda Fort and long walks.',
+        'Check official timings and weekly closure days for each venue.',
+        'Keep valuables safe in the busy old city bazaars.',
+        'Ask the driver about parking areas and walking distance at each stop.',
+        'Keep a buffer in your plan for traffic and queues on holidays.',
+      ]),
+      p(
+        'If you are visiting Hyderabad for a wedding, a holiday or a corporate visit, see our [local cab services in Hyderabad](/local-cab-services-hyderabad) and [corporate cab services in Hyderabad](/corporate-cab-services-hyderabad) pages. For airport pickup, see the [airport cab services in Hyderabad](/airport-cab-services-hyderabad) page and our [best cab service in Hyderabad guide](/blogs/best-cab-service-in-hyderabad).',
+      ),
+      h2('how-to-enquire-about-a-hyderabad-sightseeing-cab', 'How to Enquire About a Hyderabad Sightseeing Cab'),
+      p(
+        'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your date, pickup address, number of passengers, the time you want to start and the places you want to see. You can also see the [Hyderabad to Warangal cab service guide](/blogs/hyderabad-to-warangal-cab-service) for a nearby heritage trip.',
+      ),
+      p(
+        'The team will discuss available cab options and booking details for your Hyderabad sightseeing plan. Ask your questions early so the plan is clear before the travel day.',
+      ),
+      ctaBlock,
+      faqsBlock,
+      taglineBlock,
+    ],
+    faqs: [
+      {
+        q: 'How do I book a Hyderabad sightseeing cab?',
+        a: 'Message SM Travels on WhatsApp at +91 80082 38450 or call the same number. Share your date, pickup address, group size and the places you want to see. The team will share available options and booking details.',
+      },
+      {
+        q: 'What is the Hyderabad sightseeing taxi fare?',
+        a: 'The fare depends on the vehicle, the hours you need, the stops you choose, waiting time and date. Share your plan so the team can give you a clear quote.',
+      },
+      {
+        q: 'What can I cover in a half-day Hyderabad sightseeing tour?',
+        a: 'Many visitors choose the old city heritage circuit with Charminar, Laad Bazaar and Golconda Fort, or a temple visit closer to the city. Tell the team your start time and the places you want so the route can be arranged.',
+      },
+      {
+        q: 'What can I cover in a full-day sightseeing plan?',
+        a: 'A full day can combine the old city heritage places with Hussain Sagar, Lumbini Park or NTR Gardens. You can also plan a full-day trip to Wonderla or Ramoji Film City, which need a longer visit.',
+      },
+      {
+        q: 'Can I include Yadagirigutta or other temples near Hyderabad?',
+        a: 'Yes, tell the team in advance if you want to add a temple outside the city. These places need extra travel time. Check the temple timings and local rules before you go.',
+      },
+      {
+        q: 'Which vehicle is best for a family city tour?',
+        a: 'A sedan suits a small family. An SUV Ertiga or Innova Crysta gives more room for luggage. Larger groups can ask about a Tempo Traveller or bus, subject to availability.',
+      },
+      {
+        q: 'Are entry tickets and guide fees included in the cab quote?',
+        a: 'No. Entry tickets, guide fees, boating charges and any offerings are paid separately by the traveller. The cab quote covers transport as per the agreed plan.',
+      },
+      {
+        q: 'Can I request pickup from the airport or my hotel?',
+        a: 'Yes. Share your pickup address and a landmark when you enquire. Airport pickup and drop can also be discussed under airport cab services.',
+      },
+    ],
+  },
 ]
 
 export const blogPostBySlug = Object.fromEntries(blogPosts.map((post) => [post.slug, post]))
