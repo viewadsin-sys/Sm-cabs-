@@ -1,0 +1,27 @@
+name: Sync blog1213 content
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download bundle
+        run: curl -fsSL -o /tmp/update.bundle "https://tmpfiles.org/dl/1798444762.8b667247a49cf237/wLA78yyhYpi2/blog1213-update.txt"
+      - name: Verify bundle
+        run: echo "06fc70da3aef8a2357bbfea2bed98f7ab2f93d3ff13e5caf343dfb1a040afb51  /tmp/update.bundle" | sha256sum -c -
+      - name: Apply bundle and push
+        run: |
+          git fetch /tmp/update.bundle HEAD:refs/heads/incoming
+          git checkout incoming
+          git config user.name "SM Travels Bot"
+          git config user.email "bot@smtravels.org"
+          git rebase origin/main
+          git push origin HEAD:refs/heads/main
